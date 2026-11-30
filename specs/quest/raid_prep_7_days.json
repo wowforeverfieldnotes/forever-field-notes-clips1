@@ -1,0 +1,97 @@
+{
+ "name": "raid_prep_7_days",
+ "style": "ember",
+ "dense": true,
+ "objective": "Is your guild ready? Sources: Blizzard.",
+ "pages": [
+  [
+   "7 Days Left",
+   "Raids unlock Dec 9",
+   [
+    [
+     "One week to go",
+     null,
+     "Raids unlock in WoW: Forever on December 9, 2026, for level 60 characters."
+    ],
+    [
+     "Three raids",
+     null,
+     "Onyxia's Lair for 40 players, Hyjal Summit for 20 and Barrow Deeps for 10."
+    ],
+    [
+     "Weekly resets",
+     null,
+     "Blizzard currently plans for the raids to reset weekly. The unlock time of day hasn't been announced."
+    ]
+   ]
+  ],
+  [
+   "7 Days Left",
+   "Onyxia checklist",
+   [
+    [
+     "Attune now",
+     null,
+     "Alliance starts \"Dragonkin Menace\" with Helendis Riverhorn in Burning Steppes. Horde starts \"Blood and Thunder\" with Warlord Goretooth in Kargath."
+    ],
+    [
+     "Finish in Blackrock",
+     null,
+     "Both chains end by killing General Drakkisath in Upper Blackrock Spire, so plan those groups this week."
+    ],
+    [
+     "Drakefire Amulet",
+     null,
+     "Every raid member must carry it. It doesn't need to be equipped."
+    ],
+    [
+     "Fire resistance",
+     null,
+     "Onyxia fights in three phases with fire, and Blizzard advises fire resistance."
+    ]
+   ]
+  ],
+  [
+   "7 Days Left",
+   "Hyjal raids",
+   [
+    [
+     "Hyjal Summit",
+     null,
+     "20 players and 13 bosses at the summit of Mount Hyjal near Nordrassil, starting with an ancient guardian, with multiple paths."
+    ],
+    [
+     "Barrow Deeps",
+     null,
+     "10 players and 8 bosses inside Mount Hyjal, the prison that held Illidan for 10,000 years."
+    ],
+    [
+     "Three entrances",
+     null,
+     "Barrow Deeps can be entered from Mount Hyjal, Winterspring and Blackmaw Hold."
+    ]
+   ]
+  ],
+  [
+   "7 Days Left",
+   "Rewards",
+   [
+    [
+     "New tier sets",
+     null,
+     "Per Blizzard, Hyjal Summit and Barrow Deeps bring new tier sets."
+    ],
+    [
+     "A legendary",
+     null,
+     "Blizzard said a legendary reward will be revealed later."
+    ],
+    [
+     "This week's to-do",
+     null,
+     "Reach 60, finish attunements, gather fire resistance and lock in your 10, 20 and 40 player rosters."
+    ]
+   ]
+  ]
+ ]
+}

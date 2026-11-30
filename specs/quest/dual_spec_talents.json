@@ -1,0 +1,118 @@
+{
+ "name": "dual_spec_talents",
+ "style": "frost",
+ "dense": true,
+ "objective": "Which two builds are you saving? Sources: Blizzard, wow.gg Dual Specialization guide.",
+ "pages": [
+  [
+   "Talents",
+   "When they unlock",
+   [
+    [
+     "Level 10",
+     null,
+     "Talents unlock at level 10 in WoW: Forever, with the same row structure as the original talent trees."
+    ],
+    [
+     "Milestone talents",
+     null,
+     "Gold one-point milestone talents sit at 11, 21 and 31 points, plus a brand new milestone at 16 points."
+    ],
+    [
+     "Some made baseline",
+     null,
+     "Per Blizzard, a few old talents are now baseline, like Blessing of Kings for Paladins and Improved Mark of the Wild for Druids."
+    ]
+   ]
+  ],
+  [
+   "Talents",
+   "Where to change them",
+   [
+    [
+     "Class trainer",
+     null,
+     "You change talents at your class trainer in a major city. That includes your Legacy talents too."
+    ],
+    [
+     "Plan before you go",
+     null,
+     "Have your build ready before you visit the trainer so you don't waste a trip back to the city."
+    ],
+    [
+     "Builds may shift",
+     null,
+     "Blizzard warned abilities and talents could change during the beta, so check current builds before you commit."
+    ]
+   ]
+  ],
+  [
+   "Dual Spec",
+   "How to unlock it",
+   [
+    [
+     "Level 40",
+     null,
+     "Dual Specialization unlocks at level 40, so you can use it during the second half of leveling."
+    ],
+    [
+     "Costs 50 gold",
+     null,
+     "Per wow.gg it costs 50 gold. Start saving early, because level 40 is also when many players buy other upgrades."
+    ],
+    [
+     "Talk to your trainer",
+     null,
+     "Visit your class trainer, choose the dual specialization option and pay the fee. Capital city trainers are easiest to find."
+    ]
+   ]
+  ],
+  [
+   "Dual Spec",
+   "How it works",
+   [
+    [
+     "Two saved builds",
+     null,
+     "You get two talent builds saved at once. Only one is active at a time."
+    ],
+    [
+     "Swap anywhere",
+     null,
+     "Switch between them out of combat without going back to a trainer."
+    ],
+    [
+     "Different jobs",
+     null,
+     "Use the second build for another spec or role, or for an activity like group dungeons, solo questing or PvP."
+    ],
+    [
+     "Bring the right gear",
+     null,
+     "A new role may need different gear and spells. Healing, for example, needs healing spells from your trainer."
+    ]
+   ]
+  ],
+  [
+   "Dual Spec",
+   "Smart build pairs",
+   [
+    [
+     "Level and dungeon",
+     null,
+     "Keep a fast solo leveling build plus a group build for the nine new dungeons."
+    ],
+    [
+     "Damage and healing",
+     null,
+     "Hybrid classes like Druid, Shaman, Paladin and Priest can keep a damage build and a healing build ready for groups."
+    ],
+    [
+     "PvE and PvP",
+     null,
+     "Save one build for Darkspear Islands and the other battlegrounds, and one for questing."
+    ]
+   ]
+  ]
+ ]
+}

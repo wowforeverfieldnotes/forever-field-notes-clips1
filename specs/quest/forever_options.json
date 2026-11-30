@@ -1,0 +1,97 @@
+{
+ "name": "forever_options",
+ "style": "dusk",
+ "dense": true,
+ "objective": "Which visual preset are you using? Sources: Blizzard BlizzCon 2026 panels.",
+ "pages": [
+  [
+   "Forever Options",
+   "Blizzard's rules",
+   [
+    [
+     "Four pillars",
+     null,
+     "Approachable and familiar design, the world as the main character, the journey before the destination, and protecting social play."
+    ],
+    [
+     "No flying mounts",
+     null,
+     "Blizzard said there are no flying mounts in WoW: Forever."
+    ],
+    [
+     "No level scaling",
+     null,
+     "Zones don't scale to your level, so the world keeps its classic danger and progression."
+    ],
+    [
+     "Not a season",
+     null,
+     "Blizzard said: \"This is not a mode, a season, or a new version of Classic.\""
+    ]
+   ]
+  ],
+  [
+   "Forever Options",
+   "Looks your way",
+   [
+    [
+     "Opt-in transmog",
+     null,
+     "Transmog exists, but it is opt-in."
+    ],
+    [
+     "Modern or Classic",
+     null,
+     "Choose modern or Classic visual presets."
+    ],
+    [
+     "HD or SD models",
+     null,
+     "Pick HD or SD character models. HD models get restored Classic animations."
+    ]
+   ]
+  ],
+  [
+   "Forever Options",
+   "Prettier world",
+   [
+    [
+     "Flowing rivers",
+     null,
+     "Rendering updates add touches like flowing rivers in Elwynn Forest."
+    ],
+    [
+     "Mist and moonlight",
+     null,
+     "Mist rolls over Darkshore and moonlight shines through the trees in Ashenvale."
+    ],
+    [
+     "Same art style",
+     null,
+     "Blizzard kept the original art style while updating the rendering."
+    ]
+   ]
+  ],
+  [
+   "Forever Options",
+   "Playing your way",
+   [
+    [
+     "Official gamepad support",
+     null,
+     "WoW: Forever officially supports gamepads."
+    ],
+    [
+     "Camping",
+     null,
+     "Craft campfires in the open world that other players can visit and add to with professions for campsite buffs."
+    ],
+    [
+     "Legacy for alts",
+     null,
+     "The Legacy system rewards players who level and play alts."
+    ]
+   ]
+  ]
+ ]
+}

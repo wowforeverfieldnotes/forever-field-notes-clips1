@@ -1,0 +1,159 @@
+{
+ "name": "hunter_pets",
+ "style": "fel",
+ "dense": true,
+ "objective": "Which pet are you taming first? Source: Blizzard's Hunter class deep dive (pre-launch; details may have changed).",
+ "pages": [
+  [
+   "Hunter Pets",
+   "What changed",
+   [
+    [
+     "Pets scale with you",
+     null,
+     "Pets now gain stats based on the Hunter's own gear."
+    ],
+    [
+     "No player buffs",
+     null,
+     "Pets can no longer receive player buffs that increase stats."
+    ],
+    [
+     "Shared basics",
+     null,
+     "Every family can learn Bite or Claw, sometimes both, plus Dive or Dash."
+    ],
+    [
+     "One unique ability",
+     null,
+     "Each family gets one special ability of its own. Here they are."
+    ]
+   ]
+  ],
+  [
+   "Hunter Pets",
+   "Unique abilities 1",
+   [
+    [
+     "Fox (new family)",
+     null,
+     "Trickster's Dance raises dodge and attack speed for 12 seconds."
+    ],
+    [
+     "Bat",
+     null,
+     "Sonic Blast deals damage and slows the target's spellcasting."
+    ],
+    [
+     "Bear",
+     null,
+     "Swipe hits up to 3 targets."
+    ],
+    [
+     "Bird of Prey",
+     null,
+     "Formerly the Owl. Its ability is called Mine!, which deals damage and disarms."
+    ]
+   ]
+  ],
+  [
+   "Hunter Pets",
+   "Unique abilities 2",
+   [
+    [
+     "Boar",
+     null,
+     "Charge immobilizes the target and boosts Attack Power on the next attack."
+    ],
+    [
+     "Carrion Bird",
+     null,
+     "Demoralizing Screech deals area damage and lowers enemy Attack Power."
+    ],
+    [
+     "Cat",
+     null,
+     "Prowl puts it in Stealth, with bonus damage on the first attack from Stealth."
+    ],
+    [
+     "Crab",
+     null,
+     "Pinch deals damage and slows."
+    ]
+   ]
+  ],
+  [
+   "Hunter Pets",
+   "Unique abilities 3",
+   [
+    [
+     "Crocolisk",
+     null,
+     "Dismember deals damage and cuts healing received by 50%."
+    ],
+    [
+     "Gorilla",
+     null,
+     "Thunderstomp deals area damage."
+    ],
+    [
+     "Hyena",
+     null,
+     "Tendon Rip slows and causes a Bleed."
+    ],
+    [
+     "Raptor",
+     null,
+     "Savage Rend causes a Bleed."
+    ]
+   ]
+  ],
+  [
+   "Hunter Pets",
+   "Unique abilities 4",
+   [
+    [
+     "Scorpid",
+     null,
+     "Poison stacks damage over time."
+    ],
+    [
+     "Spider",
+     null,
+     "Web immobilizes and deals damage over time."
+    ],
+    [
+     "Tallstrider",
+     null,
+     "Dust Cloud reduces the target's armor."
+    ],
+    [
+     "Turtle",
+     null,
+     "Shell Shield reduces damage taken but slows its attacks for 12 seconds."
+    ]
+   ]
+  ],
+  [
+   "Hunter Pets",
+   "And the last two",
+   [
+    [
+     "Windserpent",
+     null,
+     "Lightning Breath is a 20-yard damaging attack."
+    ],
+    [
+     "Wolf",
+     null,
+     "Furious Howl boosts your whole party's melee Attack Power, great for groups."
+    ],
+    [
+     "No pet at all?",
+     null,
+     "Marksmanship's new Lone Wolf talent gives 20% more damage with all attacks when you have no active pet."
+    ]
+   ]
+  ]
+ ]
+}

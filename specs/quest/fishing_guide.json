@@ -1,0 +1,134 @@
+{
+ "name": "fishing_guide",
+ "style": "parchment",
+ "dense": true,
+ "objective": "What's your best catch so far? Sources: Warcraft Tavern fishing guide, Blizzard.",
+ "pages": [
+  [
+   "Fishing",
+   "What's new",
+   [
+    [
+     "Still classic at heart",
+     null,
+     "You still use a Fishing Pole with baits or lures, and you can still find treasure in abandoned trunks."
+    ],
+    [
+     "Uncommon and Rare fish",
+     null,
+     "Forever adds new Uncommon and Rare fish to catch."
+    ],
+    [
+     "Unique Fish",
+     null,
+     "A Chef's Knife is used to prepare Unique Fish."
+    ],
+    [
+     "Buff food",
+     null,
+     "Some cooked buff foods temporarily raise your Fishing skill."
+    ]
+   ]
+  ],
+  [
+   "Fishing",
+   "Your fishing camp",
+   [
+    [
+     "Bait and Tackle",
+     null,
+     "Fishing has a new crafting menu called Bait and Tackle, with Create and Create All buttons."
+    ],
+    [
+     "Fish Bowl",
+     null,
+     "A craftable camp item that gives an overall stat boost, similar to Blessing of Kings."
+    ],
+    [
+     "Rack and Hut",
+     null,
+     "The Fishing Rack and Fishing Hut unlock as you catch more fish and level Fishing. Their buffs let you catch Uncommon and Rare fish."
+    ]
+   ]
+  ],
+  [
+   "Fishing",
+   "Best gear bonuses",
+   [
+    [
+     "Fishing poles",
+     null,
+     "Strong Fishing Pole +5, Big Iron Fishing Pole +20, and the Arcanite Fishing Pole +35 from the fishing tournament."
+    ],
+    [
+     "Gear",
+     null,
+     "Lucky Fishing Hat +5, Nat Pagle's Extreme Anglin' Boots +5, and Enchant Gloves for +2 Fishing."
+    ],
+    [
+     "Line",
+     null,
+     "High Test Eternium Fishing Line adds another +5."
+    ]
+   ]
+  ],
+  [
+   "Fishing",
+   "Lures and food",
+   [
+    [
+     "Cheap lures",
+     null,
+     "Shiny Bauble +25, Nightcrawlers +50 and Aquadynamic Fish Lens +50."
+    ],
+    [
+     "Better lures",
+     null,
+     "Bright Baubles +75, Flesh Eating Worm +75 and the Aquadynamic Fish Attractor +100."
+    ],
+    [
+     "Fishing food",
+     null,
+     "Rockscale Cod +12, and Filet of Redgill or Spinefin Halibut +18 for a short time."
+    ]
+   ]
+  ],
+  [
+   "Fishing",
+   "Tournament and more",
+   [
+    [
+     "Stranglethorn tournament",
+     null,
+     "Multiple players can now win. Winners get the Arcanite Fishing Pole and an Extravagant Extravaganza Coin."
+    ],
+    [
+     "Spend your coins",
+     null,
+     "Coins buy a selection of cosmetic and useful fishing rewards."
+    ],
+    [
+     "Schools and wrecks",
+     null,
+     "At higher skill, fish from schools of fish and wreckage for exotic fish and valuable goods."
+    ]
+   ]
+  ],
+  [
+   "Fishing",
+   "Pro tips",
+   [
+    [
+     "Luremaster",
+     null,
+     "A Legacy talent in the Professions tree that raises the chance of catching an extra fish when you use a lure."
+    ],
+    [
+     "Pair it well",
+     null,
+     "Fishing is secondary. Cooking pairs best, and Tailoring and Leatherworking use cloth and leather from wreckage."
+    ]
+   ]
+  ]
+ ]
+}

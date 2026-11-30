@@ -1,0 +1,128 @@
+{
+ "name": "census_stats",
+ "style": "arcane",
+ "dense": true,
+ "objective": "Which class are you playing? Sources: community census via ConquestCapped (Nov 12), Raider.IO via Icy Veins.",
+ "pages": [
+  [
+   "Census",
+   "Who's playing what",
+   [
+    [
+     "Not official numbers",
+     null,
+     "Blizzard doesn't publish class or race counts. These come from community trackers that scan players with /who."
+    ],
+    [
+     "Big sample",
+     null,
+     "ConquestCapped's largest tracker had about 1.6 million characters since launch, and about 123,000 at level 10 and up on November 12."
+    ],
+    [
+     "Alts count too",
+     null,
+     "Every alt counts as a character, and trackers can differ by about a point."
+    ]
+   ]
+  ],
+  [
+   "Census",
+   "Most played classes",
+   [
+    [
+     "1. Hunter: 14.1%",
+     null,
+     "Hunters lead at level 10 and up, just as they did in the beta at 15.6%."
+    ],
+    [
+     "2. Paladin: 13.9%",
+     null,
+     "Paladins jumped from 11.7% in the beta, helped by the new Undead Paladin."
+    ],
+    [
+     "3. Druid: 11.7%",
+     null,
+     "Then Warrior 11.0%, Shaman 10.3% and Rogue 10.2%."
+    ],
+    [
+     "The bottom three",
+     null,
+     "Warlock 9.7%, Mage 9.6% and Priest 9.6%. The gap from first to last is under five points."
+    ]
+   ]
+  ],
+  [
+   "Census",
+   "Most played races",
+   [
+    [
+     "Human: 18.7%",
+     null,
+     "Humans are the most common race across all characters."
+    ],
+    [
+     "Undead: 16.7%",
+     null,
+     "Undead are the top Horde race and second overall."
+    ],
+    [
+     "Then Elves and Dwarves",
+     null,
+     "Night Elf 10.9%, Dwarf 10.1%, Orc 9.4%, Gnome 8.0%, Tauren 7.8% and Troll 7.1%."
+    ],
+    [
+     "Skyborne",
+     null,
+     "The new race sits at 6.2% for Horde Windshapers and 5.0% for Alliance High Order, down from the beta."
+    ]
+   ]
+  ],
+  [
+   "Census",
+   "Fun facts",
+   [
+    [
+     "Undead Paladin",
+     null,
+     "The most common race and class combo at about 5.5 to 6.1% of all characters, ahead of the Human Paladin."
+    ],
+    [
+     "Half of all Paladins",
+     null,
+     "Per Raider.IO via Icy Veins, 51% of Paladins made in the first week were Undead."
+    ],
+    [
+     "Dwarf Shaman",
+     null,
+     "The other new combo is third at about 5%, since every Alliance Shaman is a Dwarf."
+    ],
+    [
+     "Most popular surname",
+     null,
+     "Per Raider.IO, the most popular surname in week one was simply \"Forever\"."
+    ]
+   ]
+  ],
+  [
+   "Census",
+   "Rogues and realms",
+   [
+    [
+     "Rogues love PvP",
+     null,
+     "Rogues are 7.7% on US PvE realms but 11.3% on US PvP realms."
+    ],
+    [
+     "Same in Europe",
+     null,
+     "In Europe it is 7.6% on PvE and 10.6% on PvP realms."
+    ],
+    [
+     "Faction balance",
+     null,
+     "Blizzard said the most uneven region was roughly a 55/45 split on PvP rulesets."
+    ]
+   ]
+  ]
+ ]
+}

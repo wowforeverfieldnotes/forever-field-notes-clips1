@@ -1,0 +1,139 @@
+{
+ "name": "druid_changes",
+ "style": "frost",
+ "dense": true,
+ "objective": "Bear, cat, tree or moonkin? Source: Blizzard's Druid class deep dive (pre-launch; details may have changed).",
+ "pages": [
+  [
+   "Druid Changes",
+   "Shapeshift upgrades",
+   [
+    [
+     "Potions in form",
+     null,
+     "Most potions and consumables now work in shapeshift form without canceling it. Rage potions and Thistletea work for Druids."
+    ],
+    [
+     "Weapons matter",
+     null,
+     "Weapon enchants and procs work in form, and Bear and Cat auto-attack damage now matches your equipped weapon."
+    ],
+    [
+     "Doors and racials",
+     null,
+     "Most doors and objects can be used in form, and racials like Shadowmeld and War Stomp work too."
+    ]
+   ]
+  ],
+  [
+   "Druid Changes",
+   "New baseline spells",
+   [
+    [
+     "Revive at 12",
+     null,
+     "A new out-of-combat resurrection spell."
+    ],
+    [
+     "Nature's Grasp at 10",
+     null,
+     "Learned by every Druid and now usable in form and indoors."
+    ],
+    [
+     "Omen of Clarity at 20",
+     null,
+     "Now baseline, though Wrath can't use its Clearcasting."
+    ],
+    [
+     "Lacerate at 42",
+     null,
+     "A 15-second Bleed that stacks up to 5 times and generates high threat for bear tanks."
+    ]
+   ]
+  ],
+  [
+   "Druid Changes",
+   "Feral highlights",
+   [
+    [
+     "Primal Bite",
+     null,
+     "A new 16-point talent for bears: a 20 Rage attack with very high threat that replaces Mangle."
+    ],
+    [
+     "Shifting Power",
+     null,
+     "A new 16-point talent for cats that instantly grants 40 Energy, replacing Tiger's Fury."
+    ],
+    [
+     "Berserk",
+     null,
+     "The 31-point talent: 15 seconds in any bear or cat form that removes Fear and lets Primal Bite hit 3 targets."
+    ],
+    [
+     "Cat Feral Charge",
+     null,
+     "Feral Charge now has a Cat Form version on a 30-second cooldown."
+    ]
+   ]
+  ],
+  [
+   "Druid Changes",
+   "Restoration",
+   [
+    [
+     "Swiftmend",
+     null,
+     "Now the 16-point talent, and it no longer consumes your Rejuvenation or Regrowth."
+    ],
+    [
+     "Wild Growth",
+     null,
+     "The new 31-point talent puts a heal over time on the whole group, including pets."
+    ],
+    [
+     "Gift of the Earthmother",
+     null,
+     "A new 11-point talent that cuts the global cooldown of Rejuvenation, Swiftmend and Wild Growth by 0.5 seconds."
+    ]
+   ]
+  ],
+  [
+   "Druid Changes",
+   "Balance",
+   [
+    [
+     "Insect Swarm",
+     null,
+     "Moved to Balance as the 16-point talent."
+    ],
+    [
+     "Eclipse",
+     null,
+     "Wrath shortens your next 2 Starfire casts, stacking up to 4 charges."
+    ],
+    [
+     "Moonkin Form",
+     null,
+     "Its party crit bonus now covers spells and attacks, and it doubles Omen of Clarity's proc chance."
+    ]
+   ]
+  ],
+  [
+   "Druid Changes",
+   "Wrath and Faerie Fire",
+   [
+    [
+     "Cheaper Wrath",
+     null,
+     "Wrath costs much less Mana, with damage lowered to match. Hurricane no longer has a cooldown."
+    ],
+    [
+     "Faerie Fire in forms",
+     null,
+     "Faerie Fire can be cast in Bear and Cat forms at no resource cost, on a 6-second cooldown."
+    ]
+   ]
+  ]
+ ]
+}

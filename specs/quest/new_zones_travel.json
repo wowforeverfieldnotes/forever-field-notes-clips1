@@ -1,0 +1,118 @@
+{
+ "name": "new_zones_travel",
+ "style": "arcane",
+ "dense": true,
+ "objective": "Which zone are you exploring first? Sources: Blizzard BlizzCon 2026 panels.",
+ "pages": [
+  [
+   "New Zones",
+   "Riverglades",
+   [
+    [
+     "A whole new zone",
+     null,
+     "A frontier region about the size of Stranglethorn Vale, built from a part of Azeroth you could never reach before."
+    ],
+    [
+     "Levels 35 to 45",
+     null,
+     "Blizzard said it has more than 150 new quests for roughly levels 35 to 45, for both Horde and Alliance."
+    ],
+    [
+     "Where it is",
+     null,
+     "It connects to Burning Steppes, Redridge Mountains, Swamp of Sorrows and the Badlands."
+    ],
+    [
+     "Who lives there",
+     null,
+     "Gnoll camps, ogres, the new Powderfuse goblins, the Twilight's Hammer and the Brotherhood of the Horse."
+    ]
+   ]
+  ],
+  [
+   "New Zones",
+   "Shen'dralas",
+   [
+    [
+     "A hidden area",
+     null,
+     "A new area between Mulgore and Desolace, reached through the Valley of Bones south of Desolace."
+    ],
+    [
+     "Its story",
+     null,
+     "It explores the Shen'dralar, Eldre'Thalas and Dire Maul, along with the centaur tribes."
+    ],
+    [
+     "Desolace too",
+     null,
+     "Desolace's centaur faction quests get more content and faction rewards."
+    ]
+   ]
+  ],
+  [
+   "New Zones",
+   "Hyjal and Zephras",
+   [
+    [
+     "Mount Hyjal",
+     null,
+     "Explore the aftermath of the battle against Archimonde, meet new factions and help restore the land."
+    ],
+    [
+     "Darkwhisper Gorge",
+     null,
+     "Mount Hyjal is reached from Darkwhisper Gorge, and it is home to two of the new raids."
+    ],
+    [
+     "Zephras Isle",
+     null,
+     "The Skyborne starting zone for levels 1 to 12, a sky island inspired by Skywall."
+    ]
+   ]
+  ],
+  [
+   "New Zones",
+   "New travel routes",
+   [
+    [
+     "Stormwind to Auberdine",
+     null,
+     "A new ship runs from Stormwind Harbor to Auberdine, linking the Eastern Kingdoms and Kalimdor."
+    ],
+    [
+     "Menethil triangle",
+     null,
+     "Another route links Menethil, Southshore and Auberdine for more flexible leveling."
+    ],
+    [
+     "Tanaris to Riverglades",
+     null,
+     "The Steamwheedle Cartel runs a route from Tanaris to Powderfuse Port in the Riverglades."
+    ]
+   ]
+  ],
+  [
+   "New Zones",
+   "Updated zones",
+   [
+    [
+     "Every starting zone",
+     null,
+     "Each start, like the Valley of Trials or Shadowglen, gets new NPCs, quests, profession hooks, recipes and small story moments."
+    ],
+    [
+     "Wetlands",
+     null,
+     "Wetlands gains new quests that build on its existing characters and storylines."
+    ],
+    [
+     "1,000+ new quests",
+     null,
+     "Blizzard said Forever adds more than 1,000 new quests across levels 1 to 60."
+    ]
+   ]
+  ]
+ ]
+}
