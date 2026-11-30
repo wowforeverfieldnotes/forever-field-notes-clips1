@@ -1,0 +1,38 @@
+{"name": "darkspear_islands_pvp", "style": "ember", "dense": true,
+ "objective": "Are you queuing for Darkspear Islands tonight? Sources: Blizzard, Icy Veins PvP overview.",
+ "pages": [
+  ["Darkspear Islands", "A new battleground", [
+    ["15 versus 15", null, "Darkspear Islands is a brand new battleground made for WoW: Forever, set on the islands off the coast of Dustwallow Marsh."],
+    ["Levels 30 to 60", null, "Anyone level 30 or higher can join. Per Icy Veins it is split into brackets: 30-39, 40-49, 50-59 and level 60."],
+    ["Two new factions", null, "The Horde fights as the Darkspear Raiders and the Alliance as the Theramore Expeditionary Force."]
+  ]],
+  ["Darkspear Islands", "How to win", [
+    ["Four capture points", null, "Bases are spread across the islands. Every base your team holds makes your score climb faster."],
+    ["One central flag", null, "A flag sits in the middle of the map. Grab it and carry it to a base your team controls to score."],
+    ["Flags scale with bases", null, "Per Icy Veins, a flag capture is worth more the more bases your team holds at that moment, so hold ground before you run it."],
+    ["First to 2,000", null, "The first team to reach 2,000 points wins the battle."]
+  ]],
+  ["Darkspear Islands", "How to get in", [
+    ["Any battlemaster", null, "Queue with a battlemaster in any major capital city, or in the Barrens in Kalimdor."],
+    ["Horde base", null, "The Darkspear Raiders camp at Merchant Coast in the Barrens."],
+    ["Alliance base", null, "The Theramore Expeditionary Force waits at Northwatch, where a portal takes you into the battle."]
+  ]],
+  ["Darkspear Islands", "Reputation rewards", [
+    ["Faction vendors", null, "Both bases have vendors and quests for the battleground. Each side has its own reputation track."],
+    ["Gear to unlock", null, "Higher reputation unlocks trinkets, rings, cloaks, weapons, armor and consumables to buy."],
+    ["Marks of Honor", null, "Turn in Marks of Honor to complete reputation quests and climb faster."],
+    ["Exalted tabard", null, "Reaching Exalted starts a short questline that rewards the faction's exclusive tabard."]
+  ]],
+  ["PvP in Forever", "The other battlegrounds", [
+    ["Warsong Gulch", null, "10 versus 10 capture the flag from level 10. It is the only battleground open at level 10."],
+    ["Arathi Basin", null, "15 versus 15 from level 20, in brackets of ten levels up to 60."],
+    ["Alterac Valley", null, "40 versus 40 for levels 51 to 60, in a single bracket."],
+    ["Win for more Marks", null, "Per Icy Veins, a win gives 3 battleground Marks and a loss gives 1. The best PvP gear needs Marks as well as Honor."]
+  ]],
+  ["PvP in Forever", "Ranks and world PvP", [
+    ["Rank Points", null, "Battlegrounds and PvP objectives earn Rank Points that raise your PvP Rank. You are no longer compared against everyone on your realm."],
+    ["No decay", null, "Per Icy Veins, rank progress does not decay during a season. Rewards include titles and armor appearances."],
+    ["Contested zones", null, "Zones above level 15 are contested. On PvP realms you are flagged there automatically; on other rulesets type /pvp."],
+    ["No arenas", null, "Arena is not part of WoW: Forever."]
+  ]]
+ ]}

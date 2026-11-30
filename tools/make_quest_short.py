@@ -13,13 +13,14 @@ from PIL import Image, ImageDraw, ImageFont, ImageFilter
 
 W, H, FPS, PAGE = 1080, 1920, 30, 12.0
 HERE = os.path.dirname(os.path.abspath(__file__))
-GF = '/usr/share/fonts/truetype/google-fonts/ofl'
+# Fonts are bundled in tools/assets/fonts (SIL Open Font License) so renders work on any machine.
+FD = os.path.join(HERE, 'assets', 'fonts')
 F = {
-    'title': os.path.join(GF, 'crimsontext/CrimsonText-SemiBold.ttf'),
-    'head': os.path.join(GF, 'cardo/Cardo-Bold.ttf'),
-    'item': os.path.join(GF, 'crimsontext/CrimsonText-Bold.ttf'),
-    'sub': os.path.join(GF, 'crimsontext/CrimsonText-Regular.ttf'),
-    'btn': os.path.join(GF, 'crimsontext/CrimsonText-SemiBold.ttf'),
+    'title': os.path.join(FD, 'CrimsonText-SemiBold.ttf'),
+    'head': os.path.join(FD, 'Cardo-Bold.ttf'),
+    'item': os.path.join(FD, 'CrimsonText-Bold.ttf'),
+    'sub': os.path.join(FD, 'CrimsonText-Regular.ttf'),
+    'btn': os.path.join(FD, 'CrimsonText-SemiBold.ttf'),
 }
 LOGO = os.path.join(HERE, 'assets', 'logo.png')
 GOLD, GOLD_D = (240, 196, 82), (150, 108, 40)
