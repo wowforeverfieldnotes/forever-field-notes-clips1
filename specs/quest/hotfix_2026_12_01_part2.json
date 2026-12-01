@@ -1,0 +1,92 @@
+{
+ "name": "hotfix_2026_12_01_part2",
+ "style": "fel",
+ "dense": true,
+ "objective": "Full notes: official Blizzard hotfix post, linked in the description.",
+ "pages": [
+  [
+   "Hotfixes: Dec 1 (2/3)",
+   "Priest and Rogue",
+   [
+    [
+     "Soulstone",
+     null,
+     "A Soulstone did not trigger for a Priest with Spirit of Redemption. Fixed. The Soulstone resurrection should not be offered after Spirit of Redemption ends."
+    ],
+    [
+     "Shadow Focus",
+     null,
+     "The Shadow Focus talent now also raises the chance for Mana Burn to land on its target."
+    ],
+    [
+     "Rogue: Hack and Slash",
+     null,
+     "The Hack and Slash talent could fail to come back after you resurrected in a battleground. Fixed."
+    ],
+    [
+     "Rogue: Sap",
+     null,
+     "Sap no longer has a chance to raise your weapon skill. Blizzard's reason: in WoW: Forever, Sap does not break stealth like it does in Classic Era."
+    ]
+   ]
+  ],
+  [
+   "Hotfixes: Dec 1 (2/3)",
+   "Shaman and Warlock",
+   [
+    [
+     "Shaman: Windfury Totem",
+     null,
+     "Windfury Totem was not giving its attack power bonus on the extra attack. That is fixed."
+    ],
+    [
+     "Succubus and Incubus",
+     null,
+     "These demons had the wrong spell critical strike chance. Fixed."
+    ],
+    [
+     "Affliction: Wrack",
+     null,
+     "Wrack was being pushed onto your action bars when you learned it or changed specialization. That no longer happens."
+    ]
+   ]
+  ],
+  [
+   "Hotfixes: Dec 1 (2/3)",
+   "More Warlock",
+   [
+    [
+     "Demonology: Demonic Sacrifice",
+     null,
+     "You could lose the Demonic Sacrifice buff on login when you had a pet out from the Demonic Pact talent. Fixed."
+    ],
+    [
+     "Destruction: Bane of Havoc",
+     null,
+     "Bane of Havoc could stop working, for example if you changed targets while the first target was alive, or the first target despawned while it was active. Fixed."
+    ]
+   ]
+  ],
+  [
+   "Hotfixes: Dec 1 (2/3)",
+   "PvP and Races",
+   [
+    [
+     "PvP: health changes",
+     null,
+     "PvP gets the same Stamina, healing and drink changes: 15 health per Stamina above 20, and 25% more from bandages, food, potions and drinks."
+    ],
+    [
+     "Mage: Frigid Power",
+     null,
+     "Frigid Power is now a Magic effect, so it can be dispelled."
+    ],
+    [
+     "Undead: Touch of the Grave",
+     null,
+     "Touch of the Grave can no longer trigger on targets under breakable crowd control or roots, such as Frost Nova."
+    ]
+   ]
+  ]
+ ]
+}

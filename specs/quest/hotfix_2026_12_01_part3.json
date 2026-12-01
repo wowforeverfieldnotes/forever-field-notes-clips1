@@ -1,0 +1,160 @@
+{
+ "name": "hotfix_2026_12_01_part3",
+ "style": "parchment",
+ "dense": true,
+ "objective": "Full notes: official Blizzard hotfix post, linked in the description.",
+ "pages": [
+  [
+   "Hotfixes: Dec 1 (3/3)",
+   "Dungeon fixes",
+   [
+    [
+     "Blackmaw Hold",
+     null,
+     "Blackmaw and Legashi creatures in the outside area now leash back at a sensible distance."
+    ],
+    [
+     "City of Dalaran",
+     null,
+     "The lever for the Sewer Grate at the city entrance no longer stops working for long periods."
+    ],
+    [
+     "Wetlands: Excavation Site",
+     null,
+     "The Muculet Rot effect has been weakened."
+    ]
+   ]
+  ],
+  [
+   "Hotfixes: Dec 1 (3/3)",
+   "Bosses respawn",
+   [
+    [
+     "After a reset",
+     null,
+     "These bosses now respawn correctly after the instance resets:"
+    ],
+    [
+     "Dire Maul",
+     null,
+     "Immol'thar and Tsu'zee."
+    ],
+    [
+     "Scholomance",
+     null,
+     "Rattlegore."
+    ],
+    [
+     "Stratholme",
+     null,
+     "Timmy the Cruel and Ramstein the Gorger."
+    ]
+   ]
+  ],
+  [
+   "Hotfixes: Dec 1 (3/3)",
+   "Stratholme and NPCs",
+   [
+    [
+     "Baron Rivendare's doors",
+     null,
+     "Gates and doors in Stratholme now close and open properly as Baron Rivendare enters and leaves combat."
+    ],
+    [
+     "Jarien and Sothos loot",
+     null,
+     "Their loot now goes to the whole party, not only the player who opened the chest."
+    ],
+    [
+     "Blackthorne's Ward",
+     null,
+     "Cast by Blackthorne Cultists on the Summit of Eternity. It can no longer be removed by normal dispels, and it now properly reduces damage taken."
+    ]
+   ]
+  ],
+  [
+   "Hotfixes: Dec 1 (3/3)",
+   "NPCs and Items",
+   [
+    [
+     "Executor Asharell",
+     null,
+     "No longer despawns right after being killed."
+    ],
+    [
+     "Furze",
+     null,
+     "Can no longer be pulled into combat. Furze has a quest for players who are Friendly with Timbermaw Hold."
+    ],
+    [
+     "Magician's Cord",
+     null,
+     "Bought with Undermine Reals. Priests and Warlocks can now use it."
+    ]
+   ]
+  ],
+  [
+   "Hotfixes: Dec 1 (3/3)",
+   "Item fixes",
+   [
+    [
+     "Don Rodrigo's Band",
+     null,
+     "No longer limited to one class."
+    ],
+    [
+     "Don Julio's and Rodrigo's",
+     null,
+     "The two Bands now share a unique-equipped category, so you can wear only one of them at a time."
+    ],
+    [
+     "Plated Armorfish",
+     null,
+     "Its Armor is no longer multiplied by Bear Form or Dire Bear Form."
+    ],
+    [
+     "Bleeds on items",
+     null,
+     "Bleed effects on items like the Barman Shanker were partly reduced by the target's armor by mistake. Fixed."
+    ]
+   ]
+  ],
+  [
+   "Hotfixes: Dec 1 (3/3)",
+   "Professions",
+   [
+    [
+     "Cooking: Pincer Bites",
+     null,
+     "Pincer Bites now needs Mild Spices instead of Simple Flour to craft."
+    ],
+    [
+     "Cooking: Skywall Souffle",
+     null,
+     "Skywall Souffle also needs Mild Spices instead of Simple Flour, and now needs only one Small Egg."
+    ],
+    [
+     "Engineering",
+     null,
+     "SAF-T Tabs and SAF-T Copper Bomb now correctly need Linen Cloth. They listed Linen Cloak by mistake."
+    ]
+   ]
+  ],
+  [
+   "Hotfixes: Dec 1 (3/3)",
+   "Quests",
+   [
+    [
+     "Tanaris: Tanaris Field Sampling",
+     null,
+     "The Model 4711-FTZ Power Source stayed in your bags after you completed the quest. It no longer does."
+    ],
+    [
+     "Dustwallow: Return of the King?",
+     null,
+     "In the quest \"The Return of the King?\" players could fail to spy on Jaina. That issue is fixed."
+    ]
+   ]
+  ]
+ ]
+}

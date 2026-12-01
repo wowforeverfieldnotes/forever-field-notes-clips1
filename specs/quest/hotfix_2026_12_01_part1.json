@@ -1,0 +1,118 @@
+{
+ "name": "hotfix_2026_12_01_part1",
+ "style": "frost",
+ "dense": true,
+ "objective": "Full notes: official Blizzard hotfix post, linked in the description.",
+ "pages": [
+  [
+   "Hotfixes: Dec 1 (1/3)",
+   "More health for all",
+   [
+    [
+     "Stamina",
+     null,
+     "Each point of Stamina above 20 now gives 15 health instead of 10. That is a 50% bigger health bonus from every point of Stamina on your gear."
+    ],
+    [
+     "Bandages, food, potions",
+     null,
+     "Health restored by bandages, food and healing potions is up 25%. This includes rejuvenation and discolored potions."
+    ],
+    [
+     "Drinks",
+     null,
+     "Mana restored by drinks is also up 25%, so casters keep pace with the bigger health pools."
+    ]
+   ]
+  ],
+  [
+   "Hotfixes: Dec 1 (1/3)",
+   "Blizzard's numbers",
+   [
+    [
+     "While leveling",
+     null,
+     "Blizzard says a typical leveling character gains about 25% more health from these changes. The exact amount depends on your class and gear."
+    ],
+    [
+     "At level 60",
+     null,
+     "A typical level 60 player in dungeon or Honor gear should gain about 35% more health."
+    ],
+    [
+     "Why: PvP burst",
+     null,
+     "It is part of a broader plan for PvP balance, mainly how fast burst damage kills players. Blizzard will keep watching PvP and expects more balance changes."
+    ]
+   ]
+  ],
+  [
+   "Hotfixes: Dec 1 (1/3)",
+   "Enemies hit harder",
+   [
+    [
+     "Outdoor enemies",
+     null,
+     "Enemies out in the world now deal 20% more damage. Blizzard says this goes with the player health increase."
+    ],
+    [
+     "Dungeons level 50+",
+     null,
+     "Enemies in high-level dungeons, level 50 and up, now deal 10% more damage, also to match the extra health."
+    ],
+    [
+     "Low-level dungeons",
+     null,
+     "Enemies in lower-level dungeons are not changed. So your health goes up there, but their damage stays the same."
+    ]
+   ]
+  ],
+  [
+   "Hotfixes: Dec 1 (1/3)",
+   "Druid and Arcane Mage",
+   [
+    [
+     "Demoralizing Roar",
+     null,
+     "Demoralizing Roar now correctly taps the targets it hits for the Druid who cast it."
+    ],
+    [
+     "Feral: Feral Charge (Cat)",
+     null,
+     "Feral Charge in Cat Form no longer breaks Prowl when the charge fails with No Path Available or No Line of Sight. A failed charge now keeps you stealthed."
+    ],
+    [
+     "Mage, Arcane: Frostfire Bolt",
+     null,
+     "Frostfire Bolt was getting twice the normal bonus from Arcane Blast stacks. That bug is fixed."
+    ],
+    [
+     "Arcane: Clearcasting",
+     null,
+     "Clearcasting was rolling during lower ranks of Arcane Blizzard, and rolling twice at max rank. Both bugs are fixed."
+    ]
+   ]
+  ],
+  [
+   "Hotfixes: Dec 1 (1/3)",
+   "Fire and Frost Mage",
+   [
+    [
+     "Fire: Pyroblast",
+     null,
+     "Casting two Pyroblasts back to back let the second one benefit from your active Heating Up stacks minus 1. That is fixed."
+    ],
+    [
+     "Frost: Fingers of Frost",
+     null,
+     "Fingers of Frost now rolls once per wave of Blizzard, not once for every target the area spell hits."
+    ],
+    [
+     "Why",
+     null,
+     "Blizzard says it will still very likely proc during a full Blizzard channel, but it will no longer spam procs while you channel."
+    ]
+   ]
+  ]
+ ]
+}
