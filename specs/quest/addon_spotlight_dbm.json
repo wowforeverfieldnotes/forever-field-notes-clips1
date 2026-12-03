@@ -1,0 +1,102 @@
+{
+ "name": "addon_spotlight_dbm",
+ "style": "arcane",
+ "dense": true,
+ "objective": "What's your must-have raid addon? Sources: CurseForge, CurseForge Blog (Nov 12).",
+ "pages": [
+  [
+   "Addon Spotlight",
+   "Deadly Boss Mods",
+   [
+    [
+     "Raid week pick",
+     null,
+     "Raids unlock December 9, so this week's useful addon spotlight is Deadly Boss Mods, or DBM."
+    ],
+    [
+     "What it is",
+     null,
+     "An encounter helper that shows what's coming in a boss fight and what you need to do, at a glance."
+    ],
+    [
+     "Supports Forever",
+     null,
+     "Its CurseForge page lists a WoW: Forever version."
+    ],
+    [
+     "Huge numbers",
+     null,
+     "CurseForge shows about 638 million total downloads."
+    ]
+   ]
+  ],
+  [
+   "Addon Spotlight",
+   "What DBM does",
+   [
+    [
+     "Timer bars",
+     null,
+     "Bars count down to each boss ability, colored by type, and grow as they get close."
+    ],
+    [
+     "Warnings",
+     null,
+     "Colored raid warnings with icons, filtered by your role, plus screen flashes and sounds for critical moments."
+    ],
+    [
+     "Info frames",
+     null,
+     "Quick overviews of what's happening in the fight."
+    ],
+    [
+     "Disconnect recovery",
+     null,
+     "If you crash or disconnect mid-fight, it restores your timers and combat status."
+    ]
+   ]
+  ],
+  [
+   "Addon Spotlight",
+   "Why it's light",
+   [
+    [
+     "Load on demand",
+     null,
+     "Boss modules only load when you enter the matching instance, so they cost nothing the rest of the time."
+    ],
+    [
+     "Customizable",
+     null,
+     "Supports SharedMedia sounds and textures and voice packs, and works alongside WeakAuras."
+    ],
+    [
+     "Whisper replies",
+     null,
+     "It can auto-reply to whispers during boss fights. You can turn this off."
+    ]
+   ]
+  ],
+  [
+   "Addon Spotlight",
+   "Pair it with",
+   [
+    [
+     "Details!",
+     null,
+     "Combat analysis for damage and healing, recommended for dungeons and raids by CurseForge's Forever addon list."
+    ],
+    [
+     "PP Forever",
+     null,
+     "A buff manager from the same list, handy for raid buff checks."
+    ],
+    [
+     "BugGrabber and BugSack",
+     null,
+     "The same list calls these must-haves for catching addon errors."
+    ]
+   ]
+  ]
+ ]
+}

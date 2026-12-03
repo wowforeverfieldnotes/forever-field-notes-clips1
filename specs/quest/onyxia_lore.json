@@ -1,0 +1,92 @@
+{
+ "name": "onyxia_lore",
+ "style": "fel",
+ "dense": true,
+ "objective": "5 days until raids unlock in WoW: Forever. Is your Drakefire Amulet ready? Sources: Blizzard, Warcraft Wiki.",
+ "pages": [
+  [
+   "5 Days Left",
+   "Who is Onyxia?",
+   [
+    [
+     "Deathwing's daughter",
+     null,
+     "Onyxia is the daughter of Deathwing and his consort Sintharia, and broodmother of the black dragonflight."
+    ],
+    [
+     "Nefarian's twin",
+     null,
+     "Her twin brother is Nefarian. The black dragons run their schemes from Blackrock Spire."
+    ],
+    [
+     "Named for a gem",
+     null,
+     "Her name comes from onyx, a black gemstone."
+    ]
+   ]
+  ],
+  [
+   "5 Days Left",
+   "Lady Katrana Prestor",
+   [
+    [
+     "A dragon at court",
+     null,
+     "Onyxia disguises herself as Lady Katrana Prestor, a Stormwind noblewoman and royal adviser."
+    ],
+    [
+     "Pulling the strings",
+     null,
+     "With King Varian missing, she steers the court and keeps help away from places like Westfall and Darkshire."
+    ],
+    [
+     "The Drakefire Amulet",
+     null,
+     "She uses the Drakefire Amulet to control Highlord Bolvar Fordragon. It's the same amulet your raid needs to enter her lair."
+    ]
+   ]
+  ],
+  [
+   "5 Days Left",
+   "Her lair",
+   [
+    [
+     "Dustwallow Marsh",
+     null,
+     "Onyxia's Lair is a fiery cave in Dustwallow Marsh. Her brood spreads from there into the Wyrmbog."
+    ],
+    [
+     "40 players",
+     null,
+     "In WoW: Forever, Onyxia's Lair is a 40-player raid that unlocks December 9 for level 60 players."
+    ],
+    [
+     "Three phases of fire",
+     null,
+     "Blizzard says the fight has three phases with fire, and advises fire resistance gear."
+    ]
+   ]
+  ],
+  [
+   "5 Days Left",
+   "Did you know?",
+   [
+    [
+     "Deep Breath",
+     null,
+     "Her signature attack: she takes to the air and breathes fire across the ground. Don't stand in front of her."
+    ],
+    [
+     "First ever raid kill",
+     null,
+     "Per Warcraft Wiki, Onyxia was the first raid boss ever killed in WoW, on January 28, 2005."
+    ],
+    [
+     "First dragon made",
+     null,
+     "She was also the first dragon Blizzard created during WoW's development."
+    ]
+   ]
+  ]
+ ]
+}

@@ -1,0 +1,128 @@
+{
+ "name": "warrior_changes",
+ "style": "frost",
+ "dense": true,
+ "objective": "Arms, Fury or Protection? Source: Blizzard's Warrior class deep dive (pre-launch; details may have changed).",
+ "pages": [
+  [
+   "Warrior Changes",
+   "Rage reworked",
+   [
+    [
+     "Rage from hits taken",
+     null,
+     "Same formula as before, but it ignores your Armor, and absorb shields no longer cut the Rage you get."
+    ],
+    [
+     "Rage from hits dealt",
+     null,
+     "Now based on your weapon's speed."
+    ],
+    [
+     "Crits pay more",
+     null,
+     "Critical strikes give 75% more Rage than normal hits."
+    ]
+   ]
+  ],
+  [
+   "Warrior Changes",
+   "Stances and new tools",
+   [
+    [
+     "Tactical Mastery at 14",
+     null,
+     "Keep 10 Rage when you change stances. A talent raises this to 25."
+    ],
+    [
+     "Victory Rush at 20",
+     null,
+     "Usable for 20 seconds after a kill. It scales with Attack Power and heals you for 10% of max health, on a 30-second cooldown."
+    ],
+    [
+     "Thunder Clap",
+     null,
+     "Usable in Defensive Stance with much better Attack Power scaling, on a 6-second cooldown."
+    ],
+    [
+     "Separate cooldowns",
+     null,
+     "Recklessness, Shield Wall and Retaliation no longer share a cooldown. Shield Wall and Retaliation are 15 minutes."
+    ]
+   ]
+  ],
+  [
+   "Warrior Changes",
+   "Arms highlights",
+   [
+    [
+     "Spearing Strike at 16",
+     null,
+     "15 Rage, 20-second cooldown. It dismounts the target and deals double damage to mounted targets, Dragons and Giants."
+    ],
+    [
+     "Weaponmaster",
+     null,
+     "One talent replaces the weapon specializations: Axes and Polearms add crit, Maces and Staves ignore armor, Swords can strike again."
+    ],
+    [
+     "Improved Slam",
+     null,
+     "Slam's cast time and cooldown drop, and it no longer resets your auto-attack swing."
+    ]
+   ]
+  ],
+  [
+   "Warrior Changes",
+   "Fury highlights",
+   [
+    [
+     "Raging Blows at 16",
+     null,
+     "Whirlwind hits with both weapons while dual-wielding, and Cleave costs less Rage."
+    ],
+    [
+     "Boundless Rage",
+     null,
+     "A new talent that raises your maximum Rage."
+    ],
+    [
+     "Bloodthirst",
+     null,
+     "No longer heals. It now gives 10% movement speed for 10 seconds."
+    ],
+    [
+     "Death Wish",
+     null,
+     "Now increases all damage you take while it's active."
+    ]
+   ]
+  ],
+  [
+   "Warrior Changes",
+   "Protection highlights",
+   [
+    [
+     "Vanguard at 16",
+     null,
+     "Use Charge in Defensive Stance."
+    ],
+    [
+     "Shield Specialization",
+     null,
+     "Blocks can generate 5 Rage instead of 1."
+    ],
+    [
+     "Master of Defense",
+     null,
+     "Chance to gain 5 Rage when you dodge or parry with a shield equipped."
+    ],
+    [
+     "Bastion",
+     null,
+     "Increases all damage you deal while a shield is equipped."
+    ]
+   ]
+  ]
+ ]
+}

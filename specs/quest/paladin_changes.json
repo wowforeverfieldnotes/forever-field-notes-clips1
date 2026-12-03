@@ -1,0 +1,123 @@
+{
+ "name": "paladin_changes",
+ "style": "ember",
+ "dense": true,
+ "objective": "Undead or Human Paladin? Source: Blizzard's Paladin class deep dive (pre-launch; details may have changed).",
+ "pages": [
+  [
+   "Paladin Changes",
+   "New baseline spells",
+   [
+    [
+     "Holy Strike at 6",
+     null,
+     "An instant Holy attack for 50% of weapon damage, plus a bonus that grows with each rank."
+    ],
+    [
+     "Seal of Fury at 10",
+     null,
+     "Swings deal bonus Holy damage and give a small absorb shield. Its Judgement taunts from 10 yards."
+    ],
+    [
+     "Consecration at 20",
+     null,
+     "Every Paladin learns it now. It hits the first 4 enemies hard and others lightly."
+    ],
+    [
+     "Lay on Hands",
+     null,
+     "The cooldown drops from 1 hour to 20 minutes."
+    ]
+   ]
+  ],
+  [
+   "Paladin Changes",
+   "Quality of life",
+   [
+    [
+     "Judgement keeps your Seal",
+     null,
+     "Judgement no longer uses up your active Seal."
+    ],
+    [
+     "Raid-wide resist auras",
+     null,
+     "Fire, Frost and Shadow Resistance Auras now reach raid members within 30 yards."
+    ],
+    [
+     "Blessing of Kings",
+     null,
+     "Now baseline for every Paladin instead of a Protection talent."
+    ]
+   ]
+  ],
+  [
+   "Paladin Changes",
+   "Holy highlights",
+   [
+    [
+     "Holy Shock at 21 points",
+     null,
+     "Moved down from 31 points, and its cooldown drops from 30 to 10 seconds."
+    ],
+    [
+     "Divine Favor at 16",
+     null,
+     "It's now the new 16-point gold talent."
+    ],
+    [
+     "Light's Vigil at 31",
+     null,
+     "Mark an ally or enemy for 30 seconds. Your next Holy Shock on them skips its cooldown, and on allies it heals the whole party."
+    ]
+   ]
+  ],
+  [
+   "Paladin Changes",
+   "Protection highlights",
+   [
+    [
+     "Swift Judgement at 16",
+     null,
+     "Free, on a 1-minute cooldown: it instantly resets Judgement and makes the next one free."
+    ],
+    [
+     "Templar's Bulwark at 21",
+     null,
+     "Absorbs damage equal to 100% of your max health for 8 seconds, on a 5-minute cooldown."
+    ],
+    [
+     "Shield Specialization",
+     null,
+     "Blocks can restore 6% of your max mana, once every 3 seconds."
+    ],
+    [
+     "Reckoning",
+     null,
+     "Can now also trigger from blocking, up to a 40% chance."
+    ]
+   ]
+  ],
+  [
+   "Paladin Changes",
+   "Retribution highlights",
+   [
+    [
+     "Sacred Arbiter at 16",
+     null,
+     "Holy Strike hits 20% harder and refreshes every Judgement on the target."
+    ],
+    [
+     "Repentance at 21",
+     null,
+     "Moved down from 31 points."
+    ],
+    [
+     "Twist of Light at 31",
+     null,
+     "Seal twisting returns: swap Seals and your next swing gets both the old and new Seal's effects."
+    ]
+   ]
+  ]
+ ]
+}

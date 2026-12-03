@@ -1,0 +1,128 @@
+{
+ "name": "ruins_of_lordaeron",
+ "style": "dusk",
+ "dense": true,
+ "objective": "Did you find both secret bosses? Sources: Blizzard, Warcraft Tavern Ruins of Lordaeron guide.",
+ "pages": [
+  [
+   "Ruins of Lordaeron",
+   "Where and when",
+   [
+    [
+     "Levels 15 to 20",
+     null,
+     "Blizzard lists it for levels 15 to 20. The group finder runs up to 22, per Warcraft Tavern."
+    ],
+    [
+     "Outside Undercity",
+     null,
+     "The part of Lordaeron's old capital the Forsaken never turned into Undercity, in Tirisfal Glades."
+    ],
+    [
+     "The entrance",
+     null,
+     "As you pass Undercity's front gate, take the stairs on your left before the keep, at 72.4, 11.6."
+    ],
+    [
+     "Mostly Horde",
+     null,
+     "It's mainly a Horde dungeon, but Alliance can enter and has its own quests."
+    ]
+   ]
+  ],
+  [
+   "Ruins of Lordaeron",
+   "Getting there and quests",
+   [
+    [
+     "Alliance route",
+     null,
+     "Menethil boat to Southshore, then west into Silverpine and north to Tirisfal. Get inside before you die: your ghost appears in the courtyard."
+    ],
+    [
+     "Horde quests",
+     null,
+     "Light's Justice and The New Plague (Undercity), The Wrath of Rath'mael (Tirisfal) and A Frightened Request (Silverpine)."
+    ],
+    [
+     "Alliance quests",
+     null,
+     "Abominable Creatures from Captain Truman just inside, plus Bloodied Insignia from undead drops."
+    ],
+    [
+     "Both factions",
+     null,
+     "Look for a Crest of Lordaeron hidden in random spots, and find Edward's body in the graveyard."
+    ]
+   ]
+  ],
+  [
+   "Ruins of Lordaeron",
+   "Main bosses",
+   [
+    [
+     "Witherfang",
+     null,
+     "A spider that doesn't pull her friends, so pull her alone from range. Kill her Broodlings first."
+    ],
+    [
+     "The Baron",
+     null,
+     "Tank him against a wall, since his knockback stuns. Keep melee behind him and spread out ranged."
+    ],
+    [
+     "Bjork",
+     null,
+     "His Anti-Magic Shield blocks spells, so switch to physical damage or wait it out."
+    ],
+    [
+     "Rath'mael",
+     null,
+     "The final boss casts Flamestrike on the tank, so keep melee out of it."
+    ]
+   ]
+  ],
+  [
+   "Ruins of Lordaeron",
+   "Two secret bosses",
+   [
+    [
+     "Viktor the Vile",
+     null,
+     "Click the fireplace in the burned-down house, beat five waves of adds, then fight him with full mana."
+    ],
+    [
+     "The Abandoned",
+     null,
+     "Click the glowing-eyed statue past the graveyard and beat three waves. Interrupt Drain Life on the tank."
+    ],
+    [
+     "Rare captain",
+     null,
+     "The Lordaeron Captain can spawn on the west side. Horde can kill him; Alliance can't."
+    ]
+   ]
+  ],
+  [
+   "Ruins of Lordaeron",
+   "Watch out for",
+   [
+    [
+     "Ghoul Plague",
+     null,
+     "A rare 30-minute disease that slows you and lowers your damage. Cure it quickly."
+    ],
+    [
+     "Stone Watchers",
+     null,
+     "Gargoyles that sit like statues until you get close. During Stone Slumber they're immune to physical damage, so use magic."
+    ],
+    [
+     "Banshee curses",
+     null,
+     "Wailing Banshees curse you to miss more. Decurse if you can."
+    ]
+   ]
+  ]
+ ]
+}

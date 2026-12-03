@@ -1,0 +1,144 @@
+{
+ "name": "hall_of_thanes_guide",
+ "style": "parchment",
+ "dense": true,
+ "objective": "Have you cleared it yet? Sources: Blizzard, Warcraft Tavern Hall of Thanes guide.",
+ "pages": [
+  [
+   "Hall of Thanes",
+   "Where and when",
+   [
+    [
+     "Levels 13 to 18",
+     null,
+     "Blizzard lists Hall of Thanes for levels 13 to 18. The in-game group finder runs up to 20, per Warcraft Tavern."
+    ],
+    [
+     "Under Ironforge",
+     null,
+     "An ancient dwarven burial site deep beneath Ironforge, being plundered by Dark Iron dwarves."
+    ],
+    [
+     "Finding the door",
+     null,
+     "In the king's hall, turn left from Magni's throne into the web-covered passage at 43.5, 52.0 and follow it down."
+    ],
+    [
+     "Mind the lava",
+     null,
+     "Ironforge is built over lava, and falling in is lethal on the way down."
+    ]
+   ]
+  ],
+  [
+   "Hall of Thanes",
+   "Before you go in",
+   [
+    [
+     "The Alliance's RFC",
+     null,
+     "It's the Alliance counterpart to Ragefire Chasm. Horde can get in, but it's hard and there are no Horde quests."
+    ],
+    [
+     "Disease warning",
+     null,
+     "Bloodhound Runts spread a disease that raises physical damage taken. No cleanser? Bring Simple Poultices or use Stoneform."
+    ]
+   ]
+  ],
+  [
+   "Hall of Thanes",
+   "Five quests",
+   [
+    [
+     "Outside the door",
+     null,
+     "Important Heirlooms from Thom Filch, just outside the dungeon, and The Restless Dead from Afadra Dunwall, up the stairs from the entrance."
+    ],
+    [
+     "From Dun Morogh",
+     null,
+     "Old Ironforge Incursion starts from a Dark Iron Map dropped by a Dark Iron Spy in Dun Morogh."
+    ],
+    [
+     "Inside the dungeon",
+     null,
+     "An Ancient Grudge comes from a Ghostly Attendant inside. The Treaty of Understanding starts from a tablet in the last room; hand it to King Magni."
+    ]
+   ]
+  ],
+  [
+   "Hall of Thanes",
+   "Bosses 1 and 2",
+   [
+    [
+     "Faldrim Anvilmar",
+     null,
+     "Clear the ghosts first. He curses the tank for 20% slower attacks and casting for about 10 minutes, so dispel it if you can."
+    ],
+    [
+     "Mind Blast",
+     null,
+     "Faldrim's Mind Blast can be interrupted, though you don't have to."
+    ],
+    [
+     "Magmatus",
+     null,
+     "A fire elemental with a Dark Iron Summoner beside him. Kill the Summoner first."
+    ],
+    [
+     "Fire pulses",
+     null,
+     "Magmatus pulses fire around himself, so ranged stay back and healers watch the melee."
+    ]
+   ]
+  ],
+  [
+   "Hall of Thanes",
+   "Bosses 3 and 4",
+   [
+    [
+     "Plunder",
+     null,
+     "A stone golem whose big move is Knockback. Tank it with your back to a wall."
+    ],
+    [
+     "Durgen Dirgehammer",
+     null,
+     "The final boss and leader of the Dark Iron raid, in the Reliquary of Kings with two Lesser Stone Golems. Kill the golems first."
+    ],
+    [
+     "Fear",
+     null,
+     "Durgen casts an area fear, so clear the room before you pull. A Tremor Totem helps."
+    ],
+    [
+     "Blast the kegs",
+     null,
+     "Shoot the Seaforium Blasting Powder kegs around the dungeon to damage nearby enemies."
+    ]
+   ]
+  ],
+  [
+   "Hall of Thanes",
+   "Loot to look for",
+   [
+    [
+     "Faldrim",
+     null,
+     "Aetherwisp Bracers, Ephemeral Choker and Spiritwraith Drape."
+    ],
+    [
+     "Magmatus",
+     null,
+     "Fang of Magmatus (dagger), Flamefist Grips and Kindlegem Girdle."
+    ],
+    [
+     "Plunder and Durgen",
+     null,
+     "Golemheart Stave, Treads of the Protector Golem, Durgen's Crescent Axe and Robes of the Disgraced Thane."
+    ]
+   ]
+  ]
+ ]
+}
