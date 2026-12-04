@@ -1,0 +1,92 @@
+{
+ "name": "hotfix_2026_12_03",
+ "style": "frost",
+ "dense": true,
+ "objective": "Full notes: official Blizzard hotfix post, linked in the description.",
+ "pages": [
+  [
+   "Hotfixes: Dec 3",
+   "Classes",
+   [
+    [
+     "Dire Maul Tribute",
+     null,
+     "The Dire Maul Tribute buffs stayed on players even after they died. Blizzard has fixed this, so the buffs now end when you die."
+    ],
+    [
+     "Retribution: Eye for an Eye",
+     null,
+     "Eye for an Eye was hitting the Paladin's current target instead of the enemy that actually attacked the Paladin. It now hits the attacker."
+    ],
+    [
+     "Eye for an Eye and HoTs",
+     null,
+     "Eye for an Eye also dealt damage when the Paladin got a critical heal from a heal over time effect. That no longer happens."
+    ]
+   ]
+  ],
+  [
+   "Hotfixes: Dec 3",
+   "Paladin and Rogue",
+   [
+    [
+     "Sanctified Judgements",
+     null,
+     "When taken together with Benediction, the Sanctified Judgements talent gave back more Mana than intended. Fixed."
+    ],
+    [
+     "Assassination: Relentless Strikes",
+     null,
+     "Relentless Strikes was being treated as if it were always at its full 5/5 rank, no matter how many points you spent. It now uses your real rank."
+    ],
+    [
+     "Subtlety: Shank",
+     null,
+     "Preparation was not resetting the cooldowns of Shank. It now resets them as intended."
+    ]
+   ]
+  ],
+  [
+   "Hotfixes: Dec 3",
+   "Warlock, Dungeon, Item",
+   [
+    [
+     "Demonology: Demonic Aegis",
+     null,
+     "Demonic Aegis made Demon Skin and Demon Armor fall off when you entered or left an instance. That no longer happens."
+    ],
+    [
+     "Stratholme: Baron Rivendare",
+     null,
+     "Baron Rivendare now opens the outer portcullis when he dies or when he resets."
+    ],
+    [
+     "Discombobulator Ray",
+     null,
+     "A bug stopped the Discombobulator Ray from dismounting its targets. Fixed: it dismounts them again."
+    ]
+   ]
+  ],
+  [
+   "Hotfixes: Dec 3",
+   "NPCs, Event, Quests",
+   [
+    [
+     "Stormwind Crier",
+     null,
+     "A Stormwind Crier now announces that Alliance heroes have slain Rend Blackhand, warchief of Blackrock's Dark Horde, just as Major Mattingly is about to report on a black dragon's demise."
+    ],
+    [
+     "Fishing Extravaganza",
+     null,
+     "In the Stranglethorn Fishing Extravaganza, Tastyfish schools now keep spawning for the rest of the event, even after all winners are declared."
+    ],
+    [
+     "A Crumpled-Up Note",
+     null,
+     "This quest no longer drops incorrectly for Horde players in Blackrock Depths."
+    ]
+   ]
+  ]
+ ]
+}
