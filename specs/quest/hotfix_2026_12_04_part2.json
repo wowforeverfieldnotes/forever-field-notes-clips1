@@ -1,0 +1,144 @@
+{
+ "name": "hotfix_2026_12_04_part2",
+ "style": "arcane",
+ "dense": true,
+ "objective": "Full notes: official Blizzard hotfix post, linked in the description.",
+ "pages": [
+  [
+   "Class Tuning: Dec 4 (2/2)",
+   "Paladin: Protection",
+   [
+    [
+     "Righteous Fury",
+     null,
+     "Righteous Fury now adds 80% to all threat you generate, up from 33%."
+    ],
+    [
+     "Seal of Fury, Judgement",
+     null,
+     "Damage from Seal of Fury, Judgement of Fury and Holy Shield is reduced by about 18%."
+    ],
+    [
+     "Seal of Fury absorb",
+     null,
+     "Seal of Fury now converts 100% of its damage into an absorb, up from 50%."
+    ]
+   ]
+  ],
+  [
+   "Class Tuning: Dec 4 (2/2)",
+   "Paladin: more",
+   [
+    [
+     "Imp. Righteous Fury",
+     null,
+     "Improved Righteous Fury now reduces damage taken while Righteous Fury is active by 4/8/12%, up from 3/6/9%."
+    ],
+    [
+     "Holy: Holy Shock",
+     null,
+     "Holy Shock's base healing, before any modifiers, is increased by 20%."
+    ],
+    [
+     "Holy: Oath of Light",
+     null,
+     "The benefits of Oath of Light are increased by about 50%."
+    ]
+   ]
+  ],
+  [
+   "Class Tuning: Dec 4 (2/2)",
+   "Shadow Priest, Rogue",
+   [
+    [
+     "Shadow Weaving",
+     null,
+     "Each stack of Shadow Weaving now increases Shadow damage by 3%, up from 2%."
+    ],
+    [
+     "Improved Mind Flay",
+     null,
+     "Each later tick of Mind Flay now deals 18/25% more damage by rank, up from 10/20%."
+    ],
+    [
+     "Rogue: Eviscerate",
+     null,
+     "Eviscerate damage is increased by 11%."
+    ]
+   ]
+  ],
+  [
+   "Class Tuning: Dec 4 (2/2)",
+   "Rogue: poisons, bleeds",
+   [
+    [
+     "Deadly Poison",
+     null,
+     "Deadly Poison damage is increased by 35%."
+    ],
+    [
+     "Instant Poison",
+     null,
+     "Instant Poison damage is increased by 20%."
+    ],
+    [
+     "Garrote and Rupture",
+     null,
+     "Both Garrote and Rupture deal 18% more damage."
+    ],
+    [
+     "Assassination: Mutilate",
+     null,
+     "Base damage raised to 100% of weapon damage (was 90%). The bonus against Poisoned targets rises to 50% (was 20%)."
+    ]
+   ]
+  ],
+  [
+   "Class Tuning: Dec 4 (2/2)",
+   "Rogue: Combat, Subtlety",
+   [
+    [
+     "Combat: Aggression",
+     null,
+     "Aggression now raises Eviscerate and Sinister Strike damage by 10/20/30%, up from 5/10/15%."
+    ],
+    [
+     "Subtlety: Hemorrhage",
+     null,
+     "Base damage rises to 145% of weapon damage (was 100%), or 210% with a dagger (was 145%). It now boosts your Rupture and Garrote damage by 40%, up from 15%."
+    ],
+    [
+     "Subtlety: Boot Knife",
+     null,
+     "When Boot Knife triggers, it now also lowers the cost of your next Finishing Move by 10 Energy."
+    ],
+    [
+     "Subtlety: Death Mark",
+     null,
+     "The cap on damage Death Mark can store is increased by 50%."
+    ]
+   ]
+  ],
+  [
+   "Class Tuning: Dec 4 (2/2)",
+   "Shaman",
+   [
+    [
+     "Elemental: Call of Thunder",
+     null,
+     "The Call of Thunder talent now also reduces the mana cost of Lightning Bolt and Chain Lightning by 50%."
+    ],
+    [
+     "Lightning Mastery",
+     null,
+     "Elemental's Lightning Mastery cooldown is cut to 2 minutes, down from 3 minutes."
+    ],
+    [
+     "Enhancement: Maelstrom",
+     null,
+     "Maelstrom Weapon now also raises Spell Hit chance by 1/3/5/7/9%, and Lightning Bolt damage per Maelstrom stack by 3/6/9/12/15%."
+    ]
+   ]
+  ]
+ ]
+}

@@ -1,0 +1,129 @@
+{
+ "name": "hotfix_2026_12_04_part1",
+ "style": "ember",
+ "dense": true,
+ "objective": "Full notes: official Blizzard hotfix post, linked in the description.",
+ "pages": [
+  [
+   "Class Tuning: Dec 4 (1/2)",
+   "Why and when",
+   [
+    [
+     "Why this tuning",
+     null,
+     "More WoW: Forever players have now reached level 60. Using player data and feedback, Blizzard is tuning the biggest outlier classes to bring over- and under-performers closer together."
+    ],
+    [
+     "When it goes live",
+     null,
+     "In hotfixes today, December 4, and on Monday, December 7. Blizzard did not say which change lands on which day; each one will be confirmed in its hotfixes update."
+    ],
+    [
+     "More to come",
+     null,
+     "Blizzard expects more tuning as more players reach 60 and get stronger gear, and says it will announce those changes too."
+    ]
+   ]
+  ],
+  [
+   "Class Tuning: Dec 4 (1/2)",
+   "Druid: Bear defense",
+   [
+    [
+     "Natural Reaction",
+     null,
+     "The Dodge bonus is doubled: now 2/4/6/8/10% by rank, up from 1/2/3/4/5%."
+    ],
+    [
+     "Thick Hide",
+     null,
+     "Armor per level raised to 1/2/3 by rank, up from 0.66/1.33/2."
+    ],
+    [
+     "Lacerate damage",
+     null,
+     "Lacerate now deals 20% weapon damage per stack, up from 10%."
+    ]
+   ]
+  ],
+  [
+   "Class Tuning: Dec 4 (1/2)",
+   "Druid: Bear threat",
+   [
+    [
+     "Maul",
+     null,
+     "Maul's threat multiplier is reduced to 1.2, down from 1.75."
+    ],
+    [
+     "Lacerate threat",
+     null,
+     "The threat multiplier on Lacerate's weapon damage drops to 1.5 (was 3.33), and on its damage over time to 2.3 (was 3.33)."
+    ],
+    [
+     "Primal Bite",
+     null,
+     "Primal Bite's threat multiplier is reduced to 2.1, down from 3."
+    ]
+   ]
+  ],
+  [
+   "Class Tuning: Dec 4 (1/2)",
+   "Hunter: damage down",
+   [
+    [
+     "All Hunter specs",
+     null,
+     "Blizzard is lowering damage across every Hunter spec, and notes this will also reduce Hunter burst damage in PvP."
+    ],
+    [
+     "Strider Kick",
+     null,
+     "Strider Kick now shares a cooldown with Aimed Shot and Multi-Shot. The tooltips will be updated in a future hotfix."
+    ],
+    [
+     "Arcane Shot",
+     null,
+     "Damage on all ranks of Arcane Shot is reduced by about 30%."
+    ]
+   ]
+  ],
+  [
+   "Class Tuning: Dec 4 (1/2)",
+   "Hunter: auras",
+   [
+    [
+     "Hunter's Mark",
+     null,
+     "Now grants 90 Ranged Attack Power at max rank, down from 143. Lower ranks are reduced by the same proportion."
+    ],
+    [
+     "Trueshot Aura",
+     null,
+     "Now grants 90 Ranged Attack Power at max rank, down from 100. Lower ranks are reduced by the same proportion."
+    ],
+    [
+     "Lone Wolf",
+     null,
+     "The damage bonus you get while you have no pet is reduced to 15%, down from 20%."
+    ]
+   ]
+  ],
+  [
+   "Class Tuning: Dec 4 (1/2)",
+   "Hunter: Volley, Hawk",
+   [
+    [
+     "Volley",
+     null,
+     "Volley now has a 30 second cooldown."
+    ],
+    [
+     "Summon Hawk",
+     null,
+     "Hawk damage is reduced by about 25%. Blizzard says this offsets an unintended increase to pet damage that came from a previous fix."
+    ]
+   ]
+  ]
+ ]
+}
