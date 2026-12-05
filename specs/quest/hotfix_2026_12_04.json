@@ -1,0 +1,108 @@
+{
+ "name": "hotfix_2026_12_04",
+ "style": "fel",
+ "dense": true,
+ "objective": "Full notes: official Blizzard hotfix post, linked in the description.",
+ "pages": [
+  [
+   "Hotfixes: Dec 4",
+   "What this update is",
+   [
+    [
+     "Hunter tuning is live",
+     null,
+     "The December 4 hotfixes apply the Hunter changes from Blizzard's \"Class Tuning Incoming - December 4-7\" post. They are now confirmed in the official hotfix notes."
+    ],
+    [
+     "Other classes",
+     null,
+     "The Druid, Paladin, Priest, Rogue and Shaman changes from that tuning post are not in the December 4 hotfix section. Blizzard's tuning post said changes arrive on December 4 and Monday, December 7."
+    ],
+    [
+     "Also in this update",
+     null,
+     "One dungeon fix for Blackmaw Hold and one quest fix for \"The Great Masquerade\"."
+    ]
+   ]
+  ],
+  [
+   "Hotfixes: Dec 4",
+   "Hunter: damage down",
+   [
+    [
+     "All Hunter specs",
+     null,
+     "Blizzard is reducing damage for all Hunter specs. Its developers' note says this also lowers Hunter burst potential in PvP."
+    ],
+    [
+     "Strider Kick",
+     null,
+     "Strider Kick now shares a cooldown with Aimed Shot and Multi-Shot. Blizzard says the tooltips will be updated in a future hotfix."
+    ],
+    [
+     "Arcane Shot",
+     null,
+     "Damage on all ranks of Arcane Shot is reduced by approximately 30%."
+    ]
+   ]
+  ],
+  [
+   "Hotfixes: Dec 4",
+   "Hunter: auras, Lone Wolf",
+   [
+    [
+     "Hunter's Mark",
+     null,
+     "Now grants 90 Ranged Attack Power at max rank, down from 143. Lower ranks are reduced proportionately."
+    ],
+    [
+     "Trueshot Aura",
+     null,
+     "Now grants 90 Ranged Attack Power at max rank, down from 100. Lower ranks are reduced proportionately."
+    ],
+    [
+     "Lone Wolf",
+     null,
+     "The damage bonus while you have no pet out is now 15%, down from 20%."
+    ]
+   ]
+  ],
+  [
+   "Hotfixes: Dec 4",
+   "Hunter: Volley, Hawk",
+   [
+    [
+     "Volley",
+     null,
+     "Volley now has a 30 second cooldown."
+    ],
+    [
+     "Summon Hawk",
+     null,
+     "Hawk damage is reduced by approximately 25%."
+    ],
+    [
+     "Why the Hawk change",
+     null,
+     "Blizzard's developers' note says this accounts for an unintended increase to pet damage that came from a previous fix."
+    ]
+   ]
+  ],
+  [
+   "Hotfixes: Dec 4",
+   "Dungeon and Quest",
+   [
+    [
+     "Blackmaw Hold",
+     null,
+     "Elder Bloodmane's Purge spell can no longer remove player buffs, so your buffs stay on during that fight."
+    ],
+    [
+     "The Great Masquerade",
+     null,
+     "Reginald Windsor is now immune to Sap and similar effects during the quest \"The Great Masquerade\"."
+    ]
+   ]
+  ]
+ ]
+}
