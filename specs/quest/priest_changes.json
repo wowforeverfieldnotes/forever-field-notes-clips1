@@ -1,0 +1,128 @@
+{
+ "name": "priest_changes",
+ "style": "parchment",
+ "dense": true,
+ "objective": "Discipline, Holy or Shadow? Source: Blizzard's Priest class deep dive (pre-launch; details may have changed).",
+ "pages": [
+  [
+   "Priest Changes",
+   "For every Priest",
+   [
+    [
+     "Fear Ward for all",
+     null,
+     "Fear Ward and Devouring Plague are learned by every Priest at level 20, whatever their race."
+    ],
+    [
+     "Shadow Word: Death at 32",
+     null,
+     "Now baseline: instant Shadow damage on a 15-second cooldown. If the target survives, you take 10% of your max health."
+    ],
+    [
+     "Divine Spirit at 30",
+     null,
+     "Divine Spirit is baseline now too, and Fade's threat drop is doubled."
+    ],
+    [
+     "Better group heals",
+     null,
+     "Prayer of Healing now heals the target's party and pets, and several Priests can keep Renew on one target."
+    ]
+   ]
+  ],
+  [
+   "Priest Changes",
+   "New racial spells",
+   [
+    [
+     "Gnome",
+     null,
+     "Confounding Flash confuses up to 5 enemies for 3 seconds. Contingency Plan shields and heals an ally who drops below 35% health."
+    ],
+    [
+     "Dwarf and Human",
+     null,
+     "Chastise damages and roots a humanoid for 2 seconds. Divine Grace instantly heals an ally under 50% and removes Weakened Soul."
+    ],
+    [
+     "Night Elf and Undead",
+     null,
+     "Starshards hits much harder on a 30-second cooldown, and Elune's Grace halves incoming hits. Dark Sacrifice turns health into mana."
+    ]
+   ]
+  ],
+  [
+   "Priest Changes",
+   "Discipline highlights",
+   [
+    [
+     "Soul Warding at 16",
+     null,
+     "Cuts the cooldown and mana cost of Power Word: Shield."
+    ],
+    [
+     "Penance at 21",
+     null,
+     "A 2-second channel on a 12-second cooldown that damages enemies or heals allies every second."
+    ],
+    [
+     "Divine Aegis",
+     null,
+     "Critical heals leave a 12-second absorb shield based on the amount healed."
+    ],
+    [
+     "Twin Disciplines",
+     null,
+     "A new first-row talent that boosts the damage and healing of instant spells."
+    ]
+   ]
+  ],
+  [
+   "Priest Changes",
+   "Holy highlights",
+   [
+    [
+     "Binding Heal at 16",
+     null,
+     "A 1.5-second cast with no cooldown that heals you and your target, tuned to match Flash Heal."
+    ],
+    [
+     "Prayer of Mending at 31",
+     null,
+     "Heals the next time the target is hit, then jumps to another group member within 20 yards, up to 5 heals. 10-second cooldown."
+    ],
+    [
+     "Litany of Light",
+     null,
+     "Refunds some mana when you cast a different heal from your last one."
+    ],
+    [
+     "Removed",
+     null,
+     "Lightwell and Improved Prayer of Healing are gone."
+    ]
+   ]
+  ],
+  [
+   "Priest Changes",
+   "Shadow highlights",
+   [
+    [
+     "Vampiric Embrace at 16",
+     null,
+     "Now lasts 30 seconds on a 1-minute cooldown."
+    ],
+    [
+     "Devouring Contagion",
+     null,
+     "When a plagued target dies, Devouring Plague jumps to a new enemy within 5 yards."
+    ],
+    [
+     "Shadowform",
+     null,
+     "Halves Shadow spell mana costs, doubles their critical damage bonus, and allows all non-healing spells."
+    ]
+   ]
+  ]
+ ]
+}

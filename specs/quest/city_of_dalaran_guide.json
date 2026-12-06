@@ -1,0 +1,129 @@
+{
+ "name": "city_of_dalaran_guide",
+ "style": "arcane",
+ "dense": true,
+ "objective": "How many of the 8 bosses have you beaten? Sources: Blizzard, Warcraft Tavern City of Dalaran guide.",
+ "pages": [
+  [
+   "City of Dalaran",
+   "Where and how",
+   [
+    [
+     "Levels 28 to 33",
+     null,
+     "Blizzard lists it for levels 28 to 33. The group finder runs 28 to 35, per Warcraft Tavern."
+    ],
+    [
+     "Through the sewers",
+     null,
+     "The entrance is in Silverpine Forest at 69.3, 45.6. You need the Dalaran Sewer Key."
+    ],
+    [
+     "Getting the key",
+     null,
+     "Alliance: see Emissary Jaques in Southshore (48.3, 60.1). Horde: start with Magus Wordeen Voidglare in Tarren Mill (61.5, 20.9). Both end with Modera."
+    ]
+   ]
+  ],
+  [
+   "City of Dalaran",
+   "Quests and a reward",
+   [
+    [
+     "Horde quests",
+     null,
+     "Source of Power (Undercity), The Grave Knight (Tarren Mill), Opportunistic Education (inside) and Heart of Disruption."
+    ],
+    [
+     "Alliance quests",
+     null,
+     "Power Overwhelming and A Green Sample (Stormwind), plus Starving Arcane and Heart of Disruption from Modera."
+    ],
+    [
+     "Unlock the city",
+     null,
+     "Heart of Disruption lets you explore the non-instanced Dalaran. For Horde, it also makes the guards friendly."
+    ]
+   ]
+  ],
+  [
+   "City of Dalaran",
+   "Bosses 1 to 3",
+   [
+    [
+     "Atrexis the Grave Knight",
+     null,
+     "In the sewers. Tank his skeletons and purge Unholy Frenzy."
+    ],
+    [
+     "Lyn the Ignored (secret)",
+     null,
+     "Summoned with a Tome of Dalaran, from Shadowfang Keep's Black Tome. Remove her Curse of Thorns from the tank."
+    ],
+    [
+     "Mana Devourer",
+     null,
+     "In the Violet Hold. Drains everyone's mana, so it's a healing check."
+    ]
+   ]
+  ],
+  [
+   "City of Dalaran",
+   "Bosses 4 to 6",
+   [
+    [
+     "Arcane Anomaly",
+     null,
+     "Its Focal Blast beam rotates. Keep the whole group tight behind it."
+    ],
+    [
+     "Fel Ancient",
+     null,
+     "Talk to Magus Fansy Goodbringer to open the way. Break its roots and step out of the fel void zones."
+    ],
+    [
+     "Arcanic Enigma",
+     null,
+     "Kill the two Mana Phantoms first. Ranged stay out of its silence."
+    ]
+   ]
+  ],
+  [
+   "City of Dalaran",
+   "The last two",
+   [
+    [
+     "Unstable Sentinel",
+     null,
+     "Spread out and get melee clear when it casts Malfunction."
+    ],
+    [
+     "Shade of the Archmage",
+     null,
+     "Dodge the bouncing Bounding Mana. When it runs dry it casts Mass Polymorph, so have a crowd-control break ready."
+    ],
+    [
+     "Shortcut",
+     null,
+     "A locked door after the first bridge leads straight to the Citadel and skips most of the dungeon."
+    ]
+   ]
+  ],
+  [
+   "City of Dalaran",
+   "Tips",
+   [
+    [
+     "Shaman help",
+     null,
+     "Tremor Totem counters the Mindless Horrors' fear, and Purge removes Unholy Frenzy."
+    ],
+    [
+     "Mana Fiends",
+     null,
+     "They explode when they die, and Mana Phantoms cast Mana Burn, which you can interrupt."
+    ]
+   ]
+  ]
+ ]
+}

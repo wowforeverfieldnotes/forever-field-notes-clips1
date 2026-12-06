@@ -1,0 +1,118 @@
+{
+ "name": "forever_first_month",
+ "style": "dusk",
+ "dense": true,
+ "objective": "What was your best moment of month one? Sources: Blizzard, Icy Veins, Raider.IO via Icy Veins.",
+ "pages": [
+  [
+   "Month One",
+   "The launch",
+   [
+    [
+     "November 4, 2026",
+     null,
+     "WoW: Forever launched as a permanent version of original Azeroth with a level cap of 60."
+    ],
+    [
+     "Biggest launch ever",
+     null,
+     "Blizzard says it was WoW's biggest launch by peak concurrent players, and drew the most returning players in the game's history."
+    ],
+    [
+     "New players too",
+     null,
+     "Blizzard said it saw the most new players for a WoW launch in 15 years, since Cataclysm."
+    ],
+    [
+     "No exact numbers",
+     null,
+     "Blizzard hasn't shared the actual player count, per Icy Veins."
+    ]
+   ]
+  ],
+  [
+   "Month One",
+   "On Twitch",
+   [
+    [
+     "1.12 million viewers",
+     null,
+     "Launch day peaked at 1,119,734 viewers in the WoW category, per Icy Veins."
+    ],
+    [
+     "Just short of Classic",
+     null,
+     "WoW Classic's 2019 launch still holds the record at 1,132,957."
+    ],
+    [
+     "Beat the expansions",
+     null,
+     "That's more than Shadowlands (947,419) and Dragonflight (799,001)."
+    ]
+   ]
+  ],
+  [
+   "Month One",
+   "Records and secrets",
+   [
+    [
+     "52 hours to 60",
+     null,
+     "The world first level 60 took 52 hours: a five-player group of three Mages, a Paladin and a Shaman, per Icy Veins."
+    ],
+    [
+     "Hidden items",
+     null,
+     "About 12,594 of 31,800+ items launched hidden. When someone finds one, its stats are revealed to everyone."
+    ],
+    [
+     "Most popular surname",
+     null,
+     "Per Raider.IO, the most popular surname in week one was simply \"Forever\"."
+    ]
+   ]
+  ],
+  [
+   "Month One",
+   "Fixes along the way",
+   [
+    [
+     "Faster dungeons",
+     null,
+     "On November 9, Blizzard raised the XP from dungeon enemy kills by 50%."
+    ],
+    [
+     "Cheaper auctions",
+     null,
+     "On November 10, the Auction House minimum deposit dropped to 1 copper."
+    ],
+    [
+     "Gold from quests",
+     null,
+     "The same day, most quests level 48 and up started giving gold."
+    ]
+   ]
+  ],
+  [
+   "Month One",
+   "What's next",
+   [
+    [
+     "Raids on December 9",
+     null,
+     "Onyxia's Lair, Hyjal Summit and Barrow Deeps unlock for level 60 players."
+    ],
+    [
+     "Confirmed for later",
+     null,
+     "Blizzard says more raids, dungeons, PvP and Hardcore are coming, with no dates yet."
+    ],
+    [
+     "Old friends return",
+     null,
+     "Scarlet Enclave and the Ashbringer are confirmed to return, with no date yet."
+    ]
+   ]
+  ]
+ ]
+}

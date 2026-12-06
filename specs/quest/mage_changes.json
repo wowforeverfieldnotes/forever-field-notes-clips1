@@ -1,0 +1,97 @@
+{
+ "name": "mage_changes",
+ "style": "frost",
+ "dense": true,
+ "objective": "Fire, Frost or Arcane? Source: Blizzard's Mage class deep dive (pre-launch; details may have changed).",
+ "pages": [
+  [
+   "Mage Changes",
+   "For every Mage",
+   [
+    [
+     "Frostfire Bolt at 40",
+     null,
+     "A 3-second cast that counts as Fire and Frost. Big hit plus damage over time and a slow, using whichever school suits you best."
+    ],
+    [
+     "Comprehension",
+     null,
+     "A new minor tradeskill for reading scrolls dropped by creatures, with rewards to discover."
+    ],
+    [
+     "Mage Armor",
+     null,
+     "Gives more Spirit-based mana regeneration."
+    ],
+    [
+     "Cone of Cold",
+     null,
+     "Its slow is shorter, as part of an anti-farming change."
+    ]
+   ]
+  ],
+  [
+   "Mage Changes",
+   "Arcane highlights",
+   [
+    [
+     "Arcane Blast at 11",
+     null,
+     "Redesigned. Each cast stacks up to 4 times, boosting your other Mage spells but costing more mana itself."
+    ],
+    [
+     "Missile Barrage at 16",
+     null,
+     "Your main nukes can make the next Arcane Missiles channel twice as fast for no mana."
+    ],
+    [
+     "Arcane Mind",
+     null,
+     "Now grants Intellect and more Arcane critical damage instead of max mana."
+    ]
+   ]
+  ],
+  [
+   "Mage Changes",
+   "Fire highlights",
+   [
+    [
+     "Heating Up",
+     null,
+     "Crits from Fireball, Frostfire Bolt, Fire Blast or Scorch speed up your next Pyroblast by 25%, stacking 3 times."
+    ],
+    [
+     "Your own Ignite",
+     null,
+     "Each Mage now gets their own Ignite, and damage isn't lost when crits land close together."
+    ],
+    [
+     "Wake of Fire",
+     null,
+     "Shortens Fire Blast's cooldown. Killing a real target boosts your next Fire Blast's crit chance."
+    ]
+   ]
+  ],
+  [
+   "Mage Changes",
+   "Frost highlights",
+   [
+    [
+     "Ice Lance at 11",
+     null,
+     "Instant and light, but 300% more damage against Frozen targets."
+    ],
+    [
+     "Fingers of Frost",
+     null,
+     "Chill effects can give charges that treat your target as Frozen."
+    ],
+    [
+     "Ice Block at 16",
+     null,
+     "Now the 16-point talent. Cold Snap moves to 21 points with a 10-minute cooldown."
+    ]
+   ]
+  ]
+ ]
+}

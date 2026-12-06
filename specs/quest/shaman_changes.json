@@ -1,0 +1,123 @@
+{
+ "name": "shaman_changes",
+ "style": "fel",
+ "dense": true,
+ "objective": "Which totem set are you saving first? Source: Blizzard's Shaman class deep dive (pre-launch; details may have changed).",
+ "pages": [
+  [
+   "Shaman Changes",
+   "Totems made easy",
+   [
+    [
+     "Faster totems",
+     null,
+     "Totems have a 1-second global cooldown instead of 1.5, and buff totems last 5 minutes instead of 2."
+    ],
+    [
+     "Totem bar",
+     null,
+     "Shows your active totems and their time left. Right-click one to dismiss it."
+    ],
+    [
+     "Call of the Elements at 20",
+     null,
+     "Save 4 totems, one per element, and drop them all with one 3-second cast."
+    ],
+    [
+     "More saved sets",
+     null,
+     "Call of the Spirits at 30 and Call of the Ancestors at 40 add a second and third set."
+    ]
+   ]
+  ],
+  [
+   "Shaman Changes",
+   "More quality of life",
+   [
+    [
+     "Totemic Recall at 20",
+     null,
+     "Destroys all your totems and refunds 25% of their mana."
+    ],
+    [
+     "Totemic Projection at 22",
+     null,
+     "Moves all your totems to a new spot within 30 yards, on a 1-minute cooldown."
+    ],
+    [
+     "Hour-long imbues",
+     null,
+     "Weapon imbues last 60 minutes instead of 5, and work alongside stones and oils."
+    ],
+    [
+     "Raid resistance",
+     null,
+     "Resistance totems now cover the whole raid."
+    ]
+   ]
+  ],
+  [
+   "Shaman Changes",
+   "Elemental highlights",
+   [
+    [
+     "Lava Burst at 31",
+     null,
+     "A 2.5-second Fire spell that hits 20% harder on targets with your Flame Shock. 10-second cooldown."
+    ],
+    [
+     "Lightning Overload",
+     null,
+     "Lightning Bolt and Chain Lightning can cast a free extra copy at half damage."
+    ],
+    [
+     "Faster casts",
+     null,
+     "Lightning Bolt ranks 4 and up are 2.5 seconds and Chain Lightning is 2 seconds, with their coefficients lowered to match."
+    ]
+   ]
+  ],
+  [
+   "Shaman Changes",
+   "Enhancement highlights",
+   [
+    [
+     "Stormstrike at 16",
+     null,
+     "Now on an 8-second cooldown. It makes your next Lightning Bolt, Chain Lightning or Earth Shock deal 20% more."
+    ],
+    [
+     "Maelstrom Weapon",
+     null,
+     "Melee hits stack charges that speed up Lightning Bolt, up to an instant cast."
+    ],
+    [
+     "Rage of the Farseer at 31",
+     null,
+     "30% attack speed for 25 seconds, on a 3-minute cooldown."
+    ]
+   ]
+  ],
+  [
+   "Shaman Changes",
+   "Restoration highlights",
+   [
+    [
+     "Water Shield at 11",
+     null,
+     "Three globes that give mana when you're hit or land a critical heal."
+    ],
+    [
+     "Mana Tide at 16",
+     null,
+     "Mana Tide Totem moves down from 31 points."
+    ],
+    [
+     "Riptide at 31",
+     null,
+     "An instant heal plus a 15-second heal over time that makes Chain Heal 25% stronger on that target. 6-second cooldown."
+    ]
+   ]
+  ]
+ ]
+}

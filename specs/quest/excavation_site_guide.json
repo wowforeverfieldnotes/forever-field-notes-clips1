@@ -1,0 +1,118 @@
+{
+ "name": "excavation_site_guide",
+ "style": "ember",
+ "dense": true,
+ "objective": "Did Shadetooth get you? Sources: Blizzard, Warcraft Tavern Excavation Site guide.",
+ "pages": [
+  [
+   "Excavation Site",
+   "Where and when",
+   [
+    [
+     "Levels 24 to 29",
+     null,
+     "Blizzard lists it for levels 24 to 29. The group finder runs 26 to 33, per Warcraft Tavern."
+    ],
+    [
+     "Wetlands",
+     null,
+     "The entrance is at 48.1, 56.5, up a winding path to the left of Thelgen Rock. The meeting stone is at 53.9, 65.4."
+    ],
+    [
+     "Quick and linear",
+     null,
+     "Four bosses across four areas, with a lost-world feel and tall grass that hides enemies."
+    ]
+   ]
+  ],
+  [
+   "Excavation Site",
+   "Getting there and quests",
+   [
+    [
+     "Alliance",
+     null,
+     "Follow the road from Menethil Harbor. Quests: Songblade Search (Lakeshire), Lost in the Thicket Things and Highland Hides (Menethil)."
+    ],
+    [
+     "More Alliance quests",
+     null,
+     "Horrors in the Highland from Rethiel the Greenwarden, and Lost Relic Carry from the Relic Guardian's Titan Relic."
+    ],
+    [
+     "Horde",
+     null,
+     "Travel through Silverpine, Hillsbrad and Arathi. Grab Dragonmaw Rumors from Zaruk at Hammerfall on the way."
+    ],
+    [
+     "Horde quests",
+     null,
+     "Changing Tastes (Borstan, Orgrimmar), Open the Maw (Deathstalker Agent, Wetlands) and Elder Knowledge (the Titan Relic)."
+    ]
+   ]
+  ],
+  [
+   "Excavation Site",
+   "Bosses 1 and 2",
+   [
+    [
+     "Saltspine",
+     null,
+     "A giant crocolisk. Tendon Rip slows, and Dust Storm lowers accuracy nearby, so keep ranged and healers clear."
+    ],
+    [
+     "Shadetooth",
+     null,
+     "A raptor in tall grass. Clear the hidden raptors first; they call for help."
+    ],
+    [
+     "Fear and enrage",
+     null,
+     "Shadetooth casts an area fear and enrages at low health. Spread out, dispel fear, and tanks save a cooldown."
+    ]
+   ]
+  ],
+  [
+   "Excavation Site",
+   "Bosses 3 and 4",
+   [
+    [
+     "Highland Horror",
+     null,
+     "Optional, only needed for an Alliance quest. Interrupt Wild Regeneration and watch for wide Entangling Roots."
+    ],
+    [
+     "Relic Guardian",
+     null,
+     "Start the fight with the Archival Panel to the right of the boss. It casts Thunderclap and knocks back."
+    ],
+    [
+     "Mind the edge",
+     null,
+     "The Relic Guardian is a tank and heal check with no adds. Don't tank it near the edge."
+    ]
+   ]
+  ],
+  [
+   "Excavation Site",
+   "Watch out for",
+   [
+    [
+     "Bleeds and poisons",
+     null,
+     "The Stalker's Thicket raptors cause bleeds and the spiders poison you."
+    ],
+    [
+     "Diseases",
+     null,
+     "Infected Wounds raises damage taken, Muculent Rot drains Stamina and Spirit, and Highland Venom slows you."
+    ],
+    [
+     "Cure them",
+     null,
+     "Bring cures or a class that can remove poisons and diseases."
+    ]
+   ]
+  ]
+ ]
+}

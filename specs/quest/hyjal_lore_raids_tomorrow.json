@@ -1,0 +1,92 @@
+{
+ "name": "hyjal_lore_raids_tomorrow",
+ "style": "ember",
+ "dense": true,
+ "objective": "Raids unlock tomorrow in WoW: Forever. Which one is your guild starting with? Sources: Blizzard, Warcraft Wiki.",
+ "pages": [
+  [
+   "Raids Tomorrow",
+   "1 day to go",
+   [
+    [
+     "December 9",
+     null,
+     "Raids unlock tomorrow for level 60 characters. Blizzard hasn't announced the exact time."
+    ],
+    [
+     "Three raids",
+     null,
+     "Onyxia's Lair for 40 players, Hyjal Summit for 20 and Barrow Deeps for 10."
+    ],
+    [
+     "Two on Hyjal",
+     null,
+     "Hyjal Summit and Barrow Deeps are both on Mount Hyjal. Here's why that mountain matters."
+    ]
+   ]
+  ],
+  [
+   "Raids Tomorrow",
+   "The Battle of Hyjal",
+   [
+    [
+     "Enemies unite",
+     null,
+     "At the end of the Third War, Thrall and Jaina Proudmoore set aside their differences under Medivh's guidance."
+    ],
+    [
+     "With the night elves",
+     null,
+     "Malfurion and Tyrande led the night elves in defending the World Tree, Nordrassil."
+    ],
+    [
+     "Archimonde falls",
+     null,
+     "Malfurion unleashed Nordrassil's primal fury and destroyed Archimonde, and the Burning Legion's invasion collapsed."
+    ]
+   ]
+  ],
+  [
+   "Raids Tomorrow",
+   "Hyjal Summit",
+   [
+    [
+     "20 players, 13 bosses",
+     null,
+     "At the summit of Mount Hyjal near Nordrassil. It starts with an ancient guardian and has multiple paths."
+    ],
+    [
+     "The aftermath",
+     null,
+     "WoW: Forever lets you explore Hyjal after the battle with Archimonde and help restore the land."
+    ],
+    [
+     "Getting there",
+     null,
+     "Mount Hyjal is reached through Darkwhisper Gorge in Winterspring."
+    ]
+   ]
+  ],
+  [
+   "Raids Tomorrow",
+   "Barrow Deeps",
+   [
+    [
+     "Illidan's prison",
+     null,
+     "10 players and 8 bosses, deep inside Mount Hyjal, where Illidan was imprisoned for 10,000 years."
+    ],
+    [
+     "Three ways in",
+     null,
+     "Enter from Mount Hyjal, Winterspring or Blackmaw Hold."
+    ],
+    [
+     "Loot",
+     null,
+     "Blizzard says Hyjal Summit and Barrow Deeps bring new tier sets, and a legendary will be revealed later."
+    ]
+   ]
+  ]
+ ]
+}
