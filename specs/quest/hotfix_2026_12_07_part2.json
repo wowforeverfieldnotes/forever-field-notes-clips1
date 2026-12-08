@@ -1,0 +1,139 @@
+{
+ "name": "hotfix_2026_12_07_part2",
+ "style": "parchment",
+ "dense": true,
+ "objective": "Full notes: official Blizzard hotfix post, linked in the description.",
+ "pages": [
+  [
+   "Hotfixes: Dec 7 (2/2)",
+   "Rogue: damage up",
+   [
+    [
+     "Eviscerate",
+     null,
+     "Eviscerate damage is increased by 11%."
+    ],
+    [
+     "Deadly Poison",
+     null,
+     "Deadly Poison damage is increased by 35%."
+    ],
+    [
+     "Instant Poison",
+     null,
+     "Instant Poison damage is increased by 20%."
+    ],
+    [
+     "Bleeds",
+     null,
+     "Garrote and Rupture damage are both increased by 18%."
+    ]
+   ]
+  ],
+  [
+   "Hotfixes: Dec 7 (2/2)",
+   "Rogue talents",
+   [
+    [
+     "Assassination: Mutilate",
+     null,
+     "Mutilate now deals 100% weapon damage, up from 90%, and deals 50% more damage to Poisoned targets, up from 20%."
+    ],
+    [
+     "Aggression",
+     null,
+     "Aggression now raises Eviscerate and Sinister Strike damage by 10, 20 or 30% by rank, up from 5, 10 or 15%."
+    ],
+    [
+     "Subtlety: Hemorrhage",
+     null,
+     "Hemorrhage now deals 145% weapon damage, up from 100%, or 210% with a dagger, up from 145%."
+    ]
+   ]
+  ],
+  [
+   "Hotfixes: Dec 7 (2/2)",
+   "Subtlety Rogue",
+   [
+    [
+     "Hemorrhage debuff",
+     null,
+     "Hemorrhage also now raises the damage of your Rupture and Garrote by 40%, up from 15%."
+    ],
+    [
+     "Boot Knife",
+     null,
+     "When Boot Knife triggers, it now also reduces the cost of your next Finishing Move by 10 Energy."
+    ],
+    [
+     "Death Mark",
+     null,
+     "The cap on how much damage Death Mark can store is increased by 50%."
+    ],
+    [
+     "More tuning ahead",
+     null,
+     "Blizzard expects more class tuning as players reach 60 and get stronger gear, and will announce it ahead of time."
+    ]
+   ]
+  ],
+  [
+   "Hotfixes: Dec 7 (2/2)",
+   "Dungeons and potions",
+   [
+    [
+     "Bind-on-Pickup loot",
+     null,
+     "Bind-on-Pickup encounter rewards now go only to players who were present when the boss was defeated. This includes the Tribute chest at the end of Dire Maul."
+    ],
+    [
+     "Slaying potions",
+     null,
+     "Potion of Demon Slaying and Potion of Beast Slaying now correctly grant Ranged Attack Power against Demons and Beasts."
+    ],
+    [
+     "Expertise display",
+     null,
+     "Some items, like the Deathbone set's 5-piece bonus, did not show the expertise they grant. It was only a visual bug and is fixed."
+    ]
+   ]
+  ],
+  [
+   "Hotfixes: Dec 7 (2/2)",
+   "Items, Professions",
+   [
+    [
+     "Draconic Infused Emblem",
+     null,
+     "The Emblem no longer triggers on every Soul Link damage transfer when that transfer is 0."
+    ],
+    [
+     "Whitemane's Chapeau",
+     null,
+     "It now correctly reduces the casting time of the Druid spell Revive."
+    ],
+    [
+     "Tailoring: Cenarion Herb Bag",
+     null,
+     "A bug kept Pattern: Cenarion Herb Bag off Mishta's vendor list. It is now sold there."
+    ]
+   ]
+  ],
+  [
+   "Hotfixes: Dec 7 (2/2)",
+   "Quests",
+   [
+    [
+     "A Taste of Flame",
+     null,
+     "In Burning Steppes, the Black Dragonflight Molt from the Frenzied Black Drake now drops for every party member on the quest."
+    ],
+    [
+     "Badlands Reagent Run",
+     null,
+     "The quests now show where more buzzards are for Buzzard Gizzards, and more buzzards now spawn in the Badlands."
+    ]
+   ]
+  ]
+ ]
+}
