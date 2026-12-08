@@ -1,0 +1,92 @@
+{
+ "name": "kroldok_guide",
+ "style": "dusk",
+ "dense": true,
+ "objective": "Who's tanking Overlord Mugg? Sources: Blizzard, Warcraft Tavern Krol'dok Stronghold guide.",
+ "pages": [
+  [
+   "Krol'dok Stronghold",
+   "Where and when",
+   [
+    [
+     "Levels 40 to 45",
+     null,
+     "Blizzard lists it for levels 40 to 45. Warcraft Tavern gives 40 to 47."
+    ],
+    [
+     "Riverglades",
+     null,
+     "An ogre fortress on a hill above Sunnyglade, on the north side of the new Riverglades zone."
+    ],
+    [
+     "The entrance",
+     null,
+     "A cave west of the big fortress gates at 37.5, 37.5. Follow the cobbled road, and you can mount inside."
+    ]
+   ]
+  ],
+  [
+   "Krol'dok Stronghold",
+   "Bosses 1 to 3",
+   [
+    [
+     "Slavecrusher Grox",
+     null,
+     "In the quarry. He calls Redridge Prisoners for help and stuns the tank. He can drop a Blueprint: Expert Campfire."
+    ],
+    [
+     "Twilight Commander Zarmok",
+     null,
+     "Pull him away from his pack. Rending Whirl hurts nearby players and he charges random targets."
+    ],
+    [
+     "War Handler Ashka",
+     null,
+     "Kill her wolves Snarlfang and Terrorhowl first. Her Fear can pull extra Twilight Peons."
+    ]
+   ]
+  ],
+  [
+   "Krol'dok Stronghold",
+   "Bosses 4 to 6",
+   [
+    [
+     "Nar'gurk",
+     null,
+     "An ogre mage with warlock adds. Kill or control the adds, then break his Convert charm with crowd control or damage."
+    ],
+    [
+     "Bossman Toof",
+     null,
+     "An endurance fight at the bridges with waves of Brutes. Save mana and hold the adds."
+    ],
+    [
+     "Overlord Mugg",
+     null,
+     "Kill his two Centurions first, then spread out: he leaps on random players and hits harder as his health drops."
+    ]
+   ]
+  ],
+  [
+   "Krol'dok Stronghold",
+   "Quests and loot",
+   [
+    [
+     "Both factions",
+     null,
+     "Eye of Mugg, Tome of Twilight and Krol'dok Moulding, which starts from an item dropped by Tunk the blacksmith."
+    ],
+    [
+     "Faction quests",
+     null,
+     "Horde get A Token of Vengeance. Alliance get Twilight Mementos and Vengeance of the Highborne."
+    ],
+    [
+     "Notable loot",
+     null,
+     "Toofbreaker, Mugg's Crosser and Jabber, Zarmok's Plated Signet and Krol'dok Warplate."
+    ]
+   ]
+  ]
+ ]
+}

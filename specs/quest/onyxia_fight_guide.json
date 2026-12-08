@@ -1,0 +1,113 @@
+{
+ "name": "onyxia_fight_guide",
+ "style": "frost",
+ "dense": true,
+ "objective": "Is your raid ready for Deep Breath? Sources: Blizzard, Warcraft Tavern Onyxia's Lair guide.",
+ "pages": [
+  [
+   "Raid Day",
+   "Onyxia's Lair",
+   [
+    [
+     "Raid day",
+     null,
+     "Blizzard scheduled raids to unlock today, December 9, for level 60 characters."
+    ],
+    [
+     "Where",
+     null,
+     "The portal is in the Wyrmbog in Dustwallow Marsh, at about 52, 77. Every raid member must carry the Drakefire Amulet."
+    ],
+    [
+     "40 players, one boss",
+     null,
+     "A small instance: four Onyxian Warders, then the big cavern. Pull the Warders one at a time and respect their Fire Nova."
+    ]
+   ]
+  ],
+  [
+   "Raid Day",
+   "Raid setup",
+   [
+    [
+     "Tanks",
+     null,
+     "Two or three: a main tank for Onyxia, plus one or two to pick up whelps."
+    ],
+    [
+     "Healers and damage",
+     null,
+     "Warcraft Tavern suggests 8 to 12 healers and 25 to 30 damage dealers, mostly ranged with plenty of area damage."
+    ],
+    [
+     "No fire immunity",
+     null,
+     "Per Warcraft Tavern, raid bosses have no damage immunities in Forever, so fire damage works on Onyxia, unlike in Classic."
+    ]
+   ]
+  ],
+  [
+   "Raid Day",
+   "Phase 1: 100% to 65%",
+   [
+    [
+     "On the ground",
+     null,
+     "Tank her against the back wall and stand at her sides. Flame Breath, Cleave and Wing Buffet hit the front, Tail Sweep the back."
+    ],
+    [
+     "Can't be taunted",
+     null,
+     "Give the tank a threat lead before you go all in."
+    ],
+    [
+     "Knock Away",
+     null,
+     "Cuts the tank's threat by 25%. With their back to the wall, the tank doesn't get knocked far."
+    ]
+   ]
+  ],
+  [
+   "Raid Day",
+   "Phase 2: 65% to 40%",
+   [
+    [
+     "She takes off",
+     null,
+     "Eggs around the edge of the cavern hatch into whelps. Tanks gather them and damage dealers area-attack them."
+    ],
+    [
+     "Spread out",
+     null,
+     "Her Fireball splashes nearby players with Engulfing Flames and wipes the target's threat."
+    ],
+    [
+     "Deep Breath",
+     null,
+     "She breathes fire across the whole room in a line. Watch her position and get out of her path."
+    ]
+   ]
+  ],
+  [
+   "Raid Day",
+   "Phase 3: 40% to 0%",
+   [
+    [
+     "She lands",
+     null,
+     "Phase 1 abilities return. Finish off the whelps and let the tank rebuild threat."
+    ],
+    [
+     "Bellowing Roar",
+     null,
+     "Fears the raid while lava Eruptions burst from the floor. Stand between the fissures."
+    ],
+    [
+     "Fear counters",
+     null,
+     "Shamans drop Tremor Totems, Priests rotate Fear Ward on the main tank, and everyone stays topped off."
+    ]
+   ]
+  ]
+ ]
+}

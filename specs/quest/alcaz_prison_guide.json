@@ -1,0 +1,118 @@
+{
+ "name": "alcaz_prison_guide",
+ "style": "arcane",
+ "dense": true,
+ "objective": "Have you met The Man in the Iron Chains? Sources: Blizzard, Warcraft Tavern Alcaz Island Prison guide.",
+ "pages": [
+  [
+   "Alcaz Prison",
+   "Where and when",
+   [
+    [
+     "Levels 48 to 53",
+     null,
+     "Blizzard lists Alcaz Prison for levels 48 to 53. Warcraft Tavern gives 48 to 55."
+    ],
+    [
+     "Dustwallow Marsh",
+     null,
+     "An island off the coast. The portal is in the basement of a large building at about 75, 15; take the hill path left from the dock."
+    ],
+    [
+     "Like the Stockade",
+     null,
+     "Narrow corridors and cells full of naga, Defias and jailers, with a separate path to each boss."
+    ]
+   ]
+  ],
+  [
+   "Alcaz Prison",
+   "Watch out for",
+   [
+    [
+     "Enchantresses",
+     null,
+     "Strashaz naga casters that Polymorph party members. Interrupt them, or crowd-control them first."
+    ],
+    [
+     "Slavering Hounds",
+     null,
+     "Their disease stacks the longer the fight goes, so dispel it or kill the hounds quickly."
+    ],
+    [
+     "Soldiers",
+     null,
+     "They charge players standing far away, so ranged and healers should stay close to the group."
+    ],
+    [
+     "Narrow halls",
+     null,
+     "Cells line the corridors, so pull carefully to avoid adding extra packs."
+    ]
+   ]
+  ],
+  [
+   "Alcaz Prison",
+   "Bosses 1 to 3",
+   [
+    [
+     "Tidemistress Ca'zass",
+     null,
+     "Kill her two Enchantress adds first and interrupt her Frostbolt Volley and Polymorph."
+    ],
+    [
+     "Overseer Wrex",
+     null,
+     "Clear the side rooms, then pull him away. He drops the Overseer's Keyring, which opens the right side."
+    ],
+    [
+     "Katerina the Cleaner",
+     null,
+     "She teleports behind players to backstab, but hits lightly. Commander Folkar is nearby."
+    ]
+   ]
+  ],
+  [
+   "Alcaz Prison",
+   "Bosses 4 and 5",
+   [
+    [
+     "Zarla Ober (Blazeroar)",
+     null,
+     "A fire mage who turns into a dragon. Turn her away from the group for her fire breath, and use Tremor Totem for her fear."
+    ],
+    [
+     "The Questioner",
+     null,
+     "Behind a locked door to the right of the entrance. Clear his adds and interrupt Drain Life."
+    ],
+    [
+     "Save him for last",
+     null,
+     "A quest needs him later, so Warcraft Tavern suggests skipping him early."
+    ]
+   ]
+  ],
+  [
+   "Alcaz Prison",
+   "Quests and secrets",
+   [
+    [
+     "The Man in the Iron Chains",
+     null,
+     "For both factions, from Mason Connery. Kill The Questioner and bring back the Ornate Shackle Key."
+    ],
+    [
+     "Then the treasure",
+     null,
+     "Mason then sends you to hidden treasure in Westfall with More Valuable Than Gold."
+    ],
+    [
+     "King Varian?",
+     null,
+     "Rumor says the prison holds King Varian Wrynn, but a note in Zarla's room says he isn't there."
+    ]
+   ]
+  ]
+ ]
+}

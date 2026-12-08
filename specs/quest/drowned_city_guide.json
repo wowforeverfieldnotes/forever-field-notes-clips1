@@ -1,0 +1,113 @@
+{
+ "name": "drowned_city_guide",
+ "style": "parchment",
+ "dense": true,
+ "objective": "Did Min'loth's second form surprise you? Sources: Blizzard, Warcraft Tavern Drowned City guide.",
+ "pages": [
+  [
+   "Drowned City",
+   "Where and when",
+   [
+    [
+     "Levels 35 to 40",
+     null,
+     "Blizzard lists The Drowned City for levels 35 to 40. Warcraft Tavern gives 35 to 42."
+    ],
+    [
+     "Underwater entrance",
+     null,
+     "Off Stranglethorn's coast at about 21.4, 27.9. Swim past The Vile Reef to the Sunken Hollow and look for a large tablet."
+    ],
+    [
+     "Forgotten island",
+     null,
+     "It's built on Gillijim's Isle, a landmass from WoW's alpha that never shipped."
+    ]
+   ]
+  ],
+  [
+   "Drowned City",
+   "Getting there",
+   [
+    [
+     "Horde",
+     null,
+     "Run along the shore from Grom'gol Base Camp, then dive at the coordinates."
+    ],
+    [
+     "Alliance",
+     null,
+     "Fly to Westfall, run past the Deadmines, swim south around the mountains to Yojamba Isle and dive from its southern tip."
+    ],
+    [
+     "Bring fear protection",
+     null,
+     "Packs are large and use Fear. A Shaman's Tremor Totem helps a lot."
+    ]
+   ]
+  ],
+  [
+   "Drowned City",
+   "Bosses 1 to 3",
+   [
+    [
+     "Zul'Alai",
+     null,
+     "Monstrous Slam stuns nearby players, so ranged stay back. At 30% he speeds up, so burn him down."
+    ],
+    [
+     "Var'Taka",
+     null,
+     "Interrupt or crowd-control her two healer priestesses. Only the tank stands in front."
+    ],
+    [
+     "Captain Dreadrise",
+     null,
+     "Embrine traps someone in a drowning bubble: kill the bubble fast. Interrupt Waterbolt Volley."
+    ]
+   ]
+  ],
+  [
+   "Drowned City",
+   "Bosses 4 to 6",
+   [
+    [
+     "Deathless Marrow",
+     null,
+     "Each naga add you kill makes the boss take 20% more damage. Kill Guardians first; they stun."
+    ],
+    [
+     "Primeval Elemental (optional)",
+     null,
+     "Swim down into the southern pool and kill the floating troll offerings to summon him. Interrupt Waterbolt."
+    ],
+    [
+     "Min'loth the Serpent",
+     null,
+     "Easy at first, but at 0% he becomes a serpent with Poison Bolt Volley and Fear."
+    ]
+   ]
+  ],
+  [
+   "Drowned City",
+   "Tips",
+   [
+    [
+     "Open the way",
+     null,
+     "Click the Glowing Pearls near Var'Taka and Captain Dreadrise to drop the barrier to the final boss."
+    ],
+    [
+     "Watch your step",
+     null,
+     "Unstable Crystals explode and knock you back, and the shark in the big pool will eat you if you fall in."
+    ],
+    [
+     "Rare bosses",
+     null,
+     "Umbra, Gill and \"Pyromancer\" Braxton may spawn, with trinkets like Gill's Gills."
+    ]
+   ]
+  ]
+ ]
+}

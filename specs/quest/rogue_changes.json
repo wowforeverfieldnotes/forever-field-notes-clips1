@@ -1,0 +1,97 @@
+{
+ "name": "rogue_changes",
+ "style": "fel",
+ "dense": true,
+ "objective": "Assassination, Combat or Subtlety? Source: Blizzard's Rogue class deep dive (pre-launch; details may have changed).",
+ "pages": [
+  [
+   "Rogue Changes",
+   "For every Rogue",
+   [
+    [
+     "Poisons and stones",
+     null,
+     "Poisons have more charges and now stack with Weightstones and Sharpening Stones."
+    ],
+    [
+     "Sap keeps Stealth",
+     null,
+     "Sap no longer breaks Stealth, and Feint drops twice as much threat."
+    ],
+    [
+     "Axes",
+     null,
+     "Rogues can now use one-handed axes."
+    ],
+    [
+     "Expose Armor",
+     null,
+     "Now matches 5 stacks of Sunder Armor and no longer blocks Sunder."
+    ]
+   ]
+  ],
+  [
+   "Rogue Changes",
+   "Assassination",
+   [
+    [
+     "Cold Blood at 16",
+     null,
+     "Moved down from 21 points, and it also works on Mutilate."
+    ],
+    [
+     "Mutilate at 21",
+     null,
+     "60 Energy, 2 combo points. Strike with both daggers, with bonus damage against poisoned targets."
+    ],
+    [
+     "Venom at 31",
+     null,
+     "A 25 Energy finisher: Poisons deal 30% more damage and apply 10% more often."
+    ]
+   ]
+  ],
+  [
+   "Rogue Changes",
+   "Combat",
+   [
+    [
+     "Flawless Execution at 16",
+     null,
+     "Eviscerate costs 10 less Energy."
+    ],
+    [
+     "Hack and Slash",
+     null,
+     "Replaces the weapon specializations. Axes get the Sword extra-attack chance, and Maces ignore some armor instead of stunning."
+    ],
+    [
+     "Deflection",
+     null,
+     "Gives twice as much Parry chance per point."
+    ]
+   ]
+  ],
+  [
+   "Rogue Changes",
+   "Subtlety",
+   [
+    [
+     "Premeditation at 16",
+     null,
+     "Moved down from 31 points, now lasting 20 seconds."
+    ],
+    [
+     "Dirty Tricks",
+     null,
+     "Sap never breaks Stealth, and Sap and Blind cost much less Energy."
+    ],
+    [
+     "Thousand Cuts at 31",
+     null,
+     "Each Rupture tick makes your next Hemorrhage or Backstab cost 3 less Energy, stacking 5 times."
+    ]
+   ]
+  ]
+ ]
+}

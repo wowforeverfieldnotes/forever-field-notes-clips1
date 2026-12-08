@@ -1,0 +1,102 @@
+{
+ "name": "warlock_changes",
+ "style": "ember",
+ "dense": true,
+ "objective": "Affliction, Demonology or Destruction? Source: Blizzard's Warlock class deep dive (pre-launch; details may have changed).",
+ "pages": [
+  [
+   "Warlock Changes",
+   "For every Warlock",
+   [
+    [
+     "Banes",
+     null,
+     "Curse of Agony and Curse of Doom are now Banes. Only one of your Banes can be on a target."
+    ],
+    [
+     "Stones become imbues",
+     null,
+     "Firestone adds Fire damage and crit, Spellstone adds Shadow damage and haste. Both stack with Wizard Oil."
+    ],
+    [
+     "Easier shards",
+     null,
+     "Each Drain Soul tick has a rising chance to give a Soul Shard until it's guaranteed."
+    ],
+    [
+     "Pets scale",
+     null,
+     "Your demons now scale from your own stats."
+    ]
+   ]
+  ],
+  [
+   "Warlock Changes",
+   "Affliction",
+   [
+    [
+     "Curse of Exhaustion at 16",
+     null,
+     "Now the gold talent, slowing by 30%."
+    ],
+    [
+     "Pandemic",
+     null,
+     "Your damage-over-time spells and drains can crit for up to 100% more damage."
+    ],
+    [
+     "Wrack at 31",
+     null,
+     "Shadow damage every second, and your other Shadow DoTs hit 10% harder for 6 seconds."
+    ]
+   ]
+  ],
+  [
+   "Warlock Changes",
+   "Demonology",
+   [
+    [
+     "Demonic Sacrifice at 11",
+     null,
+     "Sacrifice effects now last 2 hours: Imp boosts Shadow damage, Voidwalker restores mana, Succubus or Incubus boost Fire, Felhunter restores health."
+    ],
+    [
+     "Decimation",
+     null,
+     "Cuts Soul Fire's cooldown by up to 90%. Hit a target below 35% health with Shadow Bolt or Searing Pain, and Soul Fire is faster and shard-free for 10 seconds."
+    ],
+    [
+     "Soul Link at 21",
+     null,
+     "Moved down from 31 points."
+    ],
+    [
+     "Demonic Pact at 31",
+     null,
+     "Keep your Demonic Sacrifice bonus even after summoning a different demon."
+    ]
+   ]
+  ],
+  [
+   "Warlock Changes",
+   "Destruction",
+   [
+    [
+     "Conflagrate at 16",
+     null,
+     "Moved down from 31 points to become the 16-point gold talent."
+    ],
+    [
+     "Bane of Havoc at 21",
+     null,
+     "For 5 minutes, 15% of the damage you deal to other targets is also dealt to the cursed one."
+    ],
+    [
+     "Incinerate at 31",
+     null,
+     "A 2.5-second Fire spell that hits 25% harder on targets with your Immolate."
+    ]
+   ]
+  ]
+ ]
+}
