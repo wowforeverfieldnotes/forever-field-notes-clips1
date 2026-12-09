@@ -1,0 +1,113 @@
+{
+ "name": "hotfix_2026_12_09",
+ "style": "arcane",
+ "dense": true,
+ "objective": "Full notes: official Blizzard hotfix post, linked in the description.",
+ "pages": [
+  [
+   "Hotfixes: Dec 9",
+   "Dungeon and items",
+   [
+    [
+     "Ezra Grimm",
+     null,
+     "Using Premium Grimm Tobacco will now reliably spawn Ezra Grimm in Stratholme."
+    ],
+    [
+     "Grand Crusader Dathrohan",
+     null,
+     "Dathrohan will now always transform once his health drops to 40%."
+    ],
+    [
+     "Darkmoon Faire Decks",
+     null,
+     "Darkmoon Faire Decks are now functional."
+    ],
+    [
+     "Lesser Deflection",
+     null,
+     "Enchant Bracer - Lesser Deflection now grants its stated +5 Defense. It was mistakenly granting only +2."
+    ]
+   ]
+  ],
+  [
+   "Hotfixes: Dec 9",
+   "World buffs moved",
+   [
+    [
+     "All six capitals",
+     null,
+     "Warchief's Blessing, Might of Stormwind and Rallying Cry of the Dragonslayer now apply to players in all six capital cities: Orgrimmar, Undercity, Thunder Bluff, Stormwind, Ironforge and Darnassus."
+    ],
+    [
+     "Gone from starter zones",
+     null,
+     "Warchief's Blessing and Might of Stormwind no longer apply in Durotar, The Barrens, Elwynn Forest, Westfall or Redridge Mountains."
+    ]
+   ]
+  ],
+  [
+   "Hotfixes: Dec 9",
+   "Blizzard's reason",
+   [
+    [
+     "Celebrate in capitals",
+     null,
+     "Capital cities are where players naturally gather before heading out, so Blizzard wants them to be the place to celebrate, and every capital is now useful for getting these buffs, not only Stormwind and Orgrimmar."
+    ],
+    [
+     "Low-level leveling",
+     null,
+     "In a realmless world, the buffs in the low-level Human and Orc zones kept low-level characters permanently powered up, undercutting early leveling and pushing players to level only in those zones."
+    ],
+    [
+     "New characters",
+     null,
+     "New characters can still travel to their nearby capital city to pick up the buff."
+    ]
+   ]
+  ],
+  [
+   "Hotfixes: Dec 9",
+   "Enchanting and quests",
+   [
+    [
+     "Deflection",
+     null,
+     "Enchant Necklace - Deflection also now grants its stated +5 Defense, up from the mistaken +2."
+    ],
+    [
+     "The Man in the Iron Chains",
+     null,
+     "After freeing him from his cell near the dungeon's final boss, you can turn this quest in to Mason Connery at the entrance to Alcaz Prison."
+    ],
+    [
+     "The Bloody Missive",
+     null,
+     "Paladins who failed to loot or lost this quest starter after Elrick, Paladin of the Silver Hand can buy it from Bartender Lillian at the Theramore Inn."
+    ]
+   ]
+  ],
+  [
+   "Hotfixes: Dec 9",
+   "More quest fixes",
+   [
+    [
+     "Release Them",
+     null,
+     "Searing Gorge: the wait before you can loot the Twilight Artifact for this quest has been significantly reduced."
+    ],
+    [
+     "Amulet of Secrets",
+     null,
+     "The respawn time for Magregan Deepshadow has been adjusted."
+    ],
+    [
+     "Wet Job",
+     null,
+     "Gamepad users can now interact with the Carved Figurine more easily."
+    ]
+   ]
+  ]
+ ]
+}
