@@ -1,0 +1,92 @@
+{
+ "name": "hunter_talents",
+ "style": "frost",
+ "dense": true,
+ "objective": "Beast Mastery, Marksmanship or Survival? Source: Blizzard's Hunter class deep dive (pre-launch) and Blizzard's Dec 4 hotfixes.",
+ "pages": [
+  [
+   "Hunter Changes",
+   "For every Hunter",
+   [
+    [
+     "Aimed Shot at 20",
+     null,
+     "Aimed Shot is baseline for every Hunter now, and shares its cooldown with Multi-Shot instead of Arcane Shot."
+    ],
+    [
+     "Traps in combat",
+     null,
+     "You can place traps in combat, on a 30-second cooldown. Frost and Fire traps have separate cooldowns."
+    ],
+    [
+     "Aspect of the Beast",
+     null,
+     "Now also gives melee Attack Power, and Disengage drops twice as much threat."
+    ]
+   ]
+  ],
+  [
+   "Hunter Changes",
+   "Beast Mastery",
+   [
+    [
+     "Summon Hawk at 16",
+     null,
+     "Instant damage that summons a Hawk to attack your target for 18 seconds. Up to two Hawks at once."
+    ],
+    [
+     "Focused Fire",
+     null,
+     "More damage for you and your pet while your pet is out."
+    ],
+    [
+     "Intimidation",
+     null,
+     "Now also gives your pet 100% crit chance on its next attack."
+    ]
+   ]
+  ],
+  [
+   "Hunter Changes",
+   "Marksmanship",
+   [
+    [
+     "Lone Wolf at 11",
+     null,
+     "More damage with every attack while you have no pet. Blizzard's December 4 hotfix set it to 15%."
+    ],
+    [
+     "Trueshot Aura at 21",
+     null,
+     "Moved down from 31 points, with new lower ranks."
+    ],
+    [
+     "Sniper Shot at 31",
+     null,
+     "A 4-second cast with 45 yards of base range. It hits harder than Aimed Shot and extends your next 3 Shots by 10 yards."
+    ]
+   ]
+  ],
+  [
+   "Hunter Changes",
+   "Survival",
+   [
+    [
+     "Counterattack at 16",
+     null,
+     "Moved down to become the 16-point gold talent."
+    ],
+    [
+     "Strider Kick at 21",
+     null,
+     "An instant weapon strike that gives 30% movement speed for 3 seconds."
+    ],
+    [
+     "Lacerating Strikes at 31",
+     null,
+     "Mongoose Bite also causes a Bleed over 21 seconds, based on how hard it hit."
+    ]
+   ]
+  ]
+ ]
+}

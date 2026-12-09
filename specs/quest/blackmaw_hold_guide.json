@@ -1,0 +1,113 @@
+{
+ "name": "blackmaw_hold_guide",
+ "style": "parchment",
+ "dense": true,
+ "objective": "Have you found the drop to Varrox yet? Sources: Blizzard, Warcraft Tavern Blackmaw Hold guide.",
+ "pages": [
+  [
+   "Blackmaw Hold",
+   "Where and when",
+   [
+    [
+     "Levels 55 to 60",
+     null,
+     "Blizzard lists Blackmaw Hold for levels 55 to 60. It's one of the two new endgame dungeons."
+    ],
+    [
+     "Through Azshara",
+     null,
+     "Take the furbolg tunnel that opens at 38.7, 33.4 in Azshara. The portal is deep inside, at 66.6, 84.4 on the Winterspring map."
+    ],
+    [
+     "Bigger than BRD",
+     null,
+     "Per Warcraft Tavern, it's bigger than Blackrock Depths, which used to be the largest dungeon."
+    ]
+   ]
+  ],
+  [
+   "Blackmaw Hold",
+   "Bosses 1 to 3",
+   [
+    [
+     "Impaan the Imprisoner",
+     null,
+     "Up a spiral path east of the entrance. He shouts \"Imps!!\" and summons imp adds."
+    ],
+    [
+     "Withermaw",
+     null,
+     "Keeps spawning Flesh Maggots, so the tank must hold them. He also casts Fear and diseases."
+    ],
+    [
+     "Bonesnout the Unbroken",
+     null,
+     "Four Ritualists each give him 25% damage resistance. Kill them first to break his shield."
+    ]
+   ]
+  ],
+  [
+   "Blackmaw Hold",
+   "Bosses 4 and 5",
+   [
+    [
+     "Unbound Spirit",
+     null,
+     "Talk to Elder Bramblesnap to start, then fight off spiders, wolves and bears while you destroy his three Profane Totems."
+    ],
+    [
+     "Elder Shaman Bloodmane",
+     null,
+     "Kill his Devotees first. Interrupt his Chain Lightning, and watch for his two Feral Spirits."
+    ],
+    [
+     "Mind his Purge",
+     null,
+     "Bloodmane's Purge can't be interrupted, so expect to lose a buff or two."
+    ]
+   ]
+  ],
+  [
+   "Blackmaw Hold",
+   "The last two fights",
+   [
+    [
+     "Behemoth and Clawbert",
+     null,
+     "Kill Clawbert first, since he heals the Behemoth. Interrupt Bestial Roar, then Thunder Roar once the Behemoth eats Clawbert."
+    ],
+    [
+     "Varrox Bleakhoof",
+     null,
+     "The final boss. Crimson Wrest pulls a player in and the explosion leaves a void zone, so the tank positions him carefully."
+    ],
+    [
+     "Raid connection",
+     null,
+     "An entrance to the Barrow Deeps raid is in the cave behind Varrox."
+    ]
+   ]
+  ],
+  [
+   "Blackmaw Hold",
+   "Tips and quests",
+   [
+    [
+     "Shortcuts",
+     null,
+     "A ledge at the start skips most of the dungeon; Slow Fall makes the landing safe. The pool behind the Behemoth drops you at Varrox."
+    ],
+    [
+     "Eight quests per faction",
+     null,
+     "Including Blackmaw Magic and the repeatable Blackmaw Pouches reputation turn-in."
+    ],
+    [
+     "Feeding Time!",
+     null,
+     "A repeatable quest inside that gives herbs and can drop the Wilted Lashling pet."
+    ]
+   ]
+  ]
+ ]
+}

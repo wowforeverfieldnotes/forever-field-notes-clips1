@@ -1,0 +1,97 @@
+{
+ "name": "addon_spotlight_details",
+ "style": "fel",
+ "dense": true,
+ "objective": "What's your raid's top damage dealer this week? Sources: CurseForge, Warcraft Tavern Details! guide.",
+ "pages": [
+  [
+   "Addon Spotlight",
+   "Details! Damage Meter",
+   [
+    [
+     "Raid week pick",
+     null,
+     "Raids just opened, so this week's useful addon spotlight is Details! Damage Meter."
+    ],
+    [
+     "What it is",
+     null,
+     "CurseForge describes it as complete combat analysis: damage, healing and more, broken down per player."
+    ],
+    [
+     "Supports Forever",
+     null,
+     "Its CurseForge page lists a WoW: Forever version, updated as recently as December 8."
+    ]
+   ]
+  ],
+  [
+   "Addon Spotlight",
+   "By the numbers",
+   [
+    [
+     "380 million downloads",
+     null,
+     "CurseForge shows about 380.7 million total downloads for Details!."
+    ],
+    [
+     "One author",
+     null,
+     "It's made by Terciob, and its source is on GitHub."
+    ],
+    [
+     "Kept up to date",
+     null,
+     "New builds keep arriving, including ones made for WoW: Forever."
+    ],
+    [
+     "Optional plugins",
+     null,
+     "Per Warcraft Tavern, plugins include Raid Check, Encounter Breakdown, Tiny Threat and Vanguard."
+    ]
+   ]
+  ],
+  [
+   "Addon Spotlight",
+   "Quick start",
+   [
+    [
+     "Open it",
+     null,
+     "Type /details or /de for the command list. /de show, hide or toggle controls each window."
+    ],
+    [
+     "Reset and review",
+     null,
+     "/de reset clears the data, and the Segments menu switches between the current fight, any past fight or the overall total."
+    ],
+    [
+     "Share results",
+     null,
+     "The Report button sends the top lines to raid, party, guild or a whisper. /de me opens your own breakdown."
+    ]
+   ]
+  ],
+  [
+   "Addon Spotlight",
+   "Why use it in raids",
+   [
+    [
+     "See who does what",
+     null,
+     "Check damage and healing for every player after a pull, not just yours."
+    ],
+    [
+     "Learn from wipes",
+     null,
+     "Look back at a fight to see what went wrong, like who took the most damage."
+    ],
+    [
+     "Pairs with DBM",
+     null,
+     "Use it alongside last week's pick, Deadly Boss Mods, for timers plus a full breakdown."
+    ]
+   ]
+  ]
+ ]
+}
