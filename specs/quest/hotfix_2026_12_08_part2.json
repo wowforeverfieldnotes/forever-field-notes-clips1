@@ -1,0 +1,154 @@
+{
+ "name": "hotfix_2026_12_08_part2",
+ "style": "ember",
+ "dense": true,
+ "objective": "Full notes: official Blizzard hotfix post, linked in the description.",
+ "pages": [
+  [
+   "Hotfixes: Dec 8 (2/2)",
+   "Craftsman's Writs",
+   [
+    [
+     "Reputation recipes",
+     null,
+     "Blizzard: many reputation recipes now cost much less to craft and give more reputation, and their required level now matches each profession skill tier."
+    ],
+    [
+     "One-time writs",
+     null,
+     "Craftsman's Writs are now one-time completion quests instead of daily quests."
+    ],
+    [
+     "Journeyman Writs",
+     null,
+     "Now give 175 reputation (was 75) and up to 1 gold (was 50 silver)."
+    ],
+    [
+     "Expert Writs",
+     null,
+     "Now give 225 reputation (was 125) and up to 2 gold 50 silver (was 1 gold), and now require level 20."
+    ]
+   ]
+  ],
+  [
+   "Hotfixes: Dec 8 (2/2)",
+   "Writs and quests",
+   [
+    [
+     "Artisan Writs",
+     null,
+     "Now give 300 reputation (was 200) and up to 6 gold (was 2 gold), and now require level 35."
+    ],
+    [
+     "You're Hired!",
+     null,
+     "New one-time quest from Dokimi and Marcy Baker, after Shipping Label: turn in 3 more stocked Waylaid Crates for 3000 reputation, 25 Merchant's Favor and a Sealed Journeyman Writ."
+    ],
+    [
+     "Special Deliveries",
+     null,
+     "Follows You're Hired!: fulfill 3 Craftsman's Writs for 4000 reputation, 30 Merchant's Favor and your choice of a Sealed Journeyman, Expert or Artisan Writ."
+    ]
+   ]
+  ],
+  [
+   "Hotfixes: Dec 8 (2/2)",
+   "Crates and writs",
+   [
+    [
+     "Writs count early",
+     null,
+     "Writs fulfilled after this change count toward Special Deliveries even before you have the quest."
+    ],
+    [
+     "More writs",
+     null,
+     "Waylaid Crates and Craftsman's Writs are redistributed so writs are slightly more common."
+    ],
+    [
+     "Map destination",
+     null,
+     "A writ's destination now shows on your map even if you don't have the requested item yet."
+    ],
+    [
+     "Lower-tier crates",
+     null,
+     "Stocking Wool, Silk, Mageweave, Runecloth or Golden Power Cores gave a lower-tier turn-in crate than intended. Fixed."
+    ]
+   ]
+  ],
+  [
+   "Hotfixes: Dec 8 (2/2)",
+   "Why, and recipes",
+   [
+    [
+     "Blizzard's reason",
+     null,
+     "The goal is a lower barrier to higher-tier crafting and a more intuitive system. Forged Delivery Receipts and Forger's Quills stay an option, but writs and the new quests may pay more."
+    ],
+    [
+     "Known downside",
+     null,
+     "It is now harder to see at a glance whether a writ is complete. Blizzard is looking at showing this in a future update."
+    ],
+    [
+     "Engineering",
+     null,
+     "Schematic: Gyrofreeze Ice Reflector can be bought from Xizzer Fizzbolt again."
+    ],
+    [
+     "Leatherworking",
+     null,
+     "Pattern: Stormshroud Pants can be bought from Leonard Porter and Werg Thickblade again."
+    ]
+   ]
+  ],
+  [
+   "Hotfixes: Dec 8 (2/2)",
+   "Tailoring and quests",
+   [
+    [
+     "Mooncloth Boots",
+     null,
+     "Now correctly learned on completing Sacred Cloth. Missing it? Talk to Meilosh with over 240 Tailoring to learn it again."
+    ],
+    [
+     "More Valuable Than Gold",
+     null,
+     "The document box from this quest now binds on pickup."
+    ],
+    [
+     "A Lesson in Divinity",
+     null,
+     "Danitha Morr now more reliably gives a replacement Symbol of Life if you lose yours during this Paladin questline in Bandarion Keep."
+    ],
+    [
+     "Old Fire-Eye",
+     null,
+     "The Moonsilver Blade can no longer be sold to vendors. Lost yours? Ott in Tarren Mill sells a replacement."
+    ]
+   ]
+  ],
+  [
+   "Hotfixes: Dec 8 (2/2)",
+   "Undead racial",
+   [
+    [
+     "Touch of the Grave damage",
+     null,
+     "Touch of the Grave now deals 4% of the Undead's maximum health as damage, down from 5%."
+    ],
+    [
+     "Touch of the Grave healing",
+     null,
+     "Its healing is increased by 25%."
+    ],
+    [
+     "Blizzard's reason",
+     null,
+     "This corrects for the earlier player stamina increase: damage stays the same as before, while healing now scales with players' larger health pools."
+    ]
+   ]
+  ]
+ ]
+}

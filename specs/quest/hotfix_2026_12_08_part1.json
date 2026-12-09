@@ -1,0 +1,170 @@
+{
+ "name": "hotfix_2026_12_08_part1",
+ "style": "frost",
+ "dense": true,
+ "objective": "Full notes: official Blizzard hotfix post, linked in the description.",
+ "pages": [
+  [
+   "Hotfixes: Dec 8 (1/2)",
+   "Hunter pets",
+   [
+    [
+     "Pet hit chance",
+     null,
+     "Hunter pets were getting too much hit chance from their master. Pets now gain hit chance from the Hunter's Ranged Hit Chance instead."
+    ],
+    [
+     "Summon Hawk",
+     null,
+     "Fixed an issue where Summon Hawk's damage had previously been reduced by more than intended."
+    ],
+    [
+     "Why the pet changes",
+     null,
+     "Blizzard says the pet changes below account for the earlier increase in player stamina."
+    ]
+   ]
+  ],
+  [
+   "Hotfixes: Dec 8 (1/2)",
+   "Hunter and Warlock pets",
+   [
+    [
+     "Pet base health",
+     null,
+     "All Hunter and Warlock pet base health is increased by 25%."
+    ],
+    [
+     "Pet health scaling",
+     null,
+     "All Hunter and Warlock pet health scaling is increased by 25%."
+    ],
+    [
+     "Pet auto attacks",
+     null,
+     "Pet auto attack damage is reduced by 20%. This removes an unintended damage increase that a bug had given pets."
+    ]
+   ]
+  ],
+  [
+   "Hotfixes: Dec 8 (1/2)",
+   "Pet heals, riding",
+   [
+    [
+     "Mend Pet",
+     null,
+     "Hunter: Mend Pet healing is increased by 25%."
+    ],
+    [
+     "Health Funnel",
+     null,
+     "Warlock: Health Funnel healing is increased by 25%."
+    ],
+    [
+     "Apprentice riding",
+     null,
+     "Some Paladins and Warlocks did not learn Apprentice riding after getting their level 40 class mount. If you finished the related quests but lack the skill, mount your class mount to learn it."
+    ]
+   ]
+  ],
+  [
+   "Hotfixes: Dec 8 (1/2)",
+   "Item and spell fixes",
+   [
+    [
+     "Set bonus procs",
+     null,
+     "The set bonus for Iceblade Hacker, Warblade of Caer Darrow, Dreadfrost Saber and the Defias Enforcer's Garb could trigger from non-damaging attacks, or twice from one Execute. Fixed."
+    ],
+    [
+     "Revelation enchant",
+     null,
+     "The first cast of Holy Shock and Light's Vigil no longer uses up the Revelation enchant, so both can crit again, including a Holy Shock on a Light's Vigil target."
+    ],
+    [
+     "Why the 25% boosts",
+     null,
+     "Blizzard: the items and spells that follow are adjusted to account for the earlier stamina increase."
+    ]
+   ]
+  ],
+  [
+   "Hotfixes: Dec 8 (1/2)",
+   "Heals up 25%",
+   [
+    [
+     "Healthstones",
+     null,
+     "Healing from all ranks of Healthstone is increased by 25%."
+    ],
+    [
+     "Food heals",
+     null,
+     "Whipper Root Tuber, Enriched Manna Biscuit and Alterac Manna Biscuit healing is increased by 25%."
+    ],
+    [
+     "Lesser Arcanum of Constitution",
+     null,
+     "The health it grants is increased by 50%. The tooltip will be updated at a later date."
+    ],
+    [
+     "Ankh of Life",
+     null,
+     "Healing is increased by 25%."
+    ]
+   ]
+  ],
+  [
+   "Hotfixes: Dec 8 (1/2)",
+   "More heals up 25%",
+   [
+    [
+     "Recombobulators",
+     null,
+     "Major and Minor Recombobulator healing is increased by 25%."
+    ],
+    [
+     "Orbs",
+     null,
+     "Orb of Noh'Orahil and Orb of Dar'Orahil healing is increased by 25%."
+    ],
+    [
+     "Crystal Restore and more",
+     null,
+     "Crystal Restore, Night Dragon's Breath and Restoring Balm healing is increased by 25%."
+    ],
+    [
+     "Tea, Root and Tonic",
+     null,
+     "Tea with Sugar, Razorlash Root and Tessa's Tonic heal 25% more. Their mana gain is unchanged; tooltips will be updated later."
+    ]
+   ]
+  ],
+  [
+   "Hotfixes: Dec 8 (1/2)",
+   "Absorbs up 25%",
+   [
+    [
+     "Arena Grand Master",
+     null,
+     "Its absorb is increased by 25%."
+    ],
+    [
+     "Fire absorbs",
+     null,
+     "The Fire damage absorbs from Mark of the Red Flight and Blazing Emblem are increased by 25%."
+    ],
+    [
+     "PvP talismans",
+     null,
+     "All versions of the Talisman of Arathor and the Defiler's Talisman absorb 25% more."
+    ],
+    [
+     "Belt and Jang'thraze",
+     null,
+     "Gnomish Harm Prevention Belt's absorb and the absorb proc on Jang'thraze the Protector are increased by 25%."
+    ]
+   ]
+  ]
+ ]
+}
