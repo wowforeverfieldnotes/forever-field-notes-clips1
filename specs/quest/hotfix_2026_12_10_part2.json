@@ -1,0 +1,139 @@
+{
+ "name": "hotfix_2026_12_10_part2",
+ "style": "ember",
+ "dense": true,
+ "objective": "Full notes: official Blizzard hotfix post, linked in the description.",
+ "pages": [
+  [
+   "Raid Tuning: Dec 10 (2/2)",
+   "Hyjal trash & Bandalar",
+   [
+    [
+     "All enemies",
+     null,
+     "Melee damage from every enemy in Hyjal Summit is reduced by 25%."
+    ],
+    [
+     "Snow Giant: Frostbolt Volley",
+     null,
+     "Now hits 10 targets instead of 15, and its damage is increased by 20%. It is also cast less often."
+    ],
+    [
+     "Snow Giant: Frost Nova",
+     null,
+     "Frost Nova damage reduced by 50%."
+    ],
+    [
+     "Bandalar",
+     null,
+     "Health reduced by 20%, and his Treants also have 20% less health."
+    ]
+   ]
+  ],
+  [
+   "Raid Tuning: Dec 10 (2/2)",
+   "Thorns to Gloomlurker",
+   [
+    [
+     "Thorns aura",
+     null,
+     "Bandalar's Thorns aura deals 15% less damage."
+    ],
+    [
+     "Time-Lost Battalion",
+     null,
+     "Chaotic Attack and Phasic Rend each deal 10% less damage."
+    ],
+    [
+     "Old Gloomlurker",
+     null,
+     "The Mist-Forgotten Horrors have 25% less health, and Gruesome Wail deals 10% less damage."
+    ],
+    [
+     "Ala'ro",
+     null,
+     "Part of the Elder Minderel fight: health reduced by 10%."
+    ]
+   ]
+  ],
+  [
+   "Raid Tuning: Dec 10 (2/2)",
+   "Minderel to Gharalis",
+   [
+    [
+     "Elder Minderel",
+     null,
+     "Health reduced by 10%. Moonfire's direct damage and its damage over time are each reduced by 10%."
+    ],
+    [
+     "Ancient of Decay",
+     null,
+     "Health reduced by 20%, and Mycosis deals 20% less damage."
+    ],
+    [
+     "Gharalis",
+     null,
+     "Boiling Scream's initial damage is reduced by 10%, and its damage over time by 20%."
+    ]
+   ]
+  ],
+  [
+   "Raid Tuning: Dec 10 (2/2)",
+   "Anara Chillwind",
+   [
+    [
+     "Health",
+     null,
+     "Anara Chillwind has 20% less health."
+    ],
+    [
+     "Lunar Cascade & Singularity",
+     null,
+     "Lunar Cascade deals 20% less damage, and Singularity's damage over time is reduced by 20%."
+    ],
+    [
+     "Starfall",
+     null,
+     "Impact delayed by 0.5 seconds, a spell visual now marks where it will land, and it takes the target's location when the cast finishes, not slightly after."
+    ]
+   ]
+  ],
+  [
+   "Raid Tuning: Dec 10 (2/2)",
+   "The Wild King",
+   [
+    [
+     "Dreamfall",
+     null,
+     "Dreamfall damage reduced by 10%."
+    ],
+    [
+     "Casting bug",
+     null,
+     "Fixed a bug that sometimes stopped The Wild King from casting Dreamfall or Convoke the Spirits."
+    ],
+    [
+     "Known issue: quest",
+     null,
+     "The Wild King Must Die, awarded for clearing Hyjal Summit, currently gives no rewards. A fix is planned for next week; anyone who completes it before then gets the rewards in a later hotfix."
+    ]
+   ]
+  ],
+  [
+   "Raid Tuning: Dec 10 (2/2)",
+   "Blizzard's reason",
+   [
+    [
+     "Less healing pressure",
+     null,
+     "The changes smooth out difficulty and the healing needed for unavoidable raid damage, and lower early and mid-tier boss health so fights cost less mana."
+    ],
+    [
+     "Still aspirational",
+     null,
+     "Raids should stay approachable but keep aspirational goals, especially the final boss of each raid. Blizzard will keep watching feedback."
+    ]
+   ]
+  ]
+ ]
+}

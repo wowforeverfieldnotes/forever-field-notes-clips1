@@ -1,0 +1,154 @@
+{
+ "name": "hotfix_2026_12_10_part1",
+ "style": "frost",
+ "dense": true,
+ "objective": "Full notes: official Blizzard hotfix post, linked in the description.",
+ "pages": [
+  [
+   "Raid Tuning: Dec 10 (1/2)",
+   "Why raids changed",
+   [
+    [
+     "What Blizzard watched",
+     null,
+     "Blizzard watched the openings of Barrow Deeps, Hyjal Summit and Onyxia's Lair closely, then spent the next day tuning the bosses that needed it most. These hotfixes are live now."
+    ],
+    [
+     "The goal",
+     null,
+     "A steady difficulty curve, where experienced groups coming from endgame dungeons can make real progress on their very first attempt."
+    ],
+    [
+     "What was wrong",
+     null,
+     "Early raid bosses dealt too much damage, had too much health and demanded too much healing. Only Barrow Deeps and Hyjal Summit were changed; Onyxia's Lair got no changes."
+    ]
+   ]
+  ],
+  [
+   "Raid Tuning: Dec 10 (1/2)",
+   "Barrow Deeps: trash",
+   [
+    [
+     "All enemies",
+     null,
+     "Melee damage from every enemy in Barrow Deeps is reduced by 25%."
+    ],
+    [
+     "Deepfrost Webspinner",
+     null,
+     "Poison Spray damage reduced by 12%."
+    ],
+    [
+     "Deepfrost Matriarch",
+     null,
+     "Poison Charge's damage over time now ticks less often. No exact number was given."
+    ],
+    [
+     "Deepscar Wendigo",
+     null,
+     "Frost Breath damage reduced by 10%."
+    ]
+   ]
+  ],
+  [
+   "Raid Tuning: Dec 10 (1/2)",
+   "Deepscar Brute & Hunter",
+   [
+    [
+     "Brute: War Stomp",
+     null,
+     "War Stomp damage reduced by 30%."
+    ],
+    [
+     "Brute: Cleave",
+     null,
+     "Cleave damage reduced by 40%, and it now chains to 3 targets instead of 5."
+    ],
+    [
+     "Brute: Execute",
+     null,
+     "Execute damage reduced by 30%."
+    ],
+    [
+     "Deepscar Hunter",
+     null,
+     "Rend Flesh damage reduced by 10%."
+    ]
+   ]
+  ],
+  [
+   "Raid Tuning: Dec 10 (1/2)",
+   "Chillhowl & Khalith",
+   [
+    [
+     "Chillhowl",
+     null,
+     "Health reduced by 20%, and Blizzard damage reduced by 10%."
+    ],
+    [
+     "Stalagmite Upheaval",
+     null,
+     "Fixed a bug where a single cast of Chillhowl's Stalagmite Upheaval could hit the same player twice."
+    ],
+    [
+     "Broodweaver Arrax",
+     null,
+     "Part of the Khalith encounter: health reduced by 10%."
+    ],
+    [
+     "Khalith the Dreadspinner",
+     null,
+     "Health reduced by 10%. Ruinous Blight's initial hit deals 10% less damage; its damage over time is unchanged."
+    ]
+   ]
+  ],
+  [
+   "Raid Tuning: Dec 10 (1/2)",
+   "Amethrax & Tangleclaw",
+   [
+    [
+     "Amethrax",
+     null,
+     "Geode Pulse damage reduced by 10%."
+    ],
+    [
+     "Tangleclaw's totems",
+     null,
+     "All four totems, Earth, Fire, Wind and Water, have 20% less health."
+    ],
+    [
+     "Elder Tangleclaw",
+     null,
+     "The boss himself has 20% less health."
+    ],
+    [
+     "Crushing Waters",
+     null,
+     "Health reduced by 20%."
+    ]
+   ]
+  ],
+  [
+   "Raid Tuning: Dec 10 (1/2)",
+   "Well of Sorrow",
+   [
+    [
+     "Well of Sorrow",
+     null,
+     "Health reduced by 20%."
+    ],
+    [
+     "Power Overwhelming",
+     null,
+     "Well of Sorrow's Power Overwhelming deals 20% less damage per stack."
+    ],
+    [
+     "Corrupted Tears",
+     null,
+     "Health reduced by 20%."
+    ]
+   ]
+  ]
+ ]
+}
