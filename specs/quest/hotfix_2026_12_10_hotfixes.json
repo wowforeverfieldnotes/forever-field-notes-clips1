@@ -1,0 +1,41 @@
+{
+ "name": "hotfix_2026_12_10_hotfixes",
+ "style": "parchment",
+ "dense": true,
+ "objective": "Full notes: official Blizzard hotfix post, linked in the description.",
+ "pages": [
+  ["Hotfixes: Dec 10", "Hunter traps", [
+   ["Explosive Trap hits", null, "Explosive Trap now reliably hits the targets caught in it, instead of sometimes missing them."],
+   ["Stacking Explosive Trap", null, "Several Hunters can now have their own Explosive Trap effect on the same target at the same time."],
+   ["Entrapment", null, "Explosive Trap now properly triggers the Entrapment talent."],
+   ["Stacking Frost Trap", null, "Several Hunters can now have their own Frost Trap effect on the same target at the same time, too."]
+  ]],
+  ["Hotfixes: Dec 10", "Dungeons", [
+   ["Blackrock Spire: Elites", null, "Rend Blackhand, Pyroguard Emberseer and Lord Valthalak are now classified as Elite."],
+   ["Chromatic Elite Guards", null, "In Blackrock Spire, the Chromatic Elite Guards now respawn together with General Drakkisath."],
+   ["Ruins of Lordaeron", null, "Ghoul Plague has had its effect reduced. Blizzard did not give an exact number for this change."]
+  ]],
+  ["Hotfixes: Dec 10", "Enemies", [
+   ["Felbloood Scar: Ashen Acolyte", null, "The Ashen Acolyte will no longer always endlessly cast Shadow Bolt at you from maximum range."],
+   ["Riverglades: Tideskimmer heal", null, "The Murloc Tideskimmer's Drink Healing Potion spell now heals for less. No new amount was given."],
+   ["Riverglades: cast time", null, "Blizzard also added a 1.5 second cast time to the same Drink Healing Potion spell."]
+  ]],
+  ["Hotfixes: Dec 10", "Items, PvP, Quests", [
+   ["Draconic Infused Emblem", null, "The Draconic Infused Emblem is now correctly unique-equipped, so you can only wear one at a time."],
+   ["Warsong Gulch honor", null, "Capturing the flag in Warsong Gulch now gives 180 honor, up from 80."],
+   ["Suntara Stones", null, "In Searing Gorge, the quest Suntara Stones is now abandoned if you delete the Singed Letter, and deleting the quest also removes the letter."],
+   ["Singed Letter", null, "If you already escorted Dorius, the Singed Letter near his untimely demise is now available without escorting him there again."]
+  ]],
+  ["Hotfixes: Dec 10", "Raid tuning recap", [
+   ["Also in these notes", null, "The same post lists the Barrow Deeps and Hyjal Summit raid tuning from Blizzard's Dec 10 raid adjustments, covered in full in our Raid Tuning Shorts."],
+   ["All raid enemies", null, "Melee damage from every enemy in Barrow Deeps and Hyjal Summit is reduced by 25%."],
+   ["Boss health: 20% less", null, "Chillhowl, Elder Tangleclaw, Well of Sorrow, Bandalar, Ancient of Decay and Anara Chillwind each lose 20% health."],
+   ["Boss health: 10% less", null, "Khalith the Dreadspinner, Broodweaver Arrax, Elder Minderel and Ala'ro each lose 10% health. Many enemy and boss abilities also deal 10 to 50% less damage."]
+  ]],
+  ["Hotfixes: Dec 10", "Blizzard's reason", [
+   ["The goal", null, "Blizzard wants WoW: Forever raids to rise in difficulty steadily and feel satisfying to beat."],
+   ["Who raids are for", null, "Groups succeeding in Upper Blackrock Spire, Stratholme, Scholomance and Shaper's Terrace should make real progress in Hyjal Summit or Barrow Deeps on their first visit."],
+   ["What was wrong", null, "Many early raid bosses dealt too much damage, had too much health and demanded more healing than intended."]
+  ]]
+ ]
+}
