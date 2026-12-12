@@ -1,0 +1,42 @@
+{
+ "name": "hotfix_2026_12_11_part1",
+ "style": "arcane",
+ "dense": true,
+ "objective": "Full notes: official Blizzard hotfix post, linked in the description.",
+ "pages": [
+  ["Hotfixes: Dec 11 (1/2)", "Classes: why", [
+   ["Lower ranks get stronger", null, "Several damage absorb spells and Drain Life are now more effective in their lower-rank versions, to better match how much Health players have now."],
+   ["Level 60 stays the same", null, "Blizzard says the intent is to improve leveling gameplay without increasing player power at level 60, so the top ranks are unchanged."],
+   ["Mage: Ice Barrier", null, "Base points raised by 20% for Ranks 1 and 2, and by 10% for Rank 3. Rank 4 is unchanged."]
+  ]],
+  ["Hotfixes: Dec 11 (1/2)", "Absorbs and Drain Life", [
+   ["Mage: Mana Shield", null, "Base points raised by 20% for Ranks 1 to 4, and by 8% for Rank 5. Rank 6 is unchanged."],
+   ["Mage: Fire and Frost Ward", null, "Base points raised by 30% for Ranks 1 to 3, and by 15% for Rank 4. Rank 5 is unchanged."],
+   ["Priest: Power Word: Shield", null, "Base points raised by 30% for Ranks 1 to 6, 20% for Rank 7, 15% for Rank 8 and 7% for Rank 9. Rank 10 is unchanged."],
+   ["Warlock: Drain Life", null, "Base points raised by 20% for Ranks 1 to 4, and by 9% for Rank 5. Rank 6 is unchanged."]
+  ]],
+  ["Hotfixes: Dec 11 (1/2)", "Hyjal: Anara Chillwind", [
+   ["Singularity", null, "Singularity now deals 35% less damage, and it can now be resisted."],
+   ["Starfall damage", null, "Starfall now deals 35% less damage, and it can now be resisted too."],
+   ["Starfall timing", null, "Starfall's starting cooldown is 2 seconds longer, so the first cast comes a little later in the fight."],
+   ["Lunar Venting", null, "Lunar Venting now deals 35% less damage."]
+  ]],
+  ["Hotfixes: Dec 11 (1/2)", "Anara: Lunar spells", [
+   ["Lunar Mark cooldown", null, "Lunar Mark's cooldown is 7 seconds longer, so it is cast less often."],
+   ["Lunar Mark targets", null, "Lunar Mark now affects 5 targets instead of 6."],
+   ["Lunar Mark damage", null, "Lunar Mark's damage is reduced by 4%."],
+   ["Lunar Fire", null, "Lunar Fire's cooldown is 2 seconds shorter, so it is cast a bit more often."]
+  ]],
+  ["Hotfixes: Dec 11 (1/2)", "World and Enchanting", [
+   ["Barrow Deeps entrance", null, "Two enemies that spawned just outside the Barrow Deeps instance portal in Winterspring have been removed."],
+   ["Enchanting: raid crafts", null, "Disenchanting crafted raid items no longer gives a Malleable Essence of Nature."],
+   ["Alchemy changes", null, "This hotfix also cuts reagent costs and raises durations on many raid Flasks, Elixirs and Potions. Every recipe is in Part 2."]
+  ]],
+  ["Hotfixes: Dec 11 (1/2)", "Undermine Supply Crate", [
+   ["Bigger yields", null, "The Damaged Undermine Supply Crate gives significantly more materials, weighted more toward high-demand raiding herbs."],
+   ["Rare bonus material", null, "The chance of a rare bonus material in each crate is substantially higher. No exact numbers were given."],
+   ["New contents", null, "The crate can now contain Dark Rune and Death Lotus, and gives more of its existing rare drops."],
+   ["Removed contents", null, "It no longer gives Raw Winter Squid, Stonescale Eel, Devilsaur Leather or Huge Emerald."]
+  ]]
+ ]
+}

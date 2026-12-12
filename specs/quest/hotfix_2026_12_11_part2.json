@@ -1,0 +1,55 @@
+{
+ "name": "hotfix_2026_12_11_part2",
+ "style": "fel",
+ "dense": true,
+ "objective": "Full notes: official Blizzard hotfix post, linked in the description.",
+ "pages": [
+  ["Hotfixes: Dec 11 (2/2)", "Why consumables changed", [
+   ["After 48 hours of raids", null, "Blizzard has been watching raid consumable use and costs since raids opened, and wants raid prep to feel rewarding while gathering, Alchemy and dungeons stay meaningful."],
+   ["Three goals", null, "Lower the crafting cost of the biggest raid consumables, refresh Elixirs less often mid-raid, and get more raid materials from endgame dungeons."],
+   ["Paired with raid tuning", null, "Shorter, smoother boss fights after the raid adjustments should also mean fewer re-buffs after wipes and less mana strain."]
+  ]],
+  ["Hotfixes: Dec 11 (2/2)", "Longer durations", [
+   ["30-minute stat Elixirs", null, "All stat-increase Elixirs that lasted 30 minutes now last 1 hour."],
+   ["Not changed", null, "Elixirs that already lasted 1 hour, and short utility or novelty potions, keep their old durations."],
+   ["Firewater", null, "Winterfall Firewater and Distilled Firewater now last 30 minutes, up from 20."],
+   ["Distilled Firewater recipe", null, "Now needs 1 Gromsblood instead of 2."]
+  ]],
+  ["Hotfixes: Dec 11 (2/2)", "Flasks", [
+   ["Flask of the Titans", null, "Now 20 Gromsblood instead of 30, and 6 Stonescale Oil instead of 10."],
+   ["Flask of Distilled Wisdom", null, "Now 20 Dreamfoil instead of 30, and 6 Icecap instead of 10."],
+   ["Flask of Supreme Power", null, "Now 20 Dreamfoil instead of 30, and 6 Mountain Silversage instead of 10."],
+   ["Flask of Chromatic Resistance", null, "Now 20 Icecap instead of 30, and 6 Mountain Silversage instead of 10."]
+  ]],
+  ["Hotfixes: Dec 11 (2/2)", "Physical Elixirs", [
+   ["Elixir of the Phalanx", null, "Now 2 Sungrass instead of 4."],
+   ["Ferocity and Grizzly", null, "Elixir of Ferocity and Elixir of the Grizzly each need 2 Gromsblood instead of 3."],
+   ["Elixir of Cunning", null, "Now 1 Gromsblood instead of 2."],
+   ["Elixir of the Whale", null, "Now 2 Dreamfoil instead of 3."],
+   ["Greater Fortitude", null, "Elixir of Greater Fortitude now needs 3 Sungrass instead of 4."]
+  ]],
+  ["Hotfixes: Dec 11 (2/2)", "Caster Elixirs", [
+   ["Sages and Owl", null, "Elixir of Sages and Elixir of the Owl each need 3 Dreamfoil instead of 4, and a Crystal Vial instead of an Imbued Vial."],
+   ["Elixir of Shadow Power", null, "Now 2 Ghost Mushroom instead of 3."],
+   ["Greater Arcane Elixir", null, "Now 2 Dreamfoil instead of 3."],
+   ["Elixir of Nature Power", null, "Now 3 Golden Sansam instead of 4, and 1 Sungrass instead of 2."]
+  ]],
+  ["Hotfixes: Dec 11 (2/2)", "Healer Elixirs", [
+   ["Greater Mageblood Elixir", null, "Now 2 Blindweed instead of 3, and 1 Arthas' Tears instead of 2."],
+   ["Wicked Regeneration", null, "Elixir of Wicked Regeneration now needs 1 Dreamfoil instead of 2."],
+   ["Greater Spirit", null, "Elixir of Greater Spirit now needs 2 Arthas' Tears instead of 3."],
+   ["Greater Cleric's Elixir", null, "Now 2 Arthas' Tears instead of 3."]
+  ]],
+  ["Hotfixes: Dec 11 (2/2)", "Potions", [
+   ["Major Mana Potion", null, "Now 2 Dreamfoil instead of 3, and 1 Icecap instead of 2."],
+   ["Superior Mana Potion", null, "Now 1 Sungrass instead of 2, and 1 Blindweed instead of 2."],
+   ["Mighty Rage Potion", null, "Now 2 Gromsblood instead of 3."]
+  ]],
+  ["Hotfixes: Dec 11 (2/2)", "Major Potions", [
+   ["Major Mender's Potion", null, "Now 2 Dreamfoil instead of 3, and a Crystal Vial instead of an Imbued Vial."],
+   ["Major Frenzy Potion", null, "Now 2 Plaguebloom instead of 3, and a Crystal Vial instead of an Imbued Vial."],
+   ["Major Spellblasting Potion", null, "Now uses a Crystal Vial instead of an Imbued Vial."],
+   ["Blizzard is watching", null, "Blizzard says it will keep monitoring consumable prices and the health of professions."]
+  ]]
+ ]
+}
