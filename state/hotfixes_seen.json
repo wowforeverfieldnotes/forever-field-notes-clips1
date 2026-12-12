@@ -80,5 +80,13 @@
       "published": "2026-12-12 01:07 (Kaivax, post #24 of thread 2403040, now titled 'WoW: Forever Hotfixes - December 11, 2026'; Alchemy/crate part duplicates the Dec 11 consumables post)",
       "video": "hotfix_2026_12_11_part1, hotfix_2026_12_11_part2"
     }
+  ],
+  "not_covered": [
+    {
+      "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-raid-items-update-incoming/2447823/1",
+      "entry": "December 12, 2026 (WoW Forever Raid Items Update Incoming)",
+      "published": "2026-12-12 01:35 (Kaivax)",
+      "reason": "Preview of upcoming raid item changes (expected live Monday, December 14 via hotfixes), not hotfix/patch notes; item stats only in images. Not posted; owner notified 2026-12-12. Cover the actual hotfix notes when they go live."
+    }
   ]
 }
