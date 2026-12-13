@@ -1,0 +1,38 @@
+{
+ "name": "class_tuning_dec15_preview",
+ "style": "arcane",
+ "dense": true,
+ "objective": "Which change helps your main the most? Source: Blizzard's \"WoW Forever Class Tuning Incoming - December 15\" forum post.",
+ "pages": [
+  ["Class Tuning", "Coming December 15", [
+   ["Weekly maintenance", null, "Blizzard says these changes are planned for the December 15 weekly maintenance. They are not live yet."],
+   ["Three healers", null, "Blizzard says Holy Paladin, Priest and Shaman healing have fallen behind in group content at max level."],
+   ["Plus Warrior", null, "Blizzard also posted Warrior changes for Arms, Fury and Protection, aimed at several underperforming spells, especially in PvP."]
+  ]],
+  ["Class Tuning", "Holy Paladin", [
+   ["Holy Shock", null, "Base healing doubles. At max rank it heals 738 to 798, up from 369 to 399."],
+   ["Oath of Light", null, "Bonus to Holy Shock goes from 345 to 600 and to Flash of Light from 175 to 350. It no longer costs mana."],
+   ["Infusion of Light", null, "No more charges: every Holy Light you cast in its 15 seconds is 1 second faster."],
+   ["Mana", null, "Illumination refunds 70% of the base cost instead of 50%, and Light's Vigil costs 20% less at every rank."]
+  ]],
+  ["Class Tuning", "Priest", [
+   ["Penance", null, "Base healing doubles. At max rank it heals 850 instantly and every second for 2 seconds, up from 425."],
+   ["Soul Warding", null, "Power Word: Shield's mana cost reduction rises from 15% to 60%. The 4-second cooldown reduction stays."],
+   ["Power Infusion", null, "Now always buffs the Priest as well as the target, and Power Word: Shield now benefits from it."]
+  ]],
+  ["Class Tuning", "Shaman", [
+   ["Riptide", null, "Cooldown down from 12 to 8 seconds. It now heals once when cast, ticks get 20% spell power instead of 10%, and its Chain Heal bonus goes from 25% to 50%."],
+   ["Purification", null, "Keeps its healing bonus and now also cuts Healing Wave and Chain Heal cast time by 0.1 to 0.5 seconds, by rank."],
+   ["Tidal Focus, Mana Tide", null, "Tidal Focus becomes 2/4/6/8/10% cheaper healing, up from 1/2/3/4/5%. Mana Tide Totem restores 25% more mana."]
+  ]],
+  ["Class Tuning", "Arms Warrior", [
+   ["Mortal Strike", null, "Weapon damage goes up from 100% to 150%."],
+   ["Spearing Strike", null, "Now generates 15 Rage instead of costing 15 Rage."],
+   ["Spearing Strike bonus", null, "Its extra 75% weapon damage now also hits targets with an active Physical damage absorb, as well as Giants, Dragonkin and mounted targets."]
+  ]],
+  ["Class Tuning", "Fury and Protection", [
+   ["Fury: Enrage", null, "Keeps its 30% chance when hit, and adds a 100% chance after you take a critical strike, for 5/10/15/20/25% more Physical damage for 12 seconds."],
+   ["Protection: Iron Will", null, "Now 3 points instead of 5, cutting Stun and Fear duration by 5/10/15% instead of 3/6/9/12/15%."]
+  ]]
+ ]
+}
