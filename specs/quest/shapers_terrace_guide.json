@@ -1,0 +1,150 @@
+{
+ "name": "shapers_terrace_guide",
+ "style": "ember",
+ "dense": true,
+ "objective": "Which crystal color takes you longest to farm? Sources: Blizzard, Method and Warcraft Tavern Shaper's Terrace guides.",
+ "pages": [
+  [
+   "Shaper's Terrace",
+   "Where and what",
+   [
+    [
+     "Levels 58 to 60",
+     null,
+     "Blizzard lists Shaper's Terrace for levels 58 to 60. It's one of the two new endgame 5-player dungeons."
+    ],
+    [
+     "Un'Goro Crater",
+     null,
+     "Take the path north of the Northern Crystal Pylon, above Marshal's Refuge. Fly to Marshal's Refuge, or Gadgetzan if you don't have it yet."
+    ],
+    [
+     "A Titan facility",
+     null,
+     "Per Warcraft Tavern, it's an ancient Titan site taken over by dinosaurs and Titan constructs, and the finale is at the Pillar of Assimilation."
+    ]
+   ]
+  ],
+  [
+   "Shaper's Terrace",
+   "Power Crystals",
+   [
+    [
+     "15 of each color",
+     null,
+     "Four Titan panels each need 15 Power Crystals of one color, and all 15 have to be in your bags when you use the panel."
+    ],
+    [
+     "Four summons",
+     null,
+     "Red summons Cinder, Blue summons Snowtalon, Yellow summons Bolt and Green summons Vitrix."
+    ],
+    [
+     "Farm before you go",
+     null,
+     "Some crystals drop inside, but Method suggests bringing at least 10 of each color so you fight less trash."
+    ]
+   ]
+  ],
+  [
+   "Shaper's Terrace",
+   "Panel bosses",
+   [
+    [
+     "Snowtalon",
+     null,
+     "Frost Nova roots melee and Howling Blast hits them hard. Heal the tank first; melee can step out to get healed."
+    ],
+    [
+     "Cinder",
+     null,
+     "Conflagration knocks out the tank and sends Cinder to the second player on threat. Ranged stay at max range."
+    ],
+    [
+     "Vitrix",
+     null,
+     "Poison Shock can one-shot a tank who isn't near full health, and Leech Poison drains the tank to heal the boss."
+    ]
+   ]
+  ],
+  [
+   "Shaper's Terrace",
+   "Other bosses",
+   [
+    [
+     "Bolt",
+     null,
+     "Chain Lightning and Thunderclap. Spread out so the lightning doesn't jump, and dispel Thunderclap's attack-speed slow."
+    ],
+    [
+     "Tor'Rel and Izha'Rel",
+     null,
+     "This raptor pair always pulls together. Kill Tor'Rel first, because its stacking Fiery Talons burn gets worse over time."
+    ],
+    [
+     "Direhorn Matriarch",
+     null,
+     "Tail Lash hits anyone behind her and Trihorn Charge knocks back anyone over 8 yards away. Stand at her sides, in melee range."
+    ]
+   ]
+  ],
+  [
+   "Shaper's Terrace",
+   "Nanaya, final boss",
+   [
+    [
+     "Unlock her",
+     null,
+     "Use all four crystal panels, then summon Nanaya at the Titan panel on the Pillar of Assimilation."
+    ],
+    [
+     "Crystal powers",
+     null,
+     "She powers up from the crystals around her: green drops a poison pool, red a Blast Wave on melee, yellow Chain Lightning and blue a Blizzard."
+    ],
+    [
+     "Screech and Slam",
+     null,
+     "Sonic Screech hits a cone in front of her, so the tank faces her away. Powerful Slam stuns for 2 seconds."
+    ]
+   ]
+  ],
+  [
+   "Shaper's Terrace",
+   "Loot and a warning",
+   [
+    [
+     "From Nanaya",
+     null,
+     "Nanaya's Control Spire, Legplates of Reinforced Crystal, Leggings of Curation, Blueprint: Arcane Forge and Maker's Spark."
+    ],
+    [
+     "Raptors and Thunderhoof",
+     null,
+     "Talon of Tor'Rel and Raptorscale Bulwark from the raptor pair; Hammer of Thundering Hooves and Deep Jungle Rifle from Thunderhoof."
+    ],
+    [
+     "Watch your step",
+     null,
+     "Per Warcraft Tavern, falling off the narrow path by the lake removes you from the dungeon. Stealthed Ravasaur Stalkers hide in empty-looking spots."
+    ]
+   ]
+  ],
+  [
+   "Shaper's Terrace",
+   "Quests",
+   [
+    [
+     "Alliance",
+     null,
+     "Curator Thorius in Ironforge gives Mapping the Way Forward and Panic at the Digsite. Digestible Research starts from a torn journal inside."
+    ],
+    [
+     "Horde",
+     null,
+     "Crystalline Elements from Mayena Earthseeker in Mulgore, plus Essence of Seeping Slimes and The Dark Crystal from Undercity."
+    ]
+   ]
+  ]
+ ]
+}
