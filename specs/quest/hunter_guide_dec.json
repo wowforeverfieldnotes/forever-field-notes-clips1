@@ -1,0 +1,113 @@
+{
+ "name": "hunter_guide_dec",
+ "style": "frost",
+ "dense": true,
+ "objective": "Which spec are you playing? Sources: Blizzard hotfix notes, Warcraft Wiki, allthings.how.",
+ "pages": [
+  [
+   "Hunter Changes",
+   "For every Hunter",
+   [
+    [
+     "Aimed Shot at 20",
+     null,
+     "Every Hunter learns Aimed Shot from the trainer at level 20, and it shares a cooldown with Multi-Shot."
+    ],
+    [
+     "Traps in combat",
+     null,
+     "Traps can be placed in combat, where you stand. Since Dec 10, Explosive Trap reliably hits and several Hunters' traps can stack on one target."
+    ],
+    [
+     "Hunter's Mark",
+     null,
+     "Blizzard's Dec 4 hotfix cut it to 90 Ranged Attack Power at max rank, down from 143. Arcane Shot damage also dropped about 30%."
+    ]
+   ]
+  ],
+  [
+   "Hunter Changes",
+   "Beast Mastery",
+   [
+    [
+     "Summon Hawk at 16",
+     null,
+     "A Hawk dives on your target, then keeps attacking for 18 seconds, up to two at once. A Dec 8 hotfix fixed its damage being cut too far."
+    ],
+    [
+     "Focused Fire",
+     null,
+     "More damage for you and your pet while your pet is out."
+    ],
+    [
+     "Intimidation",
+     null,
+     "Your pet's next attack stuns the target for 3 seconds and gets +100% crit chance."
+    ]
+   ]
+  ],
+  [
+   "Hunter Changes",
+   "Marksmanship",
+   [
+    [
+     "Lone Wolf at 11",
+     null,
+     "More damage with every attack while you have no pet. Blizzard's Dec 4 hotfix set it to 15%, down from 20%."
+    ],
+    [
+     "Trueshot Aura at 16",
+     null,
+     "A 16-point Marksmanship talent. Since Dec 4 it gives 90 Ranged Attack Power at max rank, down from 100."
+    ],
+    [
+     "Sniper Shot at 31",
+     null,
+     "A long-range shot, and your next 3 shots get 10 extra yards of range for 10 seconds."
+    ]
+   ]
+  ],
+  [
+   "Hunter Changes",
+   "Survival",
+   [
+    [
+     "Counterattack at 16",
+     null,
+     "Usable after you parry: a strike that immobilizes the target for 5 seconds and can't be blocked, dodged or parried."
+    ],
+    [
+     "Strider Kick at 21",
+     null,
+     "A weapon strike that gives 30% movement speed for 3 seconds. Since Dec 4 it shares a cooldown with Aimed Shot and Multi-Shot."
+    ],
+    [
+     "Lacerating Strikes at 31",
+     null,
+     "Mongoose Bite also causes a Bleed for 40% of its damage over 21 seconds."
+    ]
+   ]
+  ],
+  [
+   "Hunter Changes",
+   "Pets since Dec 8",
+   [
+    [
+     "Tougher pets",
+     null,
+     "Hunter and Warlock pet base health and health scaling are each up 25%."
+    ],
+    [
+     "Less auto attack",
+     null,
+     "Pet auto attacks deal 20% less, removing a bug that made them too strong."
+    ],
+    [
+     "Mend Pet",
+     null,
+     "Mend Pet heals 25% more. Blizzard says this offsets the earlier player stamina increase."
+    ]
+   ]
+  ]
+ ]
+}
