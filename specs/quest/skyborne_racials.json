@@ -1,0 +1,92 @@
+{
+ "name": "skyborne_racials",
+ "style": "frost",
+ "dense": true,
+ "objective": "Windshaper or High Order? Sources: Blizzard, plus the Icy Veins and Warcraft Tavern Skyborne racial guides.",
+ "pages": [
+  [
+   "Skyborne Racials",
+   "Both factions",
+   [
+    [
+     "Walk on Air",
+     null,
+     "Glide down through the air for 10 seconds and steer as you fall, on a 90-second cooldown. Use it mid-fall to avoid fall damage."
+    ],
+    [
+     "Wind Blessed",
+     null,
+     "Passive: +2% Haste to melee, ranged and spellcasting."
+    ],
+    [
+     "Elemental Insight",
+     null,
+     "Passive: 5% more damage against Elementals."
+    ],
+    [
+     "Starting zone",
+     null,
+     "Every Skyborne starts on Zephras Isle, a new zone for levels 1 to 12."
+    ]
+   ]
+  ],
+  [
+   "Skyborne Racials",
+   "Windshaper (Horde)",
+   [
+    [
+     "Skysight",
+     null,
+     "+15% movement speed for 15 seconds, on a 2-minute cooldown. It doesn't stack with other movement speed increases."
+    ],
+    [
+     "Elemental Convergence",
+     null,
+     "Use Skysight at an Elemental Convergence to get Charged for 1 hour, which raises the bonus to 30%."
+    ],
+    [
+     "Charged rules",
+     null,
+     "Charged stays through death but is removed when you enter a raid."
+    ]
+   ]
+  ],
+  [
+   "Skyborne Racials",
+   "High Order (Alliance)",
+   [
+    [
+     "Read Ley Line",
+     null,
+     "+50% health and mana regeneration for 15 seconds, on a 2-minute cooldown. It doesn't work alongside Innervate."
+    ],
+    [
+     "At a ley line",
+     null,
+     "Use it at a ley line to get Attuned for 1 hour, which raises the bonus to 100%."
+    ],
+    [
+     "Attuned rules",
+     null,
+     "Attuned stays through death but is removed when you enter a raid."
+    ]
+   ]
+  ],
+  [
+   "Skyborne Racials",
+   "Classes and a correction",
+   [
+    [
+     "Classes",
+     null,
+     "Per Blizzard, both factions can be Druid, Hunter, Rogue or Warrior. Windshapers can also be Shaman; the High Order can also be Mage."
+    ],
+    [
+     "Correction",
+     null,
+     "Our November 25 video used Blizzard's pre-launch numbers (1% Haste, 10% run speed). The values above are the current ones listed by Icy Veins and Warcraft Tavern."
+    ]
+   ]
+  ]
+ ]
+}
