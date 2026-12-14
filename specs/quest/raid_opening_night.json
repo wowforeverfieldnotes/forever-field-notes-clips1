@@ -1,0 +1,108 @@
+{
+ "name": "raid_opening_night",
+ "style": "fel",
+ "dense": true,
+ "objective": "Did your guild raid on opening night? Sources: Warcraft Tavern, kami-labs.fr, Blizzard hotfix notes.",
+ "pages": [
+  [
+   "Raid Opening Night",
+   "December 9",
+   [
+    [
+     "Three raids at once",
+     null,
+     "Onyxia's Lair (40 players), Hyjal Summit (20) and Barrow Deeps (10) opened together on December 9 for level 60 characters."
+    ],
+    [
+     "Tracked by fans",
+     null,
+     "Blizzard didn't publish progress numbers. These come from fan tracker wowforeverprogress.com, as reported by kami-labs.fr the next morning."
+    ],
+    [
+     "The window",
+     null,
+     "All numbers below cover the first 8 hours after the raids opened."
+    ]
+   ]
+  ],
+  [
+   "Raid Opening Night",
+   "Onyxia's Lair",
+   [
+    [
+     "9 minutes",
+     null,
+     "The first Onyxia kill came 9 minutes after the raids opened."
+    ],
+    [
+     "172 guilds",
+     null,
+     "Eight hours in, the tracker counted 172 guilds with an Onyxia kill: 97 Horde and 75 Alliance."
+    ],
+    [
+     "Untouched",
+     null,
+     "Onyxia's Lair was the only raid Blizzard left alone in the Dec 10 raid adjustments."
+    ]
+   ]
+  ],
+  [
+   "Raid Opening Night",
+   "Hyjal Summit",
+   [
+    [
+     "First boss in 3 minutes",
+     null,
+     "Bandalar, the first of Hyjal Summit's 13 bosses, fell 3 minutes after opening."
+    ],
+    [
+     "World first",
+     null,
+     "Per Warcraft Tavern, Vexillum, a Horde guild on the EU PvP ruleset, claimed it. The tracker logged the first full clear 4 hours 23 minutes in, ending with The Wild King."
+    ],
+    [
+     "Close race",
+     null,
+     "Per Warcraft Tavern, Alliance guilds Numen and Progress led for much of the night and both reached 12 of 13."
+    ]
+   ]
+  ],
+  [
+   "Raid Opening Night",
+   "Barrow Deeps",
+   [
+    [
+     "Chillhowl first",
+     null,
+     "The first Barrow Deeps kill, Chillhowl, came 12 minutes after opening."
+    ],
+    [
+     "Stuck at 5 of 8",
+     null,
+     "Eight hours in, no guild had passed 5 of 8 bosses, with 29 guilds sitting at 5/8."
+    ],
+    [
+     "The door",
+     null,
+     "The last three bosses sit behind a door that needs the Brooch of the Wardens and Watchers reputation. Blizzard said opening it would probably take more than a week."
+    ]
+   ]
+  ],
+  [
+   "Raid Opening Night",
+   "The next day",
+   [
+    [
+     "Raid adjustments",
+     null,
+     "On Dec 10 Blizzard cut melee damage from all Barrow Deeps and Hyjal Summit enemies by 25% and reduced several bosses' health."
+    ],
+    [
+     "Blizzard's reason",
+     null,
+     "Groups doing well in Upper Blackrock Spire, Stratholme, Scholomance and Shaper's Terrace should make real progress on their first visit."
+    ]
+   ]
+  ]
+ ]
+}

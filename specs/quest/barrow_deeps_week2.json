@@ -1,0 +1,33 @@
+{
+ "name": "barrow_deeps_week2",
+ "style": "dusk",
+ "dense": true,
+ "objective": "How far has your group made it? Sources: Blizzard's Dec 10-11 hotfix notes, Warcraft Tavern, dving.net.",
+ "pages": [
+  ["Barrow Deeps", "The basics", [
+   ["10 players, 8 bosses", null, "Blizzard's 10-player raid inside Mount Hyjal, opened December 9 for level 60 characters, with a weekly lockout."],
+   ["Three ways in", null, "The hills of east-central Mount Hyjal, the Ruins of Kel'Theril in Winterspring, or a portal behind Varrox Bleakhoof, the last boss of Blackmaw Hold."],
+   ["Clearer Winterspring door", null, "Since Dec 11, the two enemies that spawned just outside the Winterspring portal are gone."]
+  ]],
+  ["Barrow Deeps", "The first five bosses", [
+   ["Who they are", null, "Chillhowl, Elder Tangleclaw, Khalith the Dreadspinner, Well of Sorrow and Amethrax, per Warcraft Tavern."],
+   ["Brooch pieces", null, "Each of these five drops a piece of the Brooch of the Wardens, which you need for the door to the last three bosses."],
+   ["Easier since Dec 10", null, "Every enemy deals 25% less melee damage. Chillhowl, Elder Tangleclaw and Well of Sorrow have 20% less health, Khalith 10% less."]
+  ]],
+  ["Barrow Deeps", "The locked door", [
+   ["Behind it", null, "Del'lynar Songwood, Ravus and Darlissa, and the final boss, Sonya Darkhallow."],
+   ["Two keys", null, "You need the reforged Brooch of the Wardens and enough reputation with The Watchers. Blizzard hasn't published the exact rank."],
+   ["Not a week-one door", null, "Blizzard's Michael Nuthals said opening it would probably take more than a week, and the bosses behind it are a step up in difficulty."]
+  ]],
+  ["Barrow Deeps", "The Watchers", [
+   ["Earning reputation", null, "Per dving.net, you gain it from Barrow Deeps trash and bosses and by turning in Unsullied Owl Statuettes."],
+   ["Signet rings", null, "Their quartermaster, Nelanna Keeneye in Winterspring, sells unique-equipped signet rings from Friendly up to Exalted."],
+   ["Legacy point", null, "The Conqueror of the Deeps Legacy challenge awards 1 Legacy Point for defeating all 8 bosses."]
+  ]],
+  ["Barrow Deeps", "More Dec 10 changes", [
+   ["Deepscar Brute", null, "Cleave deals 40% less damage and hits 3 targets instead of 5. War Stomp and Execute deal 30% less."],
+   ["Chillhowl fix", null, "One cast of Stalagmite Upheaval can no longer hit the same player twice, and his Blizzard deals 10% less damage."],
+   ["Well of Sorrow", null, "Power Overwhelming deals 20% less damage per stack, and the Corrupted Tears have 20% less health."]
+  ]]
+ ]
+}

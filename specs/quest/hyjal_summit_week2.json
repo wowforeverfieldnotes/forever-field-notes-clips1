@@ -1,0 +1,134 @@
+{
+ "name": "hyjal_summit_week2",
+ "style": "parchment",
+ "dense": true,
+ "objective": "Which wing does your raid clear first? Sources: Blizzard's Dec 10-11 hotfix notes, Warcraft Tavern.",
+ "pages": [
+  [
+   "Hyjal Summit",
+   "The basics",
+   [
+    [
+     "20 players, 13 bosses",
+     null,
+     "Blizzard's 20-player raid at the top of Mount Hyjal, with a weekly lockout. Per Warcraft Tavern, it needs no attunement or reputation."
+    ],
+    [
+     "Getting in",
+     null,
+     "The entrance is near the Summit of Eternity in Mount Hyjal, and you start in the Rootspire on the west side."
+    ],
+    [
+     "Bandalar first",
+     null,
+     "The first boss, Bandalar, guards three paths leading north, east and south."
+    ]
+   ]
+  ],
+  [
+   "Hyjal Summit",
+   "Three wings",
+   [
+    [
+     "Undergrove (north)",
+     null,
+     "Old Gloomlurker, Gharalis the Abyssal and Kathris the Haunted."
+    ],
+    [
+     "Verdant Labyrinth (east)",
+     null,
+     "Ancient of Decay, the Time-Lost Battalion and Sylvestris Dusksong."
+    ],
+    [
+     "Southern Peaks (south)",
+     null,
+     "Anara Chillwind, Elder Minderel and Tracker Stillwind."
+    ],
+    [
+     "Wing tuning",
+     null,
+     "Since Dec 10, Old Gloomlurker's Mist-Forgotten Horrors have 25% less health, and Gharalis's Boiling Scream hits 10% softer up front and 20% softer over time."
+    ]
+   ]
+  ],
+  [
+   "Hyjal Summit",
+   "The Rootspire",
+   [
+    [
+     "Any order",
+     null,
+     "Per Warcraft Tavern, the three wings can be cleared in any order, and clearing them opens the way down beneath Bandalar."
+    ],
+    [
+     "The last three",
+     null,
+     "The Council of Thorns, Nythus the Dreadbound and finally The Wild King."
+    ],
+    [
+     "Legacy point",
+     null,
+     "The Conqueror of the Wilds Legacy challenge awards 1 Legacy Point for defeating all 13 bosses."
+    ]
+   ]
+  ],
+  [
+   "Hyjal Summit",
+   "Easier since Dec 10",
+   [
+    [
+     "All enemies",
+     null,
+     "Every enemy in Hyjal Summit deals 25% less melee damage."
+    ],
+    [
+     "Boss health",
+     null,
+     "Bandalar, his Treants, the Ancient of Decay and Anara Chillwind have 20% less health. Elder Minderel and Ala'ro have 10% less."
+    ],
+    [
+     "Snow Giants",
+     null,
+     "Frostbolt Volley hits 10 targets instead of 15 and is cast less often, but each bolt hits 20% harder. Frost Nova deals 50% less damage."
+    ]
+   ]
+  ],
+  [
+   "Hyjal Summit",
+   "Anara Chillwind",
+   [
+    [
+     "Big nerf on Dec 11",
+     null,
+     "Singularity, Starfall and Lunar Venting each deal 35% less damage, and Singularity and Starfall can now be resisted."
+    ],
+    [
+     "Clearer Starfall",
+     null,
+     "Since Dec 10, a visual marks where Starfall will land, and the impact comes 0.5 seconds later."
+    ],
+    [
+     "Lunar Mark",
+     null,
+     "Now hits 5 targets instead of 6, deals 4% less damage and has a 7-second longer cooldown."
+    ]
+   ]
+  ],
+  [
+   "Hyjal Summit",
+   "More Dec 10 fixes",
+   [
+    [
+     "The Wild King",
+     null,
+     "Dreamfall deals 10% less damage, and a bug that sometimes stopped him casting Dreamfall or Convoke the Spirits is fixed."
+    ],
+    [
+     "Bandalar and the Battalion",
+     null,
+     "Bandalar's Thorns aura deals 15% less damage, and the Time-Lost Battalion's Chaotic Attack and Phasic Rend deal 10% less."
+    ]
+   ]
+  ]
+ ]
+}
