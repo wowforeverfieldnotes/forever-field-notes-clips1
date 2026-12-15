@@ -1,0 +1,149 @@
+{
+ "name": "hotfix_2026_12_15_part1",
+ "style": "ember",
+ "dense": true,
+ "objective": "Full notes: official Blizzard hotfix post, linked in the description.",
+ "pages": [
+  [
+   "Hotfixes: Dec 15 (1/3)",
+   "Why these changes",
+   [
+    [
+     "Previewed Dec 11",
+     null,
+     "Blizzard previewed these class changes on December 11. They are now live with the December 15 hotfixes."
+    ],
+    [
+     "Healer help",
+     null,
+     "The goal is to improve healing for three classes that have fallen behind in group content: Paladin, Priest and Shaman."
+    ],
+    [
+     "Warrior PvP pass",
+     null,
+     "A separate pass targets Warriors in PvP, where Blizzard says several of their abilities were underperforming."
+    ]
+   ]
+  ],
+  [
+   "Hotfixes: Dec 15 (1/3)",
+   "Holy Paladin",
+   [
+    [
+     "Holy Shock",
+     null,
+     "Holy Shock's base healing, before spell power scaling, is increased by 100%, so it is doubled."
+    ],
+    [
+     "Oath of Light",
+     null,
+     "Oath of Light's bonus to Holy Shock is increased by 74%. At max level that bonus is now 600, up from 345."
+    ],
+    [
+     "Flash of Light bonus",
+     null,
+     "Oath of Light's bonus to Flash of Light is increased by 100%. At max level it is now 350, up from 175."
+    ],
+    [
+     "No mana cost",
+     null,
+     "Oath of Light no longer costs any Mana to cast."
+    ]
+   ]
+  ],
+  [
+   "Hotfixes: Dec 15 (1/3)",
+   "More Paladin",
+   [
+    [
+     "Infusion of Light",
+     null,
+     "Infusion of Light no longer has charges. Instead, it cuts Holy Light's cast time by 1 second for its full 15-second duration."
+    ],
+    [
+     "Illumination",
+     null,
+     "Illumination now refunds 70% of the spell's base mana cost, up from 50%."
+    ],
+    [
+     "Light's Vigil",
+     null,
+     "Light's Vigil costs 20% less Mana. This applies to all ranks."
+    ]
+   ]
+  ],
+  [
+   "Hotfixes: Dec 15 (1/3)",
+   "Priest",
+   [
+    [
+     "Soul Warding",
+     null,
+     "Soul Warding's Mana cost reduction on Power Word: Shield is increased to 60%, up from 15%."
+    ],
+    [
+     "Penance",
+     null,
+     "Penance's base healing points are increased by 100%, so they are doubled."
+    ],
+    [
+     "Power Infusion",
+     null,
+     "Power Infusion now always applies to the Priest as well as to the target."
+    ],
+    [
+     "Power Word: Shield",
+     null,
+     "Power Word: Shield now benefits from Power Infusion."
+    ]
+   ]
+  ],
+  [
+   "Hotfixes: Dec 15 (1/3)",
+   "Shaman: Riptide",
+   [
+    [
+     "Faster Riptide",
+     null,
+     "Riptide's cooldown is reduced to 8 seconds, down from 12."
+    ],
+    [
+     "Stronger ticks",
+     null,
+     "Riptide's spell power benefit per tick is increased to 20%, up from 10%."
+    ],
+    [
+     "Instant tick",
+     null,
+     "Riptide now ticks once immediately when it is applied."
+    ],
+    [
+     "Chain Heal bonus",
+     null,
+     "Riptide's bonus to Chain Heal is increased to 50%, up from 25%."
+    ]
+   ]
+  ],
+  [
+   "Hotfixes: Dec 15 (1/3)",
+   "More Shaman",
+   [
+    [
+     "Purification",
+     null,
+     "Purification now also reduces the cast time of Healing Wave and Chain Heal by 0.1, 0.2, 0.3, 0.4 or 0.5 seconds, by rank."
+    ],
+    [
+     "Tidal Focus",
+     null,
+     "Tidal Focus now reduces the Mana cost of healing spells by 2, 4, 6, 8 or 10%, up from 1, 2, 3, 4 or 5%."
+    ],
+    [
+     "Mana Tide Totem",
+     null,
+     "Mana Tide Totem, all ranks, now grants 25% increased Mana."
+    ]
+   ]
+  ]
+ ]
+}

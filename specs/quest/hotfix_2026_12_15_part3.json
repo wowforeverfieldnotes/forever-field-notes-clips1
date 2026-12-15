@@ -1,0 +1,112 @@
+{
+ "name": "hotfix_2026_12_15_part3",
+ "style": "parchment",
+ "dense": true,
+ "objective": "Full notes: official Blizzard hotfix post, linked in the description.",
+ "pages": [
+  [
+   "Hotfixes: Dec 15 (3/3)",
+   "More Barrow Deeps",
+   [
+    [
+     "Khalith",
+     null,
+     "Khalith the Dreadspinner: Ruinous Blight's initial damage is 10% lower and its periodic damage 15% lower. Coiled Gallows no longer misbehaves if you break out of Paralyzing Venom and move far away before it's cast."
+    ],
+    [
+     "Elder Tangleclaw",
+     null,
+     "Flame Nova deals 9% less damage, and a bug that could reset the encounter unintentionally is fixed."
+    ],
+    [
+     "Well of Sorrow",
+     null,
+     "Power Overwhelming's periodic damage is reduced by 10%."
+    ],
+    [
+     "Del'lynar Songwood",
+     null,
+     "Fixed a bug that stopped his encounter from ending as intended."
+    ]
+   ]
+  ],
+  [
+   "Hotfixes: Dec 15 (3/3)",
+   "Hyjal Summit",
+   [
+    [
+     "Trash health",
+     null,
+     "Non-encounter enemies in Hyjal Summit have 15% less health."
+    ],
+    [
+     "Jereman",
+     null,
+     "Fixed a bug that sometimes made Jereman despawn after an end-wing boss was defeated."
+    ],
+    [
+     "Bandalar",
+     null,
+     "Thorns Aura deals 15% less damage."
+    ],
+    [
+     "Kathris the Haunted",
+     null,
+     "Fragmented Soul has 20% less health."
+    ]
+   ]
+  ],
+  [
+   "Hotfixes: Dec 15 (3/3)",
+   "More Hyjal Summit",
+   [
+    [
+     "Ancient of Decay",
+     null,
+     "Mycosis deals 33% less periodic damage."
+    ],
+    [
+     "Gharalis",
+     null,
+     "Boiling Scream deals 20% less periodic damage."
+    ],
+    [
+     "Anara Chillwind",
+     null,
+     "Lunar Mark now hits 4 targets, down from 5, and deals 10% less damage. Lunar Bombardment deals 15% less damage."
+    ],
+    [
+     "The Wild King",
+     null,
+     "Wild Spirits have 25% less health, and Dreamfall deals 15% less periodic damage."
+    ]
+   ]
+  ],
+  [
+   "Hotfixes: Dec 15 (3/3)",
+   "World, items, quests",
+   [
+    [
+     "Beren's Peril",
+     null,
+     "In Silverpine Forest, enemies in Beren's Peril now respawn more slowly. Blizzard did not give exact timers."
+    ],
+    [
+     "Set bonus fix",
+     null,
+     "Fixed a bug that prevented the 4-piece set bonuses of Rock Sentinel Slicer, Matron's Call and Spirit of Eskhandar from activating."
+    ],
+    [
+     "The Wild King Must Die",
+     null,
+     "The Hyjal Summit raid quest \"The Wild King Must Die\" now gives a reward when you complete it."
+    ],
+    [
+     "Already done it?",
+     null,
+     "Players who already finished the quest can collect the reward from Rix Xizzix, the Lost and Found vendor in Booty Bay."
+    ]
+   ]
+  ]
+ ]
+}

@@ -1,0 +1,86 @@
+{
+ "name": "hotfix_2026_12_15_part2",
+ "style": "arcane",
+ "dense": true,
+ "objective": "Full notes: official Blizzard hotfix post, linked in the description.",
+ "pages": [
+  [
+   "Hotfixes: Dec 15 (2/3)",
+   "Arms Warrior",
+   [
+    [
+     "Spearing Strike Rage",
+     null,
+     "Spearing Strike now generates 15 Rage. It used to cost 15 Rage."
+    ],
+    [
+     "Shorter cooldown",
+     null,
+     "Spearing Strike's cooldown is reduced to 15 seconds, down from 20."
+    ],
+    [
+     "Hits through absorbs",
+     null,
+     "Spearing Strike's bonus damage now also applies to targets with an active Physical damage absorb, such as Ice Barrier, Mana Shield, Power Word: Shield or Templar's Bulwark."
+    ],
+    [
+     "Mortal Strike",
+     null,
+     "Mortal Strike now deals 150% weapon damage, up from 100%."
+    ]
+   ]
+  ],
+  [
+   "Hotfixes: Dec 15 (2/3)",
+   "Fury and Protection",
+   [
+    [
+     "Enrage when hit",
+     null,
+     "Being hit by any damaging attack gives a 30% chance to Enrage for 2, 4, 6, 8 or 10% more Physical damage, lasting 12 seconds."
+    ],
+    [
+     "Enrage on crits",
+     null,
+     "Being critically struck gives a 100% chance to Enrage for 5, 10, 15, 20 or 25% more Physical damage, also for 12 seconds."
+    ],
+    [
+     "No downgrade",
+     null,
+     "The stronger crit Enrage is only overwritten by the weaker one when it has under 3 seconds left, so a 25% buff isn't swapped for a 10% one."
+    ],
+    [
+     "Iron Will",
+     null,
+     "Now a 3-point talent: 5, 10 or 15% shorter Fear and Stun effects. It was 5 points for 3, 6, 9, 12 or 15%."
+    ]
+   ]
+  ],
+  [
+   "Hotfixes: Dec 15 (2/3)",
+   "Shaper's and Barrow",
+   [
+    [
+     "Shaper's Terrace",
+     null,
+     "Snowtalon, Cinder, Bolt and Vitrix now drop Tarnished Undermine Reals when they are defeated."
+    ],
+    [
+     "Trash health",
+     null,
+     "Non-encounter enemies in The Barrow Deeps have 15% less health."
+    ],
+    [
+     "Deathvenom Crawler",
+     null,
+     "Poison Charge now has a minimum range of 8 yards."
+    ],
+    [
+     "Chillhowl",
+     null,
+     "Stalagmite Upheaval deals 10% less damage to its single target, and 10% less damage to targets hit by its area effect."
+    ]
+   ]
+  ]
+ ]
+}
