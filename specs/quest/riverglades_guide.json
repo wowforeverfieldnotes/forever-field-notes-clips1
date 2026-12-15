@@ -1,0 +1,113 @@
+{
+ "name": "riverglades_guide",
+ "style": "ember",
+ "dense": true,
+ "objective": "Farholde Keep or Rog'mar? Sources: Blizzard, Warcraft Wiki, Warcraft Tavern.",
+ "pages": [
+  [
+   "Riverglades",
+   "Where and when",
+   [
+    [
+     "Levels 35 to 45",
+     null,
+     "A new WoW: Forever zone. Blizzard says it has more than 150 new quests for both factions."
+    ],
+    [
+     "Southeast Khaz Modan",
+     null,
+     "East of the Badlands and Burning Steppes, with Redridge Mountains to the southwest. It's a contested zone."
+    ],
+    [
+     "Who lives there",
+     null,
+     "Humans, orcs, ogres and goblins, plus gnolls, murlocs, crocolisks and harvest golems."
+    ]
+   ]
+  ],
+  [
+   "Riverglades",
+   "Three home bases",
+   [
+    [
+     "Farholde Keep",
+     null,
+     "The Alliance base, led by Demar Brant, with the Alliance flight path."
+    ],
+    [
+     "Rog'mar",
+     null,
+     "The Horde base, led by Krom'rosh, with the Horde flight path. The Bolder'ok ogres are allied with the Horde."
+    ],
+    [
+     "Powderfuse Port",
+     null,
+     "A neutral goblin town of the Steamwheedle Cartel, run by Melbin Powderfuse."
+    ]
+   ]
+  ],
+  [
+   "Riverglades",
+   "Getting there",
+   [
+    [
+     "Alliance, on foot",
+     null,
+     "From Lakeshire in Redridge, follow the road north toward the Burning Steppes gates and take the right path at the signpost into the Bristle Hills."
+    ],
+    [
+     "Horde, by boat",
+     null,
+     "Take the boat from Steamwheedle Port in Tanaris to Powderfuse Port, then follow the road to Rog'mar."
+    ],
+    [
+     "Other ways in",
+     null,
+     "On foot from the Badlands north of Twilight's Shroud, or from the Swamp of Sorrows through Redridge Pass."
+    ]
+   ]
+  ],
+  [
+   "Riverglades",
+   "The story",
+   [
+    [
+     "First War",
+     null,
+     "The Old Horde attacked Sunnyglade. Knights rescued the survivors and founded Meadowsbrook and Farholde."
+    ],
+    [
+     "Second War",
+     null,
+     "Twilight's Hammer ogres and Stormreaver orcs arrived, and the Brotherhood of the Horse fought them for years."
+    ],
+    [
+     "Siege of Farholde",
+     null,
+     "The Horde besieged Farholde by land and sea but was routed when its leaders were killed. The survivors fled to Krol'dok Stronghold."
+    ]
+   ]
+  ],
+  [
+   "Riverglades",
+   "Today",
+   [
+    [
+     "Sunnyglade",
+     null,
+     "Now in ruins and held by the Twilight's Hammer, who are searching the caves beneath it. Its mage tower still stands."
+    ],
+    [
+     "Krol'dok Stronghold",
+     null,
+     "The zone's 5-player dungeon, for levels 40 to 45, built into the ogre fortress."
+    ],
+    [
+     "Since Dec 10",
+     null,
+     "The Murloc Tideskimmers' healing potion heals for less and now has a 1.5-second cast, so you can interrupt it."
+    ]
+   ]
+  ]
+ ]
+}

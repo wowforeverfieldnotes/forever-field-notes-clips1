@@ -1,0 +1,92 @@
+{
+ "name": "shendralas_spotlight",
+ "style": "arcane",
+ "dense": true,
+ "objective": "Have you found Shen'dralas yet? Sources: Blizzard's BlizzCon 2026 zone reveal, Warcraft Wiki.",
+ "pages": [
+  [
+   "Shen'dralas",
+   "A hidden zone",
+   [
+    [
+     "Forever only",
+     null,
+     "A new contested zone for levels 35 to 45 that doesn't exist in retail or Classic."
+    ],
+    [
+     "Where it is",
+     null,
+     "Southeast of Desolace in central Kalimdor, between Feralas and Mulgore."
+    ],
+    [
+     "How to get in",
+     null,
+     "On foot from Desolace, through the Valley of Bones."
+    ]
+   ]
+  ],
+  [
+   "Shen'dralas",
+   "Who you'll meet",
+   [
+    [
+     "Three peoples",
+     null,
+     "Highborne, centaur and quilboar: the Shen'dralar, the Magram clan and the Bristleback tribe."
+    ],
+    [
+     "Places to find",
+     null,
+     "Bristleback Retreat, Evenshade Overlook and the Outcast Hideaway."
+    ],
+    [
+     "Desolace too",
+     null,
+     "Blizzard said Desolace's centaur faction quests also got more content and rewards."
+    ]
+   ]
+  ],
+  [
+   "Shen'dralas",
+   "The story",
+   [
+    [
+     "A lost garden",
+     null,
+     "Per Warcraft Wiki, the southern valley was once a garden of Eldre'Thalas, the city we now call Dire Maul."
+    ],
+    [
+     "Mordent Evenshade",
+     null,
+     "About 7,000 years ago, Mordent found dying serpentine creatures in the Valley of Bones whose magic could have fed the Shen'dralar's addiction."
+    ],
+    [
+     "Prince Tortheldrin",
+     null,
+     "Tortheldrin chose a pact with demons instead."
+    ]
+   ]
+  ],
+  [
+   "Shen'dralas",
+   "What came after",
+   [
+    [
+     "Immol'thar",
+     null,
+     "Tortheldrin's summoning of the demon Immol'thar threw Eldre'Thalas into chaos."
+    ],
+    [
+     "The pylons",
+     null,
+     "Mordent retreated to Shen'dralas and used crystal pylons to anchor the spirits of his dead people to Azeroth."
+    ],
+    [
+     "Today",
+     null,
+     "Some Gelkis centaur now practice necromancy among the Magram."
+    ]
+   ]
+  ]
+ ]
+}

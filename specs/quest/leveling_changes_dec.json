@@ -1,0 +1,113 @@
+{
+ "name": "leveling_changes_dec",
+ "style": "frost",
+ "dense": true,
+ "objective": "Which change helps your alt most? Source: Blizzard's WoW: Forever hotfix notes, Dec 8-11.",
+ "pages": [
+  [
+   "Leveling Changes",
+   "World buffs moved",
+   [
+    [
+     "Since Dec 9",
+     null,
+     "Warchief's Blessing, Might of Stormwind and Rallying Cry of the Dragonslayer now apply in all six capital cities."
+    ],
+    [
+     "Gone from starter zones",
+     null,
+     "Warchief's Blessing and Might of Stormwind no longer apply in Durotar, the Barrens, Elwynn Forest, Westfall or Redridge."
+    ],
+    [
+     "Blizzard's reason",
+     null,
+     "Those buffs kept low-level characters permanently powered up and pushed everyone to level in those zones."
+    ]
+   ]
+  ],
+  [
+   "Leveling Changes",
+   "Lower ranks stronger",
+   [
+    [
+     "Since Dec 11",
+     null,
+     "Lower ranks of several absorbs and Drain Life got stronger to match players' bigger health pools. Top ranks are unchanged."
+    ],
+    [
+     "Mage",
+     null,
+     "Ice Barrier ranks 1-2 +20%, Mana Shield ranks 1-4 +20%, Fire and Frost Ward ranks 1-3 +30%."
+    ],
+    [
+     "Priest and Warlock",
+     null,
+     "Power Word: Shield ranks 1-6 +30%, and Drain Life ranks 1-4 +20%, with smaller boosts to the next ranks."
+    ]
+   ]
+  ],
+  [
+   "Leveling Changes",
+   "Heals up 25%",
+   [
+    [
+     "Since Dec 8",
+     null,
+     "Healthstones, Mend Pet, Health Funnel and the Ankh of Life all heal 25% more, to keep up with the earlier stamina increase."
+    ],
+    [
+     "Food",
+     null,
+     "Whipper Root Tuber, Enriched Manna Biscuit and Alterac Manna Biscuit heal 25% more."
+    ],
+    [
+     "Undead",
+     null,
+     "Touch of the Grave now deals 4% of your max health instead of 5%, and its healing is up 25%."
+    ]
+   ]
+  ],
+  [
+   "Leveling Changes",
+   "Professions",
+   [
+    [
+     "Craftsman's Writs",
+     null,
+     "Since Dec 8 they are one-time quests instead of dailies, and give much more: Artisan Writs now give 300 reputation and up to 6 gold."
+    ],
+    [
+     "Level requirements",
+     null,
+     "Expert Writs now need level 20 and Artisan Writs level 35."
+    ],
+    [
+     "Two new quests",
+     null,
+     "You're Hired! and Special Deliveries from Dokimi and Marcy Baker give 3000 and 4000 reputation plus Merchant's Favor."
+    ]
+   ]
+  ],
+  [
+   "Leveling Changes",
+   "Dungeons and quests",
+   [
+    [
+     "Ruins of Lordaeron",
+     null,
+     "Ghoul Plague's effect was reduced on Dec 10. Blizzard gave no exact number."
+    ],
+    [
+     "Alcaz Prison",
+     null,
+     "Since Dec 9, you turn in The Man in the Iron Chains to Mason Connery at the dungeon's entrance."
+    ],
+    [
+     "Searing Gorge",
+     null,
+     "Release Them has a much shorter wait before you can loot the Twilight Artifact."
+    ]
+   ]
+  ]
+ ]
+}
