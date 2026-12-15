@@ -1,0 +1,30 @@
+{
+ "name": "hotfix_2026_12_14",
+ "style": "frost",
+ "dense": true,
+ "objective": "Full notes: official Blizzard hotfix post, linked in the description.",
+ "pages": [
+  ["Hotfixes: Dec 14", "Frost Mage", [
+    ["Winter's Chill", null, "Winter's Chill's chance to apply from Frostbolt is now based on the cast time of the Frostbolt you cast, instead of being the same for every rank."],
+    ["1-second Frostbolt", null, "If you are talented into Improved Frostbolt, a 1-second cast Frostbolt has a 40% chance to apply Winter's Chill."],
+    ["1.5-second Frostbolt", null, "Without Improved Frostbolt, a 1.5-second cast Frostbolt has a 50% chance to apply Winter's Chill."],
+    ["Blizzard's goal", null, "The average time to reach 5 stacks of Winter's Chill should now be the same as casting 5 maximum rank Frostbolts, whichever rank you use."]
+  ]],
+  ["Hotfixes: Dec 14", "Raid fixes", [
+    ["Well of Sorrow", null, "In The Barrow Deeps, fixed a bug that prevented players from casting spells while they had both Power Overwhelming and Clearcasting active."],
+    ["Underdusk Frenzies", null, "In Hyjal Summit, the melee power of the Underdusk Frenzies has been significantly reduced. Blizzard did not list exact numbers."],
+    ["Power Overwhelming", null, "Spells: Power Overwhelming can no longer be carried outside of raid instances."]
+  ]],
+  ["Hotfixes: Dec 14", "Raid gear upgrades", [
+    ["Three raids", null, "Most gear rewards from raid encounters in The Barrow Deeps, Hyjal Summit and Onyxia's Lair received modest improvements, so they better reward players' efforts."],
+    ["No item list", null, "The hotfix notes do not list individual items or new stat values, only that most raid encounter rewards were improved."],
+    ["Why so careful", null, "Blizzard says it has a long-term commitment to limiting player power increases in WoW: Forever, and made these changes with care to honor that."],
+    ["Rewarding raiders", null, "At the same time, Blizzard wants to recognize the coordination and effort it takes to form a raid group and take on new raid encounters."]
+  ]],
+  ["Hotfixes: Dec 14", "NPCs and quests", [
+    ["Miranda Breechlock", null, "Argent Dawn Quartermaster Miranda Breechlock no longer gives garbled dialog to Horde players who ask her for a replacement commission."],
+    ["Summit of Eternity", null, "On Mount Hyjal, additional guards have been posted at the Summit of Eternity flight point to reduce brawling."],
+    ["The True Masters", null, "In Stormwind, Lady Katrana Prestor and Highlord Bolvar Fordragon now stay available longer for players speaking to them about The True Masters while The Great Masquerade is active."]
+  ]]
+ ]
+}
