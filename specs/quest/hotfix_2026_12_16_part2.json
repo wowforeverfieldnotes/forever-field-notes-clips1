@@ -1,0 +1,149 @@
+{
+ "name": "hotfix_2026_12_16_part2",
+ "style": "ember",
+ "dense": true,
+ "objective": "Full notes: official Blizzard hotfix post, linked in the description.",
+ "pages": [
+  [
+   "Hotfixes: Dec 16 (2/5)",
+   "Well of Sorrow",
+   [
+    [
+     "Longer enrage timer",
+     null,
+     "The Well of Sorrow enrage timer is 60 seconds longer, giving groups a full extra minute."
+    ],
+    [
+     "Corrupted Tears",
+     null,
+     "Corrupted Tears have 10% less health."
+    ],
+    [
+     "Merciless Flood",
+     null,
+     "Merciless Flood deals 25% less damage."
+    ],
+    [
+     "Power Overwhelming",
+     null,
+     "Power Overwhelming deals 25% less damage."
+    ]
+   ]
+  ],
+  [
+   "Hotfixes: Dec 16 (2/5)",
+   "Ravus and Darlissa",
+   [
+    [
+     "Health and melee",
+     null,
+     "Both Ravus and Darlissa have 40% less health and deal 40% less melee damage."
+    ],
+    [
+     "Ravish",
+     null,
+     "Ravish deals 35% less damage."
+    ],
+    [
+     "Passion Nova, Out With a Bang",
+     null,
+     "Passion Nova deals 20% less damage, and Out With a Bang deals 30% less."
+    ],
+    [
+     "Charmed players",
+     null,
+     "The health buff given to charmed players is reduced by 25%."
+    ]
+   ]
+  ],
+  [
+   "Hotfixes: Dec 16 (2/5)",
+   "Del'lynar Songwood",
+   [
+    [
+     "Runic Tempest",
+     null,
+     "Deals 33% less damage and now waits an extra 1.5 seconds before it starts pulsing damage."
+    ],
+    [
+     "Arcane Orb",
+     null,
+     "Arcane Orb's impact damage is reduced by 33%."
+    ],
+    [
+     "Inexorable Advance",
+     null,
+     "Del'lynar waits longer before starting Inexorable Advance after choosing a wall to teleport to. No exact time given."
+    ],
+    [
+     "Health and melee",
+     null,
+     "Del'lynar has 20% less health, and his melee modifier is reduced by 20%."
+    ]
+   ]
+  ],
+  [
+   "Hotfixes: Dec 16 (2/5)",
+   "Sonya Darkhallow",
+   [
+    [
+     "Health and melee",
+     null,
+     "Sonya has 20% less health and deals 15% less melee damage."
+    ],
+    [
+     "Avatar of Vengeance",
+     null,
+     "The Avatar has 20% less health and deals 25% less melee damage."
+    ],
+    [
+     "Deepening Shadows",
+     null,
+     "Deepening Shadows deals 50% less damage."
+    ]
+   ]
+  ],
+  [
+   "Hotfixes: Dec 16 (2/5)",
+   "Sonya: Fan of Knives",
+   [
+    [
+     "Slower recast",
+     null,
+     "Fan of Knives is recast 5 seconds later than before."
+    ],
+    [
+     "Less damage",
+     null,
+     "Its initial damage is 20% lower and its periodic damage is 25% lower."
+    ],
+    [
+     "Smaller radius",
+     null,
+     "Fan of Knives covers a smaller area. Blizzard gave no exact radius."
+    ]
+   ]
+  ],
+  [
+   "Hotfixes: Dec 16 (2/5)",
+   "Hyjal: Bandalar",
+   [
+    [
+     "Hyjal Summit trash",
+     null,
+     "All non-encounter enemies in Hyjal Summit have 15% less health and deal 10% less melee damage."
+    ],
+    [
+     "Bandalar",
+     null,
+     "Bandalar deals 30% less melee damage, and Thorns Aura deals 40% less damage."
+    ],
+    [
+     "Spells and Treants",
+     null,
+     "Heaven's Wrath and Wild Slash each deal 25% less damage. Summoned Treants deal 20% less melee damage."
+    ]
+   ]
+  ]
+ ]
+}

@@ -1,0 +1,144 @@
+{
+ "name": "hotfix_2026_12_16_part1",
+ "style": "frost",
+ "dense": true,
+ "objective": "Full notes: official Blizzard hotfix post, linked in the description.",
+ "pages": [
+  [
+   "Hotfixes: Dec 16 (1/5)",
+   "Fury Warrior",
+   [
+    [
+     "Enrage fix",
+     null,
+     "Fixed the Fury Warrior Enrage talent not granting the correct damage increase when the Warrior is hit by a critical strike."
+    ],
+    [
+     "Barrow Deeps trash",
+     null,
+     "All non-encounter enemies in The Barrow Deeps have 15% less health and deal 10% less melee damage."
+    ],
+    [
+     "Crystal Revenants",
+     null,
+     "Crystal Revenants are now immune to crowd control, and the impact visuals of their spells are scaled much smaller."
+    ]
+   ]
+  ],
+  [
+   "Hotfixes: Dec 16 (1/5)",
+   "Barrow Deeps trash",
+   [
+    [
+     "Blackmaw Totemics",
+     null,
+     "Their Fire Nova deals 45% less damage."
+    ],
+    [
+     "Legashi Satyrs",
+     null,
+     "Legashi Satyrs now deal less damage while they are subjugated. Blizzard gave no exact number."
+    ],
+    [
+     "Hungering Felhounds",
+     null,
+     "Hungering Felhounds can no longer be Subjugated or Feared."
+    ]
+   ]
+  ],
+  [
+   "Hotfixes: Dec 16 (1/5)",
+   "Chillhowl",
+   [
+    [
+     "Health and melee",
+     null,
+     "Chillhowl has 14% less health and deals 10% less melee damage."
+    ],
+    [
+     "Stalagmite Upheaval",
+     null,
+     "10% less damage to its single target, and 10% less damage to players hit by its area effect."
+    ],
+    [
+     "Blizzard",
+     null,
+     "Chillhowl's Blizzard deals 20% less damage."
+    ]
+   ]
+  ],
+  [
+   "Hotfixes: Dec 16 (1/5)",
+   "Khalith",
+   [
+    [
+     "Khalith the Dreadspinner",
+     null,
+     "Health reduced by 10%, and Khalith now moves more slowly. No exact speed number was given."
+    ],
+    [
+     "Broodweaver Arrax",
+     null,
+     "Arrax has 10% less health and deals 30% less melee damage."
+    ],
+    [
+     "Ruinous Blight",
+     null,
+     "Its initial damage is 15% lower and its periodic damage is 25% lower."
+    ],
+    [
+     "Dreadful Pierce",
+     null,
+     "Dreadful Pierce deals 30% less damage."
+    ]
+   ]
+  ],
+  [
+   "Hotfixes: Dec 16 (1/5)",
+   "Amethrax",
+   [
+    [
+     "Health and melee",
+     null,
+     "Amethrax has 20% less health and deals 20% less melee damage."
+    ],
+    [
+     "Jagged Wounds",
+     null,
+     "Jagged Wounds now lasts 15 seconds, down from 20."
+    ],
+    [
+     "Unstable Amethyst",
+     null,
+     "Its periodic damage is reduced by 25%."
+    ],
+    [
+     "Crystal Breaker, Geode Pulse",
+     null,
+     "Crystal Breaker deals 20% less damage and Geode Pulse deals 25% less."
+    ]
+   ]
+  ],
+  [
+   "Hotfixes: Dec 16 (1/5)",
+   "Elder Tangleclaw",
+   [
+    [
+     "Elder Tangleclaw",
+     null,
+     "10% less health and 20% less melee damage. Chain Lightning deals 20% less damage."
+    ],
+    [
+     "Totems, Crushing Waters",
+     null,
+     "Totems have 20% less health. Crushing Waters has 20% less health and deals 25% less damage."
+    ],
+    [
+     "Raging Rumblers",
+     null,
+     "Raging Rumblers deal 20% less melee damage."
+    ]
+   ]
+  ]
+ ]
+}

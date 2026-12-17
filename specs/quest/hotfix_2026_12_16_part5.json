@@ -1,0 +1,133 @@
+{
+ "name": "hotfix_2026_12_16_part5",
+ "style": "arcane",
+ "dense": true,
+ "objective": "Full notes: official Blizzard hotfix post, linked in the description.",
+ "pages": [
+  [
+   "Hotfixes: Dec 16 (5/5)",
+   "Tracker Stillwind",
+   [
+    [
+     "Health and melee",
+     null,
+     "Tracker Stillwind has 30% less health and deals 15% less melee damage."
+    ],
+    [
+     "Fewer abilities",
+     null,
+     "Stillwind can no longer Thrash and no longer casts Biting Chill."
+    ],
+    [
+     "Serrated Barb",
+     null,
+     "Recast 15 seconds later, first cast 5 seconds later, 25% less initial and 30% less periodic damage, hits 5 targets (was 6)."
+    ],
+    [
+     "Multi-Shot",
+     null,
+     "Multi-Shot deals 30% less damage."
+    ]
+   ]
+  ],
+  [
+   "Hotfixes: Dec 16 (5/5)",
+   "Nythus",
+   [
+    [
+     "Health and melee",
+     null,
+     "Nythus has 20% less health and deals 25% less melee damage."
+    ],
+    [
+     "Spells",
+     null,
+     "Rootbound Agony and Emerald Lightning each deal 40% less damage."
+    ],
+    [
+     "Crushing Brambles",
+     null,
+     "30% less health, 10% less damage, and they can no longer be stunned."
+    ],
+    [
+     "Crushing Embrace",
+     null,
+     "The notes list Crushing Embrace's cast time as 25 seconds, was 20."
+    ]
+   ]
+  ],
+  [
+   "Hotfixes: Dec 16 (5/5)",
+   "The Wild King",
+   [
+    [
+     "Health and melee",
+     null,
+     "The Wild King has 60% less health and deals 30% less melee damage."
+    ],
+    [
+     "Dreamfall",
+     null,
+     "Dreamfall deals 60% less damage."
+    ],
+    [
+     "Dire Laceration",
+     null,
+     "Initial damage is 35% lower and periodic damage is 40% lower."
+    ],
+    [
+     "Adds",
+     null,
+     "Silken Tombs have 30% less health. Malignancy deals 20% less. Wild Spirits have 25% less health and their Detonate deals 50% less."
+    ]
+   ]
+  ],
+  [
+   "Hotfixes: Dec 16 (5/5)",
+   "Quest: In Dreams",
+   [
+    [
+     "Taelan and Tirion",
+     null,
+     "In Western Plaguelands, Taelan despawns right after completion so others get him sooner. Tirion leaves about 1 minute later."
+    ],
+    [
+     "Turn-in",
+     null,
+     "If Tirion isn't there, turn the quest in to him in Eastern Plaguelands."
+    ],
+    [
+     "Map marker",
+     null,
+     "Tirion's map marker now reliably shows where he ends the event."
+    ],
+    [
+     "Why",
+     null,
+     "An iconic questline with a history of issues. Story and difficulty are unchanged."
+    ]
+   ]
+  ],
+  [
+   "Hotfixes: Dec 16 (5/5)",
+   "Onyxia and Items",
+   [
+    [
+     "Onyxia",
+     null,
+     "Onyxia has 33% less health. Onyxian Lair Guards and Onyxian Whelps each have 30% less health."
+    ],
+    [
+     "Snowballs",
+     null,
+     "Snowballs no longer trigger other effects, except holiday cheer."
+    ],
+    [
+     "Hyjal Berries",
+     null,
+     "Hyjal Berries can now drop from Hyjal Bears and from local Deadwood Furbolgs."
+    ]
+   ]
+  ]
+ ]
+}

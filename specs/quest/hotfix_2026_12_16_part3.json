@@ -1,0 +1,175 @@
+{
+ "name": "hotfix_2026_12_16_part3",
+ "style": "fel",
+ "dense": true,
+ "objective": "Full notes: official Blizzard hotfix post, linked in the description.",
+ "pages": [
+  [
+   "Hotfixes: Dec 16 (3/5)",
+   "Time-Lost Battalion",
+   [
+    [
+     "Vaelorian, Basaltus, Astraea",
+     null,
+     "Each of the three has 40% less health and deals 20% less melee damage."
+    ],
+    [
+     "Prismatic Aegis",
+     null,
+     "Its absorb is 40% smaller and its damage is 15% lower."
+    ],
+    [
+     "Chaotic Attack",
+     null,
+     "Deals 25% less damage, and its splash damage radius is 20% smaller."
+    ],
+    [
+     "Fel Kindling",
+     null,
+     "Fel Kindling now hits 5 targets, down from 6."
+    ]
+   ]
+  ],
+  [
+   "Hotfixes: Dec 16 (3/5)",
+   "Time-Lost Battalion",
+   [
+    [
+     "Phasic Rend",
+     null,
+     "Phasic Rend deals 25% less damage."
+    ],
+    [
+     "Boulder Toss",
+     null,
+     "Boulder Toss deals 60% less damage."
+    ],
+    [
+     "Druid of the Claw",
+     null,
+     "Druid of the Claw deals 50% less melee damage and has 20% less health."
+    ]
+   ]
+  ],
+  [
+   "Hotfixes: Dec 16 (3/5)",
+   "Old Gloomlurker",
+   [
+    [
+     "Melee",
+     null,
+     "Old Gloomlurker deals 30% less melee damage."
+    ],
+    [
+     "Gruesome Wail, Mournful Blow",
+     null,
+     "Gruesome Wail deals 25% less damage and Mournful Blow deals 40% less."
+    ],
+    [
+     "Mist-Forgotten Horrors",
+     null,
+     "These adds have 30% less health."
+    ],
+    [
+     "Writhing Agony",
+     null,
+     "Writhing Agony now deals its periodic damage every 3 seconds instead of every 2."
+    ]
+   ]
+  ],
+  [
+   "Hotfixes: Dec 16 (3/5)",
+   "Kathris",
+   [
+    [
+     "Health and Haunt",
+     null,
+     "Kathris has 20% less health, and Haunt is recast 15 seconds later."
+    ],
+    [
+     "Tortured Mind",
+     null,
+     "Deals 30% less damage and now hits 5 targets, down from 7."
+    ],
+    [
+     "Shriek, Shrouding Bolt",
+     null,
+     "Both are recast 5 seconds later. Shrouding Bolt now lasts 15 seconds, down from 25."
+    ],
+    [
+     "Fragmented Soul",
+     null,
+     "Fragmented Soul has 80% less health."
+    ]
+   ]
+  ],
+  [
+   "Hotfixes: Dec 16 (3/5)",
+   "Elder Minderel",
+   [
+    [
+     "Stuck creatures",
+     null,
+     "Encounter creatures now teleport to the player when they get stuck."
+    ],
+    [
+     "Health",
+     null,
+     "Ala'ro has 20% less health. Elder Minderel has 20% less health and deals 12% less melee damage."
+    ],
+    [
+     "Moonfire",
+     null,
+     "Moonfire's periodic damage is 35% lower and its initial damage is 20% lower. Enfeeble deals 35% less."
+    ],
+    [
+     "Recasts",
+     null,
+     "Prismatic Afflictions is recast 15 seconds later, and Cyclones 20 seconds later."
+    ]
+   ]
+  ],
+  [
+   "Hotfixes: Dec 16 (3/5)",
+   "Elder Minderel",
+   [
+    [
+     "Wither and Bloom",
+     null,
+     "Each now hits 4 targets, down from 5."
+    ],
+    [
+     "Huntress Glaives",
+     null,
+     "Glaives deal less damage per jump and now jump to 2 targets, down from 4."
+    ],
+    [
+     "Sylandris and Aelandra",
+     null,
+     "Huntress Sylandris and Aelandra have 20% less health and deal 20% less melee damage."
+    ],
+    [
+     "Lucent Beam",
+     null,
+     "Periodic damage down 40%, initial damage up 15%, and recast 15 seconds later."
+    ]
+   ]
+  ],
+  [
+   "Hotfixes: Dec 16 (3/5)",
+   "Elder Minderel adds",
+   [
+    [
+     "Blackthorne Sentinel",
+     null,
+     "Blackthorne Sentinel deals 40% less damage."
+    ],
+    [
+     "Druid of the Claw",
+     null,
+     "In this encounter, Druid of the Claw has 40% less health."
+    ]
+   ]
+  ]
+ ]
+}

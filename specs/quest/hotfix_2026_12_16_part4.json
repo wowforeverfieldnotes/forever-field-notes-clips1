@@ -1,0 +1,175 @@
+{
+ "name": "hotfix_2026_12_16_part4",
+ "style": "dusk",
+ "dense": true,
+ "objective": "Full notes: official Blizzard hotfix post, linked in the description.",
+ "pages": [
+  [
+   "Hotfixes: Dec 16 (4/5)",
+   "Council of Thorns",
+   [
+    [
+     "Health",
+     null,
+     "The bosses have 15% less health, and Treants have 50% less health."
+    ],
+    [
+     "Force of Nature",
+     null,
+     "Force of Nature is recast 10 seconds later."
+    ],
+    [
+     "Hurricane",
+     null,
+     "Recast 15 seconds later, 40% less periodic damage, now ticks every 3 seconds, and its slow is 50% weaker."
+    ],
+    [
+     "Feral attacks",
+     null,
+     "Dire Cat Form now reduces damage done by 50%. Rake ticks every 3 seconds. Maul deals 25% less damage."
+    ]
+   ]
+  ],
+  [
+   "Hotfixes: Dec 16 (4/5)",
+   "Council of Thorns",
+   [
+    [
+     "Starsurge",
+     null,
+     "Starsurge deals 25% less damage."
+    ],
+    [
+     "No line of sight dodge",
+     null,
+     "Lady Starsong's Astral Influence, Starsurge and Arcane Wrath can no longer be avoided by breaking line of sight."
+    ],
+    [
+     "Mass Insect Swarm",
+     null,
+     "Deals 20% less damage and hits 5 targets, down from 10."
+    ],
+    [
+     "Empowering Roar",
+     null,
+     "Its strength is cut by 50%: it now raises damage done by 5%, down from 10%."
+    ]
+   ]
+  ],
+  [
+   "Hotfixes: Dec 16 (4/5)",
+   "Ancient of Decay",
+   [
+    [
+     "Health and melee",
+     null,
+     "The Ancient of Decay has 35% less health and deals 30% less melee damage."
+    ],
+    [
+     "Mycosis",
+     null,
+     "Mycosis deals 40% less damage."
+    ],
+    [
+     "Fewer mushrooms",
+     null,
+     "Exploding mushrooms are summoned half as often."
+    ],
+    [
+     "Spore Explosion",
+     null,
+     "Deals 60% less damage and has a 3 second cooldown on dealing damage, so damage from several mushrooms can't overlap."
+    ]
+   ]
+  ],
+  [
+   "Hotfixes: Dec 16 (4/5)",
+   "Sylvestris Dusksong",
+   [
+    [
+     "Health",
+     null,
+     "Sylvestris Dusksong and Stormwraith each have 30% less health."
+    ],
+    [
+     "Ricochet and Shoot",
+     null,
+     "Ricochet and Shoot each deal 40% less damage. Storm Leap deals 30% less."
+    ],
+    [
+     "Ruination",
+     null,
+     "Now lasts 15 seconds instead of 10, hits 5 targets instead of 8, and is recast every 30 to 35 seconds."
+    ]
+   ]
+  ],
+  [
+   "Hotfixes: Dec 16 (4/5)",
+   "Gharalis",
+   [
+    [
+     "Melee",
+     null,
+     "Gharalis deals 30% less melee damage."
+    ],
+    [
+     "Boiling Scream",
+     null,
+     "Its initial and periodic damage are both 30% lower."
+    ],
+    [
+     "Reeking Miasma",
+     null,
+     "Now deals damage every 2 seconds instead of every 1.5."
+    ],
+    [
+     "Vicious Bite, Kathris",
+     null,
+     "Vicious Bite: 40% less initial and 50% less periodic damage. Kathris deals 25% less damage in this encounter."
+    ]
+   ]
+  ],
+  [
+   "Hotfixes: Dec 16 (4/5)",
+   "Anara Chillwind",
+   [
+    [
+     "Health and melee",
+     null,
+     "Anara has 10% less health and deals 15% less melee damage."
+    ],
+    [
+     "Lunar Mark and Fire",
+     null,
+     "Lunar Mark now hits 3 targets, down from 6. Lunar Fire deals 13% less damage."
+    ],
+    [
+     "Expulsions",
+     null,
+     "Lunar and Umbral Expulsion each deal 20% less damage, and their radius is reduced by 10 yards (was 20 yards)."
+    ]
+   ]
+  ],
+  [
+   "Hotfixes: Dec 16 (4/5)",
+   "Anara Chillwind",
+   [
+    [
+     "Starfall, Lunar spells",
+     null,
+     "Starfall deals 30% less damage. Lunar Venting and Lunar Bombardment each deal 25% less."
+    ],
+    [
+     "Umbral Mark",
+     null,
+     "Umbral Mark deals 30% less damage."
+    ],
+    [
+     "Singularity",
+     null,
+     "Singularity now ticks every 1 second instead of every 0.5 seconds."
+    ]
+   ]
+  ]
+ ]
+}
