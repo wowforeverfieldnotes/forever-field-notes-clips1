@@ -1,0 +1,30 @@
+{
+ "name": "hotfix_2026_12_17_part2",
+ "style": "frost",
+ "dense": true,
+ "objective": "Full notes: official Blizzard hotfix post, linked in the description.",
+ "pages": [
+  ["Hotfixes: Dec 17 (2/2)", "Winter's Veil", [
+   ["Winter Hats", null, "The Red Winter Hat and Green Winter Hat are now Cosmetic instead of Cloth, so every class can wear them."],
+   ["Winter Revelers", null, "Winter Revelers should no longer turn into non-festive humans when they are killed."],
+   ["Mistletoe", null, "Dead Winter Revelers no longer spread holiday cheer when kissed under the mistletoe."]
+  ]],
+  ["Hotfixes: Dec 17 (2/2)", "Items, Mounts, Quests", [
+   ["Darkmoon Card: Heroism", null, "It was getting its bonus activation chance in Cities and Strongholds at all times. That is fixed."],
+   ["Venomhide Ravasaur", null, "No longer requires Raptor Riding, matching the Winterspring Frostsaber."],
+   ["Ravasaur cast time", null, "Its cast time is now 3 seconds, the same as other mounts."],
+   ["Archmage Xylem", null, "He no longer offers the Craftsman's Writ: Potion of Demonslaying quest. That quest is meant to come from the writ itself."]
+  ]],
+  ["Hotfixes: Dec 17 (2/2)", "More herbs, Lotus", [
+   ["Why", null, "Blizzard wants lower prices and easier-to-get consumables for high-level content, using ideas from Classic Anniversary and Season of Discovery."],
+   ["Herbs per node +100%", null, "The average number of herbs per node is doubled. Scarce resources and zone- or quest-specific resources are excluded."],
+   ["Bonus Black Lotus", null, "Gromsblood, Golden Sansam, Dreamfoil, Mountain Silversage, Plaguebloom, Icecap, Black Lotus, Demonsage and Marefoil have a 1-3% chance to also give 1 Black Lotus."],
+   ["Potion and food drops", null, "Enemies that drop food or potions now drop mana potions twice as often, and food somewhat less often."]
+  ]],
+  ["Hotfixes: Dec 17 (2/2)", "Recipes", [
+   ["Cooking recipes", null, "Soaring Pamplona, Bat Hachee, Savory Turtle Stew, Flank au Poivre, Bear Bruscitti, Swiftstrike Steak, Prehistoric Pulled Raptor and Clam Linguine now sell for 5 silver and are no longer Bind-on-Pickup."],
+   ["Enchanting", null, "Formula: Enchant Bracer - Agility is no longer Bind-on-Pickup."],
+   ["Tailoring", null, "Pattern: Pants of Conviction, bought with a Seal of Armorsmithing, now requires the quest Friendly Advice, not the Gloves Specialization unlock."]
+  ]]
+ ]
+}

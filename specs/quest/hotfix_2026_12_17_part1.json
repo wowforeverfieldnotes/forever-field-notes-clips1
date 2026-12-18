@@ -1,0 +1,29 @@
+{
+ "name": "hotfix_2026_12_17_part1",
+ "style": "dusk",
+ "dense": true,
+ "objective": "Full notes: official Blizzard hotfix post, linked in the description.",
+ "pages": [
+  ["Hotfixes: Dec 17 (1/2)", "Camping and Mage", [
+   ["Camp Chair stacking", null, "Leader of the Pack and Moonkin Aura no longer stack with the Camp Chair camping buff."],
+   ["Arcane Wrath", null, "Arcane Mages: Arcane Wrath now correctly benefits from the Gnome racial Eureka! and from the Arcane Subtlety talent."],
+   ["Counterspell", null, "Counterspell now correctly benefits from the Arcane Subtlety talent too."]
+  ]],
+  ["Hotfixes: Dec 17 (1/2)", "Warlock, Barrow Deeps", [
+   ["Rain of Fire", null, "Warlocks: the Rain of Fire channel no longer benefits from Haste."],
+   ["Ghostly Fallen Warden", null, "If you die in The Barrow Deeps, speak in ghost form with a ghostly Fallen Warden near the Winterspring entrance. It teleports your spirit to the Mount Hyjal entrance."],
+   ["Legacy credit fixed", null, "A bug stopped Legacy credit from being granted when killing the final bosses of The Barrow Deeps. That is fixed."],
+   ["Developers' note", null, "Affected players should now have credit for their earlier clear, but only get the expected Legacy Point on their next successful completion."]
+  ]],
+  ["Hotfixes: Dec 17 (1/2)", "Hyjal Summit resets", [
+   ["Elder Minderel", null, "Healing Ala'ro now starts the encounter."],
+   ["Council of Thorns", null, "The encounter now resets when players leave the Emerald Antechamber."],
+   ["Anara Chillwind", null, "Anara Chillwind now resets when players leave her encounter space."]
+  ]],
+  ["Hotfixes: Dec 17 (1/2)", "Nythus, Wild King", [
+   ["Crushing Brambles", null, "Nythus: the previous day's change to Crushing Brambles damage has been reverted."],
+   ["Why it was reverted", null, "Blizzard says that hotfix did not work as intended, so it was removed entirely."],
+   ["The Wild King: 40%", null, "Correction: the Dec 16 notes said the Wild King's health was cut by 60%. That was a typo. The intended reduction was 40%."]
+  ]]
+ ]
+}
