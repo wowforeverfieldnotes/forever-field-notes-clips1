@@ -1,0 +1,129 @@
+{
+ "name": "hotfix_2026_12_18",
+ "style": "ember",
+ "dense": true,
+ "objective": "Full notes: official Blizzard hotfix post, linked in the description.",
+ "pages": [
+  [
+   "Hotfixes: Dec 18",
+   "Camping buffs",
+   [
+    [
+     "Buffs no longer lost",
+     null,
+     "Camping buffs are no longer removed when you receive a similar buff from another source."
+    ],
+    [
+     "Paused at 0, not gone",
+     null,
+     "While a similar non-Camping buff is active, your Camping buff stays on you but gives 0 value. It comes back once the other buff expires or is cancelled."
+    ],
+    [
+     "Blizzard's example",
+     null,
+     "A Paladin casts Blessing of Wisdom on you while Mana Well is active: Mana Well drops to 0 mana per 5 seconds until the Blessing is gone. This happens with any rank of Blessing of Wisdom, even one weaker than your Mana Well buff."
+    ]
+   ]
+  ],
+  [
+   "Hotfixes: Dec 18",
+   "Warrior, Holiday, Items",
+   [
+    [
+     "Iron Will",
+     null,
+     "Fixed a bug where the Warrior talent Iron Will was not reducing the duration of fear and stun effects. It now shortens them as intended."
+    ],
+    [
+     "Winter Wonderform",
+     null,
+     "The goblins of Powderfuse Port have fixed their Winter Wonderform, so you can turn into a winter helper again."
+    ],
+    [
+     "Ranged Attack Power",
+     null,
+     "Fixed a bug where some creature-specific Attack Power set bonuses did not apply to Ranged Attack Power. Those bonuses now also boost Ranged Attack Power, as intended."
+    ]
+   ]
+  ],
+  [
+   "Hotfixes: Dec 18",
+   "Dungeons",
+   [
+    [
+     "Blackmaw Hold",
+     null,
+     "The quest item for The Reliquary of Tyr can now be looted by more than one party member instead of only one."
+    ],
+    [
+     "Gadgetzan",
+     null,
+     "Player spells should no longer behave erratically while you are in Gadgetzan."
+    ],
+    [
+     "Maraudon",
+     null,
+     "Shadowshard Fragments now drop for every member of the group, not just one player."
+    ]
+   ]
+  ],
+  [
+   "Hotfixes: Dec 18",
+   "The Barrow Deeps",
+   [
+    [
+     "Sonya Darkhallow: combat",
+     null,
+     "Players should no longer get stuck in combat inside the Seat of the Raven, where the Sonya Darkhallow encounter takes place."
+    ],
+    [
+     "Cache of the Wardens",
+     null,
+     "The Cache of the Wardens is no longer locked when it spawns."
+    ],
+    [
+     "Who can loot it",
+     null,
+     "The cache should now be lootable by everyone who took part in the Sonya Darkhallow encounter."
+    ]
+   ]
+  ],
+  [
+   "Hotfixes: Dec 18",
+   "Free riding training",
+   [
+    [
+     "Who qualifies",
+     null,
+     "Paladins and Warlocks who finished their level 40 class quest but never got Apprentice Riding can now learn it for free."
+    ],
+    [
+     "Danitha Morr",
+     null,
+     "In Bandarion Keep, for Forsaken Paladins."
+    ],
+    [
+     "Lord Grayson Shadowbreaker",
+     null,
+     "In Stormwind Cathedral, for Alliance Paladins."
+    ]
+   ]
+  ],
+  [
+   "Hotfixes: Dec 18",
+   "More riding trainers",
+   [
+    [
+     "Zevrost",
+     null,
+     "In the Cleft of Shadow, Orgrimmar, for Horde Warlocks."
+    ],
+    [
+     "Ursula Deline",
+     null,
+     "In the Slaughtered Lamb, Stormwind, for Alliance Warlocks."
+    ]
+   ]
+  ]
+ ]
+}
